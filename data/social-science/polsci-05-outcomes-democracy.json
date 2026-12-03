@@ -1,0 +1,351 @@
+{
+  "id": "pol-05",
+  "subject": "social-science",
+  "unit": "Political Science (Democratic Politics II)",
+  "chapterNumber": 5,
+  "title": "Outcomes of Democracy",
+  "flashcards": [
+    {
+      "id": "pol-05-fc-01",
+      "type": "term-definition",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "front": "Why do people feel democracy is better than dictatorship or other alternatives? Give 5 reasons from NCERT.",
+      "back": "1. Promotes equality among citizens.\n2. Enhances the dignity of the individual.\n3. Improves the quality of decision-making.\n4. Provides a method to resolve conflicts.\n5. Allows room to correct mistakes.",
+      "hint": "Equality, dignity, better decisions, conflict resolution, error correction"
+    },
+    {
+      "id": "pol-05-fc-02",
+      "type": "cause-effect",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "front": "What is our FIRST step in thinking carefully about the outcomes of democracy?",
+      "back": "To recognise that democracy is just a form of government—it can only create conditions for achieving something. The citizens have to take advantage of those conditions and achieve those goals.",
+      "hint": "Democracy creates conditions; citizens must act"
+    },
+    {
+      "id": "pol-05-fc-03",
+      "type": "term-definition",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "front": "Define an 'Accountable', 'Responsive', and 'Legitimate' government.",
+      "back": "• Accountable: Answerable to citizens, elected through regular free & fair elections, following procedures and norms.\n• Responsive: Attentive to the needs and expectations of the people and largely free of corruption.\n• Legitimate: People's own government, backed by overwhelming support across democratic and non-democratic countries alike.",
+      "hint": "Three core political outcomes of democracy"
+    },
+    {
+      "id": "pol-05-fc-04",
+      "type": "cause-effect",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "front": "Why is democratic decision-making slower than a non-democratic government—yet worth the cost of time?",
+      "back": "A non-democratic ruler can take quick decisions without bothering about deliberation in assemblies or majorities/public opinion. Democracy is based on the idea of deliberation and negotiation, so decisions take more time—but because they follow procedures, they are more acceptable to the people and more effective.",
+      "hint": "Deliberation & negotiation take time but bring acceptance"
+    },
+    {
+      "id": "pol-05-fc-05",
+      "type": "term-definition",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "front": "What is 'Transparency' in a democracy?",
+      "back": "The right and the means for a citizen to examine the process of decision-making—checking whether a decision was taken through the correct procedures and norms (often missing in non-democratic governments).",
+      "hint": "Right to examine decision-making (e.g., RTI)"
+    },
+    {
+      "id": "pol-05-fc-06",
+      "type": "cause-effect",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "front": "Where do democracies have a mixed record on accountability and responsiveness?",
+      "back": "Democracies have had greater success in setting up regular and free elections and open public debate, but fall short of elections providing a fair chance to everyone, sharing all information with citizens, or being consistently attentive to people's needs and free of corruption (though non-democracies are not less corrupt either).",
+      "hint": "Strong on elections/debate, mixed on responsiveness & corruption"
+    },
+    {
+      "id": "pol-05-fc-07",
+      "type": "cause-effect",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "front": "Why is a democratic government unambiguously called a 'legitimate government'?",
+      "back": "Because it may be slow, less efficient, not always very responsive or clean, yet a democratic government is the people's own government—overwhelmingly supported across the world (South Asia evidence shows people wish to be ruled by elected representatives).",
+      "hint": "People's own government"
+    },
+    {
+      "id": "pol-05-fc-08",
+      "type": "cause-effect",
+      "topic": "Economic Growth & Reduction of Inequality",
+      "front": "Between 1950 and 2000, which form of government had a slightly higher rate of economic growth—democracies or dictatorships?",
+      "back": "Dictatorships had a slightly higher rate of economic growth overall (4.42% vs 3.95% for all democracies; among poor countries, 4.34% vs 4.28% — negligible difference). However, economic development depends on population size, global situation, cooperation from other countries, and economic priorities—so we shouldn't reject democracy solely for this.",
+      "hint": "Difference in growth between poor democracies and dictatorships is negligible"
+    },
+    {
+      "id": "pol-05-fc-09",
+      "type": "cause-effect",
+      "topic": "Economic Growth & Reduction of Inequality",
+      "front": "How well have democracies performed in reducing economic inequality and poverty?",
+      "back": "Disappointing in practice: democracies are based on political equality (one person, one vote, one value), yet we find growing economic inequalities—a small number of ultra-rich enjoy a highly disproportionate share of wealth and incomes while those at the bottom struggle for basic needs (food, clothing, housing, education, health).",
+      "hint": "Political equality ≠ economic equality"
+    },
+    {
+      "id": "pol-05-fc-10",
+      "type": "cause-effect",
+      "topic": "Economic Growth & Reduction of Inequality",
+      "front": "Why are democratically elected governments often reluctant to tackle poverty aggressively even when the poor form a large share of voters?",
+      "back": "Though the poor constitute a large proportion of voters and no party wants to lose their votes (e.g., in Bangladesh where over half the population lives in poverty, or South Africa/Brazil where the top 20% take >60% of national income), democratically elected governments often do not appear as keen as expected to address poverty systematically.",
+      "hint": "High inequality persists in democracies too"
+    },
+    {
+      "id": "pol-05-fc-11",
+      "type": "cause-effect",
+      "topic": "Accommodation of Social Diversity",
+      "front": "Can any society fully and permanently resolve conflicts among different social groups? What can democracy do instead?",
+      "back": "No society can fully and permanently resolve conflicts among different groups. However, democracy can help us learn to respect these differences and evolve mechanisms to negotiate the differences peacefully (unlike non-democratic regimes that often turn a blind eye or suppress internal differences).",
+      "hint": "Negotiate differences rather than suppress them"
+    },
+    {
+      "id": "pol-05-fc-12",
+      "type": "term-definition",
+      "topic": "Accommodation of Social Diversity",
+      "front": "State the TWO conditions a democracy must fulfil in order to accommodate social diversity peacefully.",
+      "back": "1. Democracy is NOT simply rule by majority opinion: the majority must always work with the minority so governments function to represent the general view (majority & minority opinions are not permanent).\n2. Rule by majority must NOT become rule by majority community in terms of religion, race, or linguistic group (every citizen must have a chance of being in the majority at some point).",
+      "hint": "Majority works with minority + not fixed by birth/community"
+    },
+    {
+      "id": "pol-05-fc-13",
+      "type": "cause-effect",
+      "topic": "Accommodation of Social Diversity",
+      "front": "Which country in Chapter 1 reminds us what happens when 'rule by majority' turns into 'rule by majority community'?",
+      "back": "Sri Lanka—where Sinhala majoritarianism violated the condition that democracy remains democracy only as long as every citizen has a chance of being in the majority at some point.",
+      "hint": "Compare Belgium vs Sri Lanka"
+    },
+    {
+      "id": "pol-05-fc-14",
+      "type": "term-definition",
+      "topic": "Dignity and Freedom of Citizens",
+      "front": "Why does democracy stand much superior to any other form of government in promoting dignity and freedom of the individual?",
+      "back": "The passion for respect and freedom are the basis of democracy. Democracies throughout the world have recognised this principle (at least in law), giving historically subordinated groups legal and moral force to claim equal treatment.",
+      "hint": "Respect and freedom = basis of democracy"
+    },
+    {
+      "id": "pol-05-fc-15",
+      "type": "cause-effect",
+      "topic": "Dignity and Freedom of Citizens",
+      "front": "How has democracy helped the struggle for dignity and equal treatment of WOMEN?",
+      "back": "Most societies historically were male-dominated. Long struggles by women created sensitivity that respect and equal treatment of women are necessary ingredients of a democratic society. Once recognised in principle, women can wage a legal and moral struggle against what is unacceptable—impossible in a non-democracy without legal rights.",
+      "hint": "Legal & moral basis for women's equality"
+    },
+    {
+      "id": "pol-05-fc-16",
+      "type": "cause-effect",
+      "topic": "Dignity and Freedom of Citizens",
+      "front": "How has democracy in India strengthened the claims of disadvantaged and discriminated castes?",
+      "back": "Democracy in India has strengthened the claims of disadvantaged and discriminated castes for equal status and equal opportunity. While caste-based inequalities and atrocities still exist, they lack moral and legal foundations—helping ordinary citizens value their democratic rights.",
+      "hint": "Atrocities lack legal & moral sanction"
+    },
+    {
+      "id": "pol-05-fc-17",
+      "type": "cause-effect",
+      "topic": "Dignity and Freedom of Citizens",
+      "front": "Why is the fact that people constantly complain about democracy actually a testimony to its SUCCESS?",
+      "back": "Expectations from democracy function as the criteria for judging any democratic country. As people get some benefits of democracy, they ask for more and want to make democracy even better—showing that people have developed awareness and the ability to expect and look critically at power holders.",
+      "hint": "Transforms people from 'subjects' into 'citizens'"
+    },
+    {
+      "id": "pol-05-fc-18",
+      "type": "term-definition",
+      "topic": "Dignity and Freedom of Citizens",
+      "front": "What does NCERT say is the most distinctive feature of democracy—one whose examination 'never gets over'?",
+      "back": "Its examination never gets over: as democracy passes one test, it produces another test. People's complaints show that a public expression of dissatisfaction with democracy proves the success of the democratic project—transforming individuals from passive subjects into active citizens.",
+      "hint": "Subjects → Citizens"
+    },
+    {
+      "id": "pol-05-fc-19",
+      "type": "term-definition",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "front": "How should we measure whether a democracy produces an accountable government in practice?",
+      "back": "By looking for regular, free, and fair elections; open public debate on major policies and legislations; and citizens' right to information about the government and its functioning.",
+      "hint": "Elections + public debate + right to information"
+    },
+    {
+      "id": "pol-05-fc-20",
+      "type": "cause-effect",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "front": "Is a non-democratic government faster and always more efficient? What is the flaw in that argument?",
+      "back": "While a dictatorship avoids deliberation and may take quick decisions, those decisions may NOT be accepted by the people and can therefore face serious problems in implementation.",
+      "hint": "Speed without consent risks resistance"
+    },
+    {
+      "id": "pol-05-fc-21",
+      "type": "term-definition",
+      "topic": "Economic Growth & Reduction of Inequality",
+      "front": "According to NCERT, what 4 factors (besides form of government) determine a country's economic development?",
+      "back": "1. Country's population size\n2. Global situation\n3. Cooperation from other countries\n4. Economic priorities adopted by the country",
+      "hint": "Form of government alone is not enough"
+    },
+    {
+      "id": "pol-05-fc-22",
+      "type": "term-definition",
+      "topic": "Economic Growth & Reduction of Inequality",
+      "front": "Which democracies cited in NCERT show extreme income inequality (top 20% taking >60% vs bottom 20% taking <3%)?",
+      "back": "South Africa (top 20%: 64.8%, bottom 20%: 2.9%) and Brazil (top 20%: 63.0%, bottom 20%: 2.6%), compared with far lower inequality in Denmark and Hungary.",
+      "hint": "South Africa & Brazil"
+    },
+    {
+      "id": "pol-05-fc-23",
+      "type": "cause-effect",
+      "topic": "Accommodation of Social Diversity",
+      "front": "How do democracies compare with non-democracies in handling internal social differences?",
+      "back": "Non-democratic regimes often turn a blind eye to or suppress internal social differences, whereas democracies usually develop a procedure to conduct competition, reducing the possibility of tensions becoming explosive or violent.",
+      "hint": "Procedure to manage competition peacefully"
+    },
+    {
+      "id": "pol-05-fc-24",
+      "type": "term-definition",
+      "topic": "Dignity and Freedom of Citizens",
+      "front": "What happened to the status of 'Rosa Parks' / individual dignity when democratic rights gave citizens a legal basis?",
+      "back": "Even when real-world discrimination persists, democratic constitutional rights give disadvantaged groups a legal and moral weapon to challenge unfair treatment, unlike autocracies where power rests solely with rulers.",
+      "hint": "Legal + moral recognition matters"
+    },
+    {
+      "id": "pol-05-fc-25",
+      "type": "term-definition",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "front": "Why do people sometimes blame 'democracy' for socioeconomic problems, and why is that mistaken?",
+      "back": "Out of deep fascination, people expect democracy to solve every socioeconomic problem quickly; when expectations aren't met, they blame democracy itself instead of remembering democracy is just a form of government creating conditions for citizens to act.",
+      "hint": "First step in evaluating democracy"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "pol-05-q-01",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "questionType": "mcq",
+      "question": "Which of the following is NOT one of the reasons democracy is considered better than non-democratic alternatives in NCERT?",
+      "options": [
+        "It promotes equality among citizens and enhances individual dignity",
+        "It improves the quality of decision-making and provides a method to resolve conflicts",
+        "It guarantees the fastest possible decisions without public debate",
+        "It allows room to correct mistakes"
+      ],
+      "correctIndex": 2,
+      "explanation": "Democratic decisions take more time because of deliberation and negotiation, but they follow procedures and are more acceptable to people."
+    },
+    {
+      "id": "pol-05-q-02",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "questionType": "term-definition",
+      "question": "A citizen's right and means to examine the process of decision-making in a democracy (to check if norms and procedures were followed) is called:",
+      "options": [
+        "Majoritarianism",
+        "Transparency",
+        "Dictatorship",
+        "Partisanship"
+      ],
+      "correctIndex": 1,
+      "explanation": "Transparency means a citizen has the right and means to examine how decisions were taken—a feature often missing in non-democratic regimes."
+    },
+    {
+      "id": "pol-05-q-03",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Democratic governments are legitimately called 'people's own governments' across the world.\nReason (R): Democracies have never experienced any corruption or slowness in decision-making.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "Assertion is true (democracies are legitimate people's governments), but Reason is false: democracies can be slow, less efficient, and not always free of corruption."
+    },
+    {
+      "id": "pol-05-q-04",
+      "topic": "Economic Growth & Reduction of Inequality",
+      "questionType": "mcq",
+      "question": "Comparing all democracies and dictatorships between 1950 and 2000, what did the NCERT data show about economic growth?",
+      "options": [
+        "Democracies always grow twice as fast as dictatorships",
+        "Dictatorships had a slightly higher average growth rate overall, though the difference between poor democracies and poor dictatorships was negligible",
+        "Dictatorships had zero economic growth between 1950 and 2000",
+        "Economic growth depends solely on the type of government and not on population or global conditions"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dictatorships had slightly higher growth (4.42% vs 3.95%), and among poor countries the gap (4.34% vs 4.28%) was negligible—meaning we shouldn't reject democracy on growth grounds alone."
+    },
+    {
+      "id": "pol-05-q-05",
+      "topic": "Economic Growth & Reduction of Inequality",
+      "questionType": "mcq",
+      "question": "What paradox exists in most democracies regarding equality?",
+      "options": [
+        "They have economic equality without political equality",
+        "They achieve political equality (one person, one vote, one value) alongside growing economic inequalities",
+        "Only wealthy citizens are allowed to vote",
+        "The poorest 20% always hold 60% of national income"
+      ],
+      "correctIndex": 1,
+      "explanation": "Democracies rest on political equality, yet in practice have not been very successful in reducing economic inequalities—a small ultra-rich minority holds disproportionate wealth."
+    },
+    {
+      "id": "pol-05-q-06",
+      "topic": "Accommodation of Social Diversity",
+      "questionType": "mcq",
+      "question": "Which condition MUST a democracy satisfy to successfully accommodate social diversity?",
+      "options": [
+        "Rule by the majority community permanently in terms of religion or language",
+        "The majority must work with the minority, and rule by majority must not become rule by a majority birth-community",
+        "Suppress all internal social differences like autocracies do",
+        "Ban minority languages from elections"
+      ],
+      "correctIndex": 1,
+      "explanation": "Democracy requires (1) majority working with minority so government represents the general view, and (2) majority not becoming permanent rule by a religious, racial, or linguistic community."
+    },
+    {
+      "id": "pol-05-q-07",
+      "topic": "Accommodation of Social Diversity",
+      "questionType": "differentiate",
+      "question": "How does a democracy handle social conflicts differently from a non-democratic regime?",
+      "options": [
+        "Democracy permanently eliminates all social differences overnight",
+        "Democracy evolves procedures to negotiate differences peacefully, whereas non-democracies often suppress or ignore internal differences",
+        "Non-democracies encourage minority protests more openly",
+        "Democracies forbid citizens from expressing diverse identities"
+      ],
+      "correctIndex": 1,
+      "explanation": "No society can permanently erase conflicts, but democracy teaches respect for differences and creates peaceful negotiation procedures."
+    },
+    {
+      "id": "pol-05-q-08",
+      "topic": "Dignity and Freedom of Citizens",
+      "questionType": "mcq",
+      "question": "Why does democracy stand superior to any other form of government regarding the dignity of women and disadvantaged castes?",
+      "options": [
+        "It instantly erased all patriarchal and caste practices in 1950",
+        "Because equal respect and dignity are recognised in law and principle, giving disadvantaged groups legal and moral force to struggle against injustice",
+        "Because non-democracies give better legal rights to minorities",
+        "Because women are banned from local elections"
+      ],
+      "correctIndex": 1,
+      "explanation": "Once the principle of equality is legally and morally recognised in a democracy, disadvantaged groups (women, discriminated castes) have the backing to challenge unacceptable treatment."
+    },
+    {
+      "id": "pol-05-q-09",
+      "topic": "Dignity and Freedom of Citizens",
+      "questionType": "case-based",
+      "question": "Citizens in a democratic country publicly complain that their government is too slow on local roads and demand higher accountability from officials. According to NCERT, what does this public dissatisfaction show?",
+      "options": [
+        "That democracy has completely failed and should be replaced by dictatorship",
+        "That the democratic project is succeeding, as people have transformed from passive subjects into aware, questioning citizens",
+        "That citizens have no right to criticise elected leaders",
+        "That elections should be cancelled"
+      ],
+      "correctIndex": 1,
+      "explanation": "Complaints and rising expectations show citizens have developed awareness and expect accountability—proving democracy's success in turning 'subjects' into 'citizens'."
+    },
+    {
+      "id": "pol-05-q-10",
+      "topic": "Accountable, Responsive & Legitimate Government",
+      "questionType": "mcq",
+      "question": "Which combination best captures the overall expected political outcome of democracy?",
+      "options": [
+        "Hereditary, secretive, and rapid government",
+        "Accountable, responsive, and legitimate government",
+        "Unitary, military, and centralised government",
+        "Majoritarian, rigid, and unchangeable government"
+      ],
+      "correctIndex": 1,
+      "explanation": "The most basic political outcome of democracy is producing an accountable, responsive, and legitimate government."
+    }
+  ]
+}

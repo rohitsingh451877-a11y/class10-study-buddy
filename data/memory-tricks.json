@@ -1,0 +1,177 @@
+{
+  "sections": [
+    {
+      "subjectId": "chemistry",
+      "subjectName": "Chemistry",
+      "icon": "⚗️",
+      "tricks": [
+        {
+          "chapterId": "chem-01",
+          "chapterTitle": "Ch. 1: Chemical Reactions & Equations",
+          "title": "OIL RIG + Cathode/Anode in Electrolysis of Water",
+          "mnemonic": "OIL RIG = Oxidation Is Loss (of H / gain of O), Reduction Is Gain (of H / loss of O). In H₂O electrolysis: 'Cat+ions go to Cathode' → H₂ (double volume) at Cathode, O₂ at Anode.",
+          "trick": "Remember H₂O has 2 H for every 1 O, so Hydrogen gas is ALWAYS double the volume of Oxygen gas.",
+          "examTrap": "In MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂, MnO₂ is the oxidising agent (it gets reduced), and HCl is the reducing agent (it gets oxidised)."
+        },
+        {
+          "chapterId": "chem-01",
+          "chapterTitle": "Ch. 1: Chemical Reactions & Equations",
+          "title": "3 Thermal Decomposition Colour Changes",
+          "mnemonic": "FeSO₄ (Green) → Fe₂O₃ (Reddish-brown) + SO₂/SO₃ (burning sulphur smell).\nPb(NO₃)₂ (White) → PbO (Yellow) + NO₂ (Brown fumes).\nAgCl (White) / AgBr (Pale yellow) → Ag (Grey in sunlight).",
+          "trick": "Brown fumes = ALWAYS NO₂ (Lead nitrate). Burning sulphur smell = SO₂ + SO₃ (Ferrous sulphate).",
+          "examTrap": "Don't confuse brown residue (Fe₂O₃) with brown fumes (NO₂ gas)!"
+        },
+        {
+          "chapterId": "chem-02",
+          "chapterTitle": "Ch. 2: Acids, Bases and Salts",
+          "title": "Indicators & Critical pH Numbers",
+          "mnemonic": "BAR = Blue litmus turns Red in Acid.\nPhenolphthalein = Pink in Base (Colourless in Acid).\nMethyl Orange = 'Apple Red (Acid) & Yellow Banana (Base)'.",
+          "trick": "pH traps: Body = 7.0–7.8 | Acid rain < 5.6 | Tooth decay < 5.5 | Plaster of Paris heat = 373 K (100 °C).",
+          "examTrap": "Dry HCl gas does NOT turn dry blue litmus red — water is required to produce H₃O⁺ ions!"
+        },
+        {
+          "chapterId": "chem-02",
+          "chapterTitle": "Ch. 2: Acids, Bases and Salts",
+          "title": "4 Salt Formulas at a Glance",
+          "mnemonic": "• Bleaching powder: CaOCl₂ (Slaked lime + Cl₂)\n• Baking soda: NaHCO₃ ('H' for Hydrogen carbonate = Cooking)\n• Washing soda: Na₂CO₃·10H₂O ('10' buckets of water for washing!)\n• Plaster of Paris: CaSO₄·½H₂O (half water; Gypsum has 2 H₂O)",
+          "trick": "Baking powder = Baking soda + mild edible acid (tartaric acid) so cake doesn't taste bitter!",
+          "examTrap": "Never write CaSO₄·2H₂O as Plaster of Paris — that's Gypsum!"
+        },
+        {
+          "chapterId": "chem-03",
+          "chapterTitle": "Ch. 3: Metals and Non-metals",
+          "title": "Reactivity Series Mnemonic",
+          "mnemonic": "Katrina Ne Car Mangi Alto Zen Ferrari Phir Bhi Haye Cyun Mili Silver Audi!\n(K > Na > Ca > Mg > Al > Zn > Fe > Pb > [H] > Cu > Hg > Ag > Au)",
+          "trick": "English alternative: 'Please Stop Calling Me A Zebra In Large Heavy Copper Mountain Silver Gold.'",
+          "examTrap": "Only Mg and Mn evolve H₂ with very dilute HNO₃; other metals don't because HNO₃ oxidises H₂ to water."
+        },
+        {
+          "chapterId": "chem-03",
+          "chapterTitle": "Ch. 3: Metals and Non-metals",
+          "title": "Roasting vs Calcination & Brass vs Bronze",
+          "mnemonic": "• Roasting = Sulphide ore + Excess air ('S' in Roasting ↔ Sulphide + Excess).\n• Calcination = Carbonate ore + Limited air ('C' ↔ Carbonate).\n• Bronze has 'Z' so NO Zinc (Cu + Sn); Brass has NO 'Z' so IT HAS Zinc (Cu + Zn)!",
+          "trick": "Opposite-letter rule for Brass/Bronze ensures you never swap Zinc and Tin. Solder = Pb + Sn (low melting point).",
+          "examTrap": "Amphoteric oxides (react with both acid & base): ONLY remember Al₂O₃ and ZnO for Class 10!"
+        },
+        {
+          "chapterId": "chem-04",
+          "chapterTitle": "Ch. 4: Carbon and its Compounds",
+          "title": "Alkanes, Alkenes, Alkynes & Functional Groups",
+          "mnemonic": "Formula rule: Start at CₙH₂ₙ (Alkenes), ADD 2 for Alkanes (-ane), SUBTRACT 2 for Alkynes (-yne).\nSuffixes: Alcohol (-ol), Aldehyde (-al), Ketone (-one), Carboxylic (-oic acid).",
+          "trick": "Esterification = Sweet-smelling ester (Acid + Alcohol with conc. H₂SO₄). Saponification = Ester + NaOH → Soap + Alcohol.",
+          "examTrap": "Remember: Dehydration of ethanol to ethene uses hot conc. H₂SO₄ at 443 K, whereas oxidation to ethanoic acid uses alkaline KMnO₄!"
+        }
+      ]
+    },
+    {
+      "subjectId": "biology",
+      "subjectName": "Biology",
+      "icon": "🧬",
+      "tricks": [
+        {
+          "chapterId": "bio-05",
+          "chapterTitle": "Ch. 5: Life Processes",
+          "title": "Digestive Enzymes: S-P-L Sequence",
+          "mnemonic": "• Mouth: Salivary amylase → Starch to simple sugar.\n• Stomach: Pepsin (needs HCl) → Proteins; Mucus protects wall.\n• Small Intestine: Bile (NO enzymes! Makes alkaline + emulsifies fats) → Trypsin (Proteins) & Lipase (Fats).",
+          "trick": "Villi = finger-like projections in small intestine maximising surface area for absorption.",
+          "examTrap": "Bile juice contains NO digestive enzymes, yet without it pancreatic lipase cannot digest fat globules efficiently!"
+        },
+        {
+          "chapterId": "bio-05",
+          "chapterTitle": "Ch. 5: Life Processes",
+          "title": "3 Glucose Breakdown Pathways & Double Circulation",
+          "mnemonic": "Glucose (6C) → Pyruvate (3C) in Cytoplasm ALWAYS first.\n1. Yeast (No O₂) → Ethanol + CO₂\n2. Muscle cramps (Lack of O₂) → Lactic acid\n3. Mitochondria (O₂ present) → CO₂ + H₂O + huge ATP",
+          "trick": "Heart trick: Arteries carry blood AWAY ('A' for Away); Veins have Valves ('V' for Valves). Pulmonary artery is the ONLY artery carrying deoxygenated blood!",
+          "examTrap": "Phloem translocation uses ATP and moves BOTH ways; Xylem moves water ONLY upward via transpiration pull."
+        },
+        {
+          "chapterId": "bio-06",
+          "chapterTitle": "Ch. 6: Control and Coordination",
+          "title": "Brain Parts & Plant Hormones",
+          "mnemonic": "• Forebrain (Cerebrum) = Smart thinking, memory, senses, voluntary actions.\n• Cerebellum = Balance ('B' for Balance, riding a Bicycle).\n• Medulla = Medical vitals (BP, salivation, vomiting — involuntary).\n• Plant Hormones: A-G-C grow (Auxin, Gibberellin, Cytokinin); ABA stops (Abscisic acid = wilting).",
+          "trick": "Reflex arc shortcut: Receptor → Sensory → Spinal cord → Motor → Effector (R-S-S-M-E).",
+          "examTrap": "Auxin moves to the SHADED side of the shoot so shaded cells grow longer, bending the shoot TOWARDS light."
+        },
+        {
+          "chapterId": "bio-07",
+          "chapterTitle": "Ch. 7: How do Organisms Reproduce?",
+          "title": "Flower Parts & Human Fertilisation",
+          "mnemonic": "• StaMEN = Male (Anther + Filament).\n• Pistil = Female (Sticky Stigma → Style → Ovary with Ovules).\n• Post-fertilisation: Ovule → Seed | Ovary → Fruit.\n• Seed parts: Radicle = Root ('R'), Plumule = Shoot, Cotyledon = Food.",
+          "trick": "Human fertilisation happens in the OVIDUCT (Fallopian tube), NOT the uterus; implantation happens in the uterus.",
+          "examTrap": "Copper-T stops implantation in the uterus, whereas Condoms are the ONLY method preventing both pregnancy AND STDs!"
+        },
+        {
+          "chapterId": "bio-08",
+          "chapterTitle": "Ch. 8: Heredity",
+          "title": "Mendel's Ratios & Sex Determination",
+          "mnemonic": "• Monohybrid (Tt × Tt): Phenotype 3:1, Genotype 1:2:1.\n• Dihybrid (RrYy × RrYy): 9:3:3:1 (proves traits assort independently!).\n• Sex determination: Mother ALWAYS gives X; Father gives X (girl XX) or Y (boy XY) → 50% chance every time.",
+          "trick": "DNA → codes Enzyme → makes Hormone → expresses Trait (tallness).",
+          "examTrap": "In turtles/crocodiles, egg incubation temperature determines sex — NOT sex chromosomes!"
+        },
+        {
+          "chapterId": "bio-09",
+          "chapterTitle": "Ch. 9: Our Environment",
+          "title": "1% Sunlight, 10% Law & Ozone",
+          "mnemonic": "• Plants trap ONLY 1% of sunlight.\n• Each trophic step transfers ONLY 10% energy (drop one zero per arrow!) → max 3–4 steps.\n• Biomagnification: Pesticides increase UP the food chain (humans at top get maximum).\n• Ozone: O₂ —(UV)→ O + O; O + O₂ → O₃ (1987 UNEP froze CFCs).",
+          "trick": "Energy flow is UNIDIRECTIONAL (never goes backward), while chemical toxins concentrate upward!",
+          "examTrap": "Enzymes are specific — that's why bacteria can digest paper/peels but cannot break down synthetic plastics."
+        }
+      ]
+    },
+    {
+      "subjectId": "social-science",
+      "subjectName": "Social Science",
+      "icon": "🌍",
+      "tricks": [
+        {
+          "chapterId": "hist-01",
+          "chapterTitle": "History Ch. 1: Nationalism in Europe",
+          "title": "Europe Date Ladder (1789 → 1871)",
+          "mnemonic": "1789 (French Rev) → 1804 (Napoleonic Code) → 1815 (Treaty of Vienna) → 1830 (July Rev) → 1832 (Greece free) → 1834 (Zollverein) → 1848 (Sorrieu & Frankfurt) → 1861 (Italy unified) → 1871 (Germany unified).",
+          "trick": "Remember: Italy unified 10 years BEFORE Germany (1861 vs 1871)! And Cavour (diplomat North) + Garibaldi (Red Shirts South) = Italy; Bismarck (3 wars in 7 years) = Germany.",
+          "examTrap": "Do NOT confuse Sardinia-Piedmont (Italy) with Prussia (Germany)!"
+        },
+        {
+          "chapterId": "hist-02",
+          "chapterTitle": "History Ch. 2: Nationalism in India",
+          "title": "'CAKE' Satyagrahas & INC Sessions",
+          "mnemonic": "• Early Satyagrahas = 'CAKE': Champaran (1917, Bihar indigo), Kheda (1917, Gujarat peasants), Ahmedabad (1918, cotton mill workers).\n• Key INC Sessions: Calcutta (Sept 1920), Nagpur (Dec 1920), Madras (1927), Lahore (Dec 1929 — Purna Swaraj).",
+          "trick": "Salt March: 12 March 1930 (Sabarmati, 78 volunteers, 240 miles) → 6 April 1930 (Dandi). Poona Pact = Sept 1932 (Gandhi + Ambedkar).",
+          "examTrap": "In Map Work: Calcutta (Sept 1920) convinced leaders; Nagpur (Dec 1920) formally adopted Non-Cooperation."
+        },
+        {
+          "chapterId": "hist-04",
+          "chapterTitle": "History Ch. 4: Print Culture",
+          "title": "Print Milestones (China → Europe → India)",
+          "mnemonic": "AD 594 (China woodblocks) → AD 768–770 (Japan) → AD 868 (Diamond Sutra) → 1295 (Marco Polo to Italy) → 1448 (Gutenberg Bible) → 1517 (Luther 95 Theses) → 1780 (Bengal Gazette) → 1876 (Amar Jiban) → 1878 (Vernacular Press Act).",
+          "trick": "Authors to match: Rashsundari Debi = Amar Jiban (1876); Jyotiba Phule = Gulamgiri (1871); Kashibaba = Chhote Aur Bade Ka Sawal (1938).",
+          "examTrap": "Vernacular Press Act (1878) was modelled on IRISH Press Laws, not French laws."
+        },
+        {
+          "chapterId": "geo-03",
+          "chapterTitle": "Geography Ch. 1, 3, 4, 5, 6: Map & Resource Tricks",
+          "title": "8 Dams North → South & Coal Grades",
+          "mnemonic": "• 8 Dams (North to South): Salal (Chenab) → Bhakra Nangal (Sutlej) → Tehri (Bhagirathi) → Rana Pratap (Chambal) → Sardar Sarovar (Narmada) → Hirakud (Mahanadi) → Nagarjuna (Krishna) → Tungabhadra.\n• Coal quality (Low → High): P-L-B-A ('Please Learn Better Answers': Peat → Lignite → Bituminous → Anthracite).",
+          "trick": "Steel raw-material ratio = 4 : 2 : 1 (Iron ore : Coking coal : Limestone). India imports 100% of Potash (K) fertiliser!",
+          "examTrap": "All pulses EXCEPT Arhar (Tur) fix atmospheric nitrogen!"
+        },
+        {
+          "chapterId": "pol-01",
+          "chapterTitle": "Political Science Ch. 1–4: Numbers & Lists",
+          "title": "Belgium/Sri Lanka & 3 Constitutional Lists",
+          "mnemonic": "• Belgium: 59% Dutch, 40% French, 1% German (Brussels flips: 80% French, 20% Dutch); 4 amendments (1970–93).\n• Sri Lanka: 74% Sinhala, 18% Tamil; 1956 Sinhala-only Act.\n• Lists: Union (Defence, Banking, Currency, Foreign, Comm) | State (Police, Agriculture, Irrigation, Trade) | Concurrent (Education, Forest, Marriage, Adoption, Trade Unions).",
+          "trick": "6 National Parties in updated NCERT: AAP (2012), BSP (1984), BJP (1980), CPI(M) (1964), INC (1885), NPP (2013).",
+          "examTrap": "1992 Decentralisation created STATE Election Commissions (not ECI) for local body polls and reserved 1/3rd seats for women."
+        },
+        {
+          "chapterId": "eco-03",
+          "chapterTitle": "Economics Ch. 1–4: Key Cutoffs & Schemes",
+          "title": "BMI, MGNREGA, SHGs & 1991 Liberalisation",
+          "mnemonic": "• BMI = Weight(kg) / Height(m)² (<18.5 undernourished, >25 overweight).\n• MGNREGA 2005 = 100 days guaranteed rural work or unemployment allowance.\n• SHG = 15–20 neighbourhood women; saves 1–2 years → bank loan in group's name (solves lack of collateral!).\n• Liberalisation = 1991 removal of trade barriers (import taxes).",
+          "trick": "GDP counts ONLY final goods/services to avoid double-counting intermediate goods.",
+          "examTrap": "In India, Tertiary is largest in GDP share, while Primary is STILL largest in employment!"
+        }
+      ]
+    }
+  ]
+}

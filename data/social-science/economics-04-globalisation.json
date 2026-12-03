@@ -1,0 +1,215 @@
+{
+  "id": "eco-04",
+  "subject": "social-science",
+  "unit": "Economics (Understanding Economic Development)",
+  "chapterNumber": 4,
+  "title": "Globalisation and the Indian Economy (Globalisation & Enabling Factors)",
+  "flashcards": [
+    {
+      "id": "eco-04-fc-01",
+      "type": "term-definition",
+      "topic": "Meaning of Globalisation & Role of MNCs",
+      "front": "Define 'Globalisation' as given in NCERT Economics Ch. 4.",
+      "back": "The process of rapid integration or interconnection between countries. More and more goods and services, investments, and technology are moving between countries (alongside movement of people for better income, jobs, or education).",
+      "hint": "Rapid integration between countries"
+    },
+    {
+      "id": "eco-04-fc-02",
+      "type": "term-definition",
+      "topic": "Meaning of Globalisation & Role of MNCs",
+      "front": "What is a Multinational Corporation (MNC), and how does it organise production differently from earlier companies?",
+      "back": "An MNC is a company that owns or controls production in more than one nation.\nInstead of producing in just one country and exporting finished products, MNCs split production across countries—designing in one country, manufacturing components in another, assembling elsewhere, and serving customer call centres in India—to lower costs and maximise profits.",
+      "hint": "Owns/controls production in 2+ countries"
+    },
+    {
+      "id": "eco-04-fc-03",
+      "type": "term-definition",
+      "topic": "Meaning of Globalisation & Role of MNCs",
+      "front": "What 4 factors do MNCs look for when setting up factories and offices across the world?",
+      "back": "1. Closeness to markets.\n2. Availability of skilled and unskilled labour at low costs.\n3. Availability of other factors of production (energy, raw materials, infrastructure).\n4. Favourable government policies that look after their interests.",
+      "hint": "Market + cheap skilled/unskilled labour + infrastructure + govt policies"
+    },
+    {
+      "id": "eco-04-fc-04",
+      "type": "term-definition",
+      "topic": "Meaning of Globalisation & Role of MNCs",
+      "front": "Define 'Investment' and 'Foreign Investment'.",
+      "back": "• Investment: Money spent to buy assets such as land, building, machines, and other equipment.\n• Foreign Investment: Investment made by MNCs in another country (with the hope these assets will earn profits).",
+      "hint": "Buying productive assets"
+    },
+    {
+      "id": "eco-04-fc-05",
+      "type": "term-definition",
+      "topic": "Meaning of Globalisation & Role of MNCs",
+      "front": "List the three main ways MNCs set up or interlink production with local companies across countries (with NCERT examples).",
+      "back": "1. Joint production / partnerships with local companies (provides money for faster production and latest technology).\n2. Buying up local companies and expanding production (e.g., Cargill Foods bought Indian company Parakh Foods, gaining its 4 oil refineries and marketing network).\n3. Placing orders with large numbers of small producers worldwide (garments, footwear, sports items) and selling them under the MNC's own brand name.",
+      "hint": "Joint venture + Buyout (Cargill/Parakh) + Outsourcing orders"
+    },
+    {
+      "id": "eco-04-fc-06",
+      "type": "cause-effect",
+      "topic": "Meaning of Globalisation & Role of MNCs",
+      "front": "How does Foreign Trade integrate markets across countries?",
+      "back": "Foreign trade lets producers reach beyond domestic markets and expands buyers' choice of imported goods. When similar goods from different countries compete in the same market, prices tend to become equal and producers in two countries closely compete against each other even from thousands of miles away.",
+      "hint": "Example: Chinese toys competing in Indian markets"
+    },
+    {
+      "id": "eco-04-fc-07",
+      "type": "term-definition",
+      "topic": "Factors Enabling Globalisation (Technology & Liberalisation)",
+      "front": "What are the TWO main factors that have enabled globalisation?",
+      "back": "1. Rapid improvement in Technology (transportation and Information & Communication Technology).\n2. Liberalisation of foreign trade and foreign investment policy (removing government trade barriers).",
+      "hint": "Technology + Liberalisation"
+    },
+    {
+      "id": "eco-04-fc-08",
+      "type": "cause-effect",
+      "topic": "Factors Enabling Globalisation (Technology & Liberalisation)",
+      "front": "How have 'Containers' and air transport improved global goods movement?",
+      "back": "Goods placed in containers can be loaded intact onto ships, railways, planes, and trucks. Containers have led to a huge reduction in port handling costs and increased the speed with which exports reach markets, while falling air transport costs allow much greater volumes of goods to be sent by airlines.",
+      "hint": "Faster delivery + huge drop in port handling costs"
+    },
+    {
+      "id": "eco-04-fc-09",
+      "type": "cause-effect",
+      "topic": "Factors Enabling Globalisation (Technology & Liberalisation)",
+      "front": "How has Information and Communication Technology (ICT) accelerated globalisation of services?",
+      "back": "Telecommunications (telegraph, telephone, mobile phones, fax), computers, satellite communication, and the internet let people contact each other instantly worldwide, access information anywhere, and send text, design files, and e-banking payments across borders in seconds (e.g., designing a London magazine in Delhi).",
+      "hint": "Telecom + Computers + Internet"
+    },
+    {
+      "id": "eco-04-fc-10",
+      "type": "term-definition",
+      "topic": "Factors Enabling Globalisation (Technology & Liberalisation)",
+      "front": "What is a 'Trade Barrier'? Give the most common example.",
+      "back": "A government-imposed restriction on foreign trade—such as a tax on imports (import duty) or a quota limiting the quantity of goods that can be imported—used to regulate (increase or decrease) foreign trade and decide what kinds and quantities of goods enter the country.",
+      "hint": "Tax on imports is a classic trade barrier"
+    },
+    {
+      "id": "eco-04-fc-11",
+      "type": "cause-effect",
+      "topic": "Factors Enabling Globalisation (Technology & Liberalisation)",
+      "front": "Why did the Indian government put trade barriers on foreign trade and foreign investment after Independence (1950s–1960s)?",
+      "back": "To protect domestic producers within the country from foreign competition. Because Indian industries were just coming up in the 1950s and 1960s, competition from imports at that stage would not have allowed them to survive—so India allowed imports of only essential items like machinery, fertilisers, and petroleum.",
+      "hint": "Protecting infant Indian industries"
+    },
+    {
+      "id": "eco-04-fc-12",
+      "type": "date-event",
+      "topic": "Factors Enabling Globalisation (Technology & Liberalisation)",
+      "front": "What major change happened in India's trade and investment policy around 1991, and why?",
+      "back": "Starting around 1991, the government decided that the time had come for Indian producers to compete with producers around the globe—believing competition would improve the performance and quality of domestic producers. Hence barriers on foreign trade and foreign investment were removed to a large extent (supported by powerful international organisations).",
+      "hint": "1991 New Economic Policy"
+    },
+    {
+      "id": "eco-04-fc-13",
+      "type": "term-definition",
+      "topic": "Factors Enabling Globalisation (Technology & Liberalisation)",
+      "front": "Define 'Liberalisation' in the context of foreign trade and investment.",
+      "back": "Removing barriers or restrictions set by the government on foreign trade and foreign investment. With liberalisation, businesses are allowed to make decisions freely about what they wish to import or export, and the government imposes much fewer restrictions than before.",
+      "hint": "Freeing trade & investment from government restrictions"
+    },
+    {
+      "id": "eco-04-fc-14",
+      "type": "cause-effect",
+      "topic": "Meaning of Globalisation & Role of MNCs",
+      "front": "What role do MNCs play in connecting distant economies beyond just selling products?",
+      "back": "MNCs serve as major agents of globalisation by moving foreign investment, advanced production technology, managerial practices, and supply-chain orders across borders—integrating production and markets across multiple countries simultaneously.",
+      "hint": "Investment + Technology + Supply chains"
+    },
+    {
+      "id": "eco-04-fc-15",
+      "type": "cause-effect",
+      "topic": "Factors Enabling Globalisation (Technology & Liberalisation)",
+      "front": "Suppose a country imposes a steep tax on imported smartphones. How would that affect domestic smartphone buyers and domestic producers?",
+      "back": "• Imported smartphones become costlier, so buyers face higher prices and fewer imported choices.\n• Domestic producers get temporary protection from foreign competition—showing how import taxes act as a trade barrier.",
+      "hint": "How trade barriers work in practice"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "eco-04-q-01",
+      "topic": "Meaning of Globalisation & Role of MNCs",
+      "questionType": "mcq",
+      "question": "Which statement best defines 'Globalisation'?",
+      "options": [
+        "A policy of banning all imports to protect domestic factories",
+        "The process of rapid integration or interconnection between countries through movement of goods, services, investments, and technology",
+        "Setting up local panchayats in rural districts",
+        "Replacing all private factories with government monopolies"
+      ],
+      "correctIndex": 1,
+      "explanation": "Globalisation is the rapid integration or interconnection between countries, with MNCs driving cross-border flows of goods, services, investments, and technology."
+    },
+    {
+      "id": "eco-04-q-02",
+      "topic": "Meaning of Globalisation & Role of MNCs",
+      "questionType": "case-based",
+      "question": "Cargill Foods (a large American MNC) bought over a smaller Indian company, Parakh Foods, gaining its established marketing network and four oil refineries. Which way of spreading MNC production does this illustrate?",
+      "options": [
+        "Placing small orders with cottage artisans",
+        "Buying up local companies and expanding production",
+        "Imposing a trade barrier",
+        "Using container ships for exports"
+      ],
+      "correctIndex": 1,
+      "explanation": "The most common route for MNC investments is to buy up local companies and expand production, as Cargill Foods did with Parakh Foods."
+    },
+    {
+      "id": "eco-04-q-03",
+      "topic": "Meaning of Globalisation & Role of MNCs",
+      "questionType": "mcq",
+      "question": "Which combination of factors attracts an MNC to set up a production unit in a country?",
+      "options": [
+        "High tariffs, expensive labour, and isolated markets",
+        "Closeness to markets, availability of skilled/unskilled labour at low cost, and favourable government policies",
+        "Complete absence of transport and internet links",
+        "Strict bans on foreign investment"
+      ],
+      "correctIndex": 1,
+      "explanation": "MNCs choose locations close to markets where skilled and unskilled labour is available at low cost, other production factors are assured, and government policies are favourable."
+    },
+    {
+      "id": "eco-04-q-04",
+      "topic": "Factors Enabling Globalisation (Technology & Liberalisation)",
+      "questionType": "mcq",
+      "question": "How has containerisation (placing goods in containers for ships, railways, planes, and trucks) enabled globalisation?",
+      "options": [
+        "It prevented foreign goods from entering Indian ports",
+        "It led to a huge reduction in port handling costs and increased the speed with which exports reach markets",
+        "It replaced internet and telecommunications",
+        "It stopped MNCs from outsourcing production"
+      ],
+      "correctIndex": 1,
+      "explanation": "Containers allow goods to be loaded intact across ships, trains, and trucks, sharply cutting port handling costs and speeding up global delivery."
+    },
+    {
+      "id": "eco-04-q-05",
+      "topic": "Factors Enabling Globalisation (Technology & Liberalisation)",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): After Independence in the 1950s and 1960s, India placed trade barriers on foreign trade and investment.\nReason (R): Indian industries were just coming up and needed protection from foreign import competition to survive.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "In the 1950s–1960s, India protected its nascent domestic industries by allowing imports only of essential items like machinery, fertilisers, and petroleum."
+    },
+    {
+      "id": "eco-04-q-06",
+      "topic": "Factors Enabling Globalisation (Technology & Liberalisation)",
+      "questionType": "mcq",
+      "question": "What does 'Liberalisation of foreign trade' introduced in India around 1991 mean?",
+      "options": [
+        "Increasing import taxes to 100% on all foreign products",
+        "Removing government-imposed barriers and restrictions on foreign trade and foreign investment",
+        "Banning Indian companies from exporting abroad",
+        "Stopping use of computers and satellite communication"
+      ],
+      "correctIndex": 1,
+      "explanation": "Starting around 1991, India removed barriers on foreign trade and foreign investment (liberalisation) so businesses could import/export freely and domestic producers would improve quality through global competition."
+    }
+  ]
+}

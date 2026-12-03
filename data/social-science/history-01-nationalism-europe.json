@@ -1,0 +1,351 @@
+{
+  "id": "hist-01",
+  "subject": "social-science",
+  "unit": "History (India and the Contemporary World II)",
+  "chapterNumber": 1,
+  "title": "The Rise of Nationalism in Europe",
+  "flashcards": [
+    {
+      "id": "hist-01-fc-01",
+      "type": "date-event",
+      "topic": "French Revolution & Idea of the Nation",
+      "front": "What did Frédéric Sorrieu depict in his series of four prints in 1848?",
+      "back": "His utopian vision of a world made up of 'democratic and social Republics'. The first print shows peoples of Europe and America marching in a long train offering homage to the Statue of Liberty, while shattered remains of absolutist symbols lie in the foreground.",
+      "hint": "French artist, 1848"
+    },
+    {
+      "id": "hist-01-fc-02",
+      "type": "term-definition",
+      "topic": "French Revolution & Idea of the Nation",
+      "front": "Define 'Absolutist' and 'Plebiscite' as given in NCERT.",
+      "back": "• Absolutist: A government or system of rule with no restraints on the power exercised (historically, centralised, militarised, repressive monarchical government).\n• Plebiscite: A direct vote by which all people of a region are asked to accept or reject a proposal.",
+      "hint": "New Words box in NCERT"
+    },
+    {
+      "id": "hist-01-fc-03",
+      "type": "date-event",
+      "topic": "French Revolution & Idea of the Nation",
+      "front": "List 4 measures introduced by French revolutionaries (after 1789) to create a sense of collective identity among French people.",
+      "back": "1. Ideas of la patrie (fatherland) and le citoyen (the citizen).\n2. New French tricolour flag replacing the royal standard.\n3. Estates General renamed National Assembly; new hymns composed and oaths taken.\n4. Centralised administrative system, uniform laws, abolished internal customs duties, uniform weights/measures, and French made the common language.",
+      "hint": "Think symbols, administration, and language"
+    },
+    {
+      "id": "hist-01-fc-04",
+      "type": "date-event",
+      "topic": "French Revolution & Idea of the Nation",
+      "front": "What were the key provisions of the Civil Code of 1804 (Napoleonic Code)?",
+      "back": "1. Did away with all privileges based on birth.\n2. Established equality before the law.\n3. Secured the right to property.\n4. Abolished the feudal system, freed peasants from serfdom/manorial dues, removed guild restrictions in towns, and improved transport/communication.",
+      "hint": "Exported to regions under French control"
+    },
+    {
+      "id": "hist-01-fc-05",
+      "type": "cause-effect",
+      "topic": "French Revolution & Idea of the Nation",
+      "front": "Why did initial enthusiasm for Napoleon's rule in conquered European regions soon turn to hostility?",
+      "back": "Because new administrative arrangements did not go hand in hand with political freedom. Increased taxation, censorship, and forced conscription into French armies outweighed the administrative advantages.",
+      "hint": "Taxation + censorship + forced conscription"
+    },
+    {
+      "id": "hist-01-fc-06",
+      "type": "term-definition",
+      "topic": "Making of Nationalism & Age of Revolutions (1830-1848)",
+      "front": "What did 'Liberalism' (liber = free) stand for in early 19th-century Europe, politically and economically?",
+      "back": "• Politically: Freedom for the individual, equality of all before the law, government by consent, end of autocracy and clerical privileges, a constitution, and representative government (though initially limited to property-owning men!).\n• Economically: Freedom of markets and abolition of state-imposed restrictions on movement of goods and capital.",
+      "hint": "Did political liberalism mean universal suffrage at first? No!"
+    },
+    {
+      "id": "hist-01-fc-07",
+      "type": "date-event",
+      "topic": "Making of Nationalism & Age of Revolutions (1830-1848)",
+      "front": "What happened at the Congress of Vienna in 1815, and who hosted it?",
+      "back": "Representatives of Britain, Russia, Prussia, and Austria met at Vienna (hosted by Austrian Chancellor Duke Metternich) to undo Napoleonic changes:\n• Bourbon dynasty restored in France\n• France lost annexed territories\n• Buffer states set up on France's borders (e.g., Kingdom of the Netherlands, Genoa added to Piedmont)\n• German confederation of 39 states left untouched.",
+      "hint": "Conservative order restored after Waterloo"
+    },
+    {
+      "id": "hist-01-fc-08",
+      "type": "date-event",
+      "topic": "Making of Nationalism & Age of Revolutions (1830-1848)",
+      "front": "What was the Zollverein (1834), and how did it help German unification?",
+      "back": "A customs union formed in 1834 at Prussia's initiative and joined by most German states. It abolished tariff barriers and reduced the number of currencies from over thirty to two, creating a unified economic territory.",
+      "hint": "Economic nationalism before political unification"
+    },
+    {
+      "id": "hist-01-fc-09",
+      "type": "term-definition",
+      "topic": "Making of Nationalism & Age of Revolutions (1830-1848)",
+      "front": "Who was Giuseppe Mazzini, and which two secret societies did he found?",
+      "back": "An Italian revolutionary (born in Genoa, 1805) who believed God intended nations to be the natural units of mankind and wanted Italy forged into a single unified republic.\nSecret societies: Young Italy (in Marseilles) and Young Europe (in Berne).",
+      "hint": "Metternich called him 'the most dangerous enemy of our social order'"
+    },
+    {
+      "id": "hist-01-fc-10",
+      "type": "date-event",
+      "topic": "Making of Nationalism & Age of Revolutions (1830-1848)",
+      "front": "List three major outcomes of the July 1830 upheaval and the Greek War of Independence.",
+      "back": "1. July 1830 (France): Bourbon kings overthrown by liberal revolutionaries; constitutional monarchy installed under Louis Philippe.\n2. Belgium: Sparked an uprising in Brussels leading to Belgium breaking away from the United Kingdom of the Netherlands.\n3. Greece: Mobilised European support ('cradle of European civilisation'); Treaty of Constantinople (1832) recognised Greece as an independent nation.",
+      "hint": "Metternich said: 'When France sneezes, the rest of Europe catches cold'"
+    },
+    {
+      "id": "hist-01-fc-11",
+      "type": "term-definition",
+      "topic": "Making of Nationalism & Age of Revolutions (1830-1848)",
+      "front": "What was Romanticism, and how did thinkers like Johann Gottfried Herder and the Grimm Brothers build national feeling?",
+      "back": "Romanticism was a cultural movement that criticised glorification of reason/science and focused on emotions, intuition, and mystical feelings.\n• Herder claimed true German culture (das volk) was discovered among common people via folk songs, poetry, and dances (volksgeist).\n• Grimm Brothers collected German folktales and compiled a German dictionary to oppose French domination.",
+      "hint": "Language, folk culture, and Polish music (Karol Kurpinski)"
+    },
+    {
+      "id": "hist-01-fc-12",
+      "type": "date-event",
+      "topic": "Making of Nationalism & Age of Revolutions (1830-1848)",
+      "front": "What happened in France in February 1848 and in Silesia in 1845?",
+      "back": "• Silesia (1845): Weavers revolted against contractors who drastically reduced payments.\n• Paris (Feb 1848): Food shortages and unemployment brought people to the streets; Louis Philippe fled, and a National Assembly proclaimed a Republic granting suffrage to all adult males above 21 and guaranteeing the right to work.",
+      "hint": "1848 was a year of hunger, hardship, and popular revolt"
+    },
+    {
+      "id": "hist-01-fc-13",
+      "type": "date-event",
+      "topic": "Making of Nationalism & Age of Revolutions (1830-1848)",
+      "front": "What was the Frankfurt Parliament of May 1848, and why did it fail?",
+      "back": "On 18 May 1848, 831 elected representatives convened in the Church of St Paul in Frankfurt and drafted a constitution for a German nation headed by a constitutional monarchy.\nIt failed because: (1) King Friedrich Wilhelm IV of Prussia rejected the crown, (2) aristocrats and military opposed it, (3) middle-class parliament ignored workers' demands, and (4) women were only admitted as observers without voting rights.",
+      "hint": "Held at Church of St Paul"
+    },
+    {
+      "id": "hist-01-fc-14",
+      "type": "date-event",
+      "topic": "Unification of Germany & Italy",
+      "front": "Who was the architect of German unification, and how was Germany unified in January 1871?",
+      "back": "Prussian Chief Minister Otto von Bismarck, using the Prussian army and bureaucracy, fought three wars over 7 years (with Austria, Denmark, and France) ending in Prussian victory.\nIn January 1871, in the Hall of Mirrors at Versailles, Prussian King William I was proclaimed German Emperor.",
+      "hint": "Three wars over 7 years → Jan 1871"
+    },
+    {
+      "id": "hist-01-fc-15",
+      "type": "term-definition",
+      "topic": "Unification of Germany & Italy",
+      "front": "How was Italy politically fragmented before unification, and which single state was ruled by an Italian princely house?",
+      "back": "Mid-19th-century Italy was divided into 7 states:\n• Sardinia-Piedmont: Only state ruled by an Italian princely house.\n• North: Under Austrian Habsburgs.\n• Centre: Ruled by the Pope.\n• South: Under Bourbon kings of Spain.",
+      "hint": "Sardinia-Piedmont led the unification"
+    },
+    {
+      "id": "hist-01-fc-16",
+      "type": "date-event",
+      "topic": "Unification of Germany & Italy",
+      "front": "State the roles of Cavour, Garibaldi, and Victor Emmanuel II in Italian unification (1861).",
+      "back": "• Chief Minister Cavour: Tactful diplomat who allied Sardinia-Piedmont with France and defeated Austrian forces in 1859.\n• Giuseppe Garibaldi: Led armed volunteers (Red Shirts) into South Italy and the Kingdom of the Two Sicilies in 1860, winning local peasant support to drive out Spanish rulers.\n• 1861: Victor Emmanuel II was proclaimed king of united Italy.",
+      "hint": "Diplomacy in the North (Cavour) + Volunteers in the South (Garibaldi)"
+    },
+    {
+      "id": "hist-01-fc-17",
+      "type": "date-event",
+      "topic": "Unification of Germany & Italy",
+      "front": "Why is the unification of Great Britain called a 'strange case'? Mention the Act of Union (1707) and Ireland (1801).",
+      "back": "It was NOT the result of a sudden upheaval or revolution, but a long-drawn-out parliamentary process:\n• Act of Union (1707) between England and Scotland formed the 'United Kingdom of Great Britain', letting England impose influence on Scotland (suppressing Gaelic & Highland dress).\n• Ireland (divided between Catholics and Protestants) was forcibly incorporated into the UK in 1801 after the failed 1798 revolt led by Wolfe Tone.",
+      "hint": "Union Jack, God Save Our Noble King, English language"
+    },
+    {
+      "id": "hist-01-fc-18",
+      "type": "term-definition",
+      "topic": "Visualising the Nation (Allegories)",
+      "front": "What is a female allegory of a nation? Name the allegories of France and Germany.",
+      "back": "Representing an abstract idea (a nation) as a female figure.\n• France: Marianne (underlined the idea of a people's nation; attributes from Liberty & the Republic — red cap, tricolour, cockade).\n• Germany: Germania (wears a crown of oak leaves, as German oak stands for heroism).",
+      "hint": "Marianne (France) and Germania (Germany)"
+    },
+    {
+      "id": "hist-01-fc-19",
+      "type": "term-definition",
+      "topic": "Visualising the Nation (Allegories)",
+      "front": "What do these symbols of Germania represent: Broken chains, Breastplate with eagle, Crown of oak leaves, Sword, and Olive branch around the sword?",
+      "back": "• Broken chains: Being freed\n• Breastplate with eagle: Symbol of the German empire (strength)\n• Crown of oak leaves: Heroism\n• Sword: Readiness to fight\n• Olive branch around the sword: Willingness to make peace\n(Black, red, and gold tricolour = flag of liberal-nationalists in 1848; rays of rising sun = beginning of a new era.)",
+      "hint": "NCERT Box 3 Symbols table"
+    },
+    {
+      "id": "hist-01-fc-20",
+      "type": "term-definition",
+      "topic": "Nationalism and Imperialism (Balkans)",
+      "front": "Which countries/regions made up the Balkans, and who ruled a large part of this area?",
+      "back": "Modern-day Romania, Bulgaria, Albania, Greece, Macedonia, Croatia, Bosnia-Herzegovina, Slovenia, Serbia, and Montenegro (inhabitants broadly known as the Slavs). A large part was under the control of the Ottoman Empire.",
+      "hint": "Geographical & ethnic variation in South-East Europe"
+    },
+    {
+      "id": "hist-01-fc-21",
+      "type": "cause-effect",
+      "topic": "Nationalism and Imperialism (Balkans)",
+      "front": "Why did the Balkan region become the most serious source of nationalist tension in Europe after 1871 (leading to World War I in 1914)?",
+      "back": "1. Spread of romantic nationalism + disintegration of the Ottoman Empire made the region explosive.\n2. Balkan Slavic nationalities tried to break free and also grew fiercely jealous of each other, hoping to grab more territory.\n3. Big European powers (Russia, Germany, England, Austro-Hungary) competed over trade, colonies, and influence in the Balkans, triggering a series of wars and finally WWI in 1914.",
+      "hint": "Ottoman weakening + Slavic rivalries + Big Power rivalry"
+    },
+    {
+      "id": "hist-01-fc-22",
+      "type": "term-definition",
+      "topic": "French Revolution & Idea of the Nation",
+      "front": "According to Ernst Renan (1882), what makes a nation?",
+      "back": "A nation is the culmination of a long past of endeavours, sacrifice, and devotion—a large-scale solidarity whose existence is a 'daily plebiscite' (shared glories in the past and a common will in the present).",
+      "hint": "Not solely common language, race, or religion"
+    },
+    {
+      "id": "hist-01-fc-23",
+      "type": "term-definition",
+      "topic": "Making of Nationalism & Age of Revolutions (1830-1848)",
+      "front": "Why was the Habsburg Empire (Austria-Hungary) described as a 'patchwork of many different regions and peoples'?",
+      "back": "It included Alpine regions (Tyrol, Austria, Sudetenland), Bohemia (German-speaking aristocracy), Italian-speaking Lombardy and Venetia, Hungary (half spoke Magyar, half dialects), Galicia (Polish aristocracy), plus Bohemians, Slovaks, Slovenes, Croats, and Roumans—bound together only by allegiance to the emperor.",
+      "hint": "No single shared language or collective identity"
+    },
+    {
+      "id": "hist-01-fc-24",
+      "type": "term-definition",
+      "topic": "Unification of Germany & Italy",
+      "front": "What new practices did Prussia introduce across the newly unified German state after 1871?",
+      "back": "The new German state placed strong emphasis on modernising the currency, banking, legal, and judicial systems in Germany, with Prussian measures and practices often serving as the model.",
+      "hint": "Prussian dominance in unified Germany"
+    },
+    {
+      "id": "hist-01-fc-25",
+      "type": "cause-effect",
+      "topic": "Nationalism and Imperialism (Balkans)",
+      "front": "How did nationalism change in Europe by the last quarter of the nineteenth century?",
+      "back": "Nationalism no longer retained its idealistic liberal-democratic sentiment from the first half of the century; instead it became a narrow creed with limited ends, as nationalist groups grew intolerant of each other and major powers manipulated nationalism for imperialist aims.",
+      "hint": "Allied with imperialism → disaster in 1914"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "hist-01-q-01",
+      "topic": "French Revolution & Idea of the Nation",
+      "questionType": "mcq",
+      "question": "Which of the following was NOT a feature of the Napoleonic Code (Civil Code of 1804)?",
+      "options": [
+        "Abolition of privileges based on birth",
+        "Equality before the law and right to property",
+        "Universal adult franchise including voting rights for all women",
+        "Abolition of feudal system and guild restrictions"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Napoleonic Code did away with birth privileges, secured property rights, and abolished feudalism/guilds, but it actually reduced women to the status of a minor under the authority of fathers and husbands."
+    },
+    {
+      "id": "hist-01-q-02",
+      "topic": "Making of Nationalism & Age of Revolutions (1830-1848)",
+      "questionType": "mcq",
+      "question": "Which statement correctly describes the Zollverein formed in 1834?",
+      "options": [
+        "A secret society founded by Mazzini to unify Italy",
+        "A customs union initiated by Prussia that abolished tariff barriers and reduced currencies from over 30 to 2",
+        "The treaty that granted independence to Greece",
+        "An assembly of 831 elected representatives in Frankfurt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zollverein (1834) was a German customs union led by Prussia that abolished tariff barriers and cut over thirty currencies down to two."
+    },
+    {
+      "id": "hist-01-q-03",
+      "topic": "Making of Nationalism & Age of Revolutions (1830-1848)",
+      "questionType": "mcq",
+      "question": "Arrange the following events in correct chronological order:\nI. Treaty of Vienna\nII. Treaty of Constantinople recognising Greek independence\nIII. Formation of Zollverein\nIV. Frankfurt Parliament convened",
+      "options": [
+        "I → II → III → IV",
+        "I → III → II → IV",
+        "II → I → III → IV",
+        "I → II → IV → III"
+      ],
+      "correctIndex": 0,
+      "explanation": "Treaty of Vienna (1815) → Treaty of Constantinople (1832) → Zollverein (1834) → Frankfurt Parliament (May 1848)."
+    },
+    {
+      "id": "hist-01-q-04",
+      "topic": "Making of Nationalism & Age of Revolutions (1830-1848)",
+      "questionType": "mcq",
+      "question": "Who remarked, 'When France sneezes, the rest of Europe catches cold'?",
+      "options": [
+        "Otto von Bismarck",
+        "Giuseppe Mazzini",
+        "Duke Metternich",
+        "Count Cavour"
+      ],
+      "correctIndex": 2,
+      "explanation": "Austrian Chancellor Duke Metternich said this after the July 1830 revolution in France sparked uprisings elsewhere in Europe (such as in Brussels)."
+    },
+    {
+      "id": "hist-01-q-05",
+      "topic": "Unification of Germany & Italy",
+      "questionType": "mcq",
+      "question": "In January 1871, who was proclaimed the German Emperor in a ceremony held at the Hall of Mirrors in Versailles?",
+      "options": [
+        "Otto von Bismarck",
+        "Friedrich Wilhelm IV",
+        "Kaiser William I of Prussia",
+        "Victor Emmanuel II"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prussian King William I was proclaimed German Emperor at Versailles in January 1871 after Otto von Bismarck led Prussia to victory in three wars."
+    },
+    {
+      "id": "hist-01-q-06",
+      "topic": "Unification of Germany & Italy",
+      "questionType": "mcq",
+      "question": "Before Italian unification, which of the seven Italian states was the ONLY one ruled by an Italian princely house?",
+      "options": [
+        "Kingdom of the Two Sicilies",
+        "Lombardy-Venetia",
+        "Papal States",
+        "Sardinia-Piedmont"
+      ],
+      "correctIndex": 3,
+      "explanation": "Only Sardinia-Piedmont was ruled by an Italian princely house; the north was under Austrian Habsburgs, the centre under the Pope, and the south under Bourbon kings of Spain."
+    },
+    {
+      "id": "hist-01-q-07",
+      "topic": "Unification of Germany & Italy",
+      "questionType": "case-based",
+      "question": "In 1707, an Act between England and Scotland created the 'United Kingdom of Great Britain', and in 1801 another region was forcibly incorporated after a failed revolt by Wolfe Tone. Name that region incorporated in 1801:",
+      "options": [
+        "Wales",
+        "Ireland",
+        "Belgium",
+        "Silesia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ireland was forcibly incorporated into the United Kingdom in 1801 after the failed 1798 revolt led by Wolfe Tone and his United Irishmen."
+    },
+    {
+      "id": "hist-01-q-08",
+      "topic": "Visualising the Nation (Allegories)",
+      "questionType": "mcq",
+      "question": "In the female allegory 'Germania', what does the 'crown of oak leaves' signify?",
+      "options": [
+        "Being freed from slavery",
+        "Willingness to make peace",
+        "Heroism",
+        "Beginning of a new era"
+      ],
+      "correctIndex": 2,
+      "explanation": "Germania wears a crown of oak leaves because the German oak stands for heroism. (Broken chains = being freed; olive branch around sword = willingness to make peace.)"
+    },
+    {
+      "id": "hist-01-q-09",
+      "topic": "Making of Nationalism & Age of Revolutions (1830-1848)",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): In the Frankfurt Parliament of 1848, women were denied suffrage rights and admitted only as observers in the visitors' gallery.\nReason (R): The issue of extending political rights to women was controversial within the liberal movement itself.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Although women actively formed political associations and participated in 1848, liberal men remained divided over women's political rights, relegating women to the visitors' gallery at St Paul's Church."
+    },
+    {
+      "id": "hist-01-q-10",
+      "topic": "Nationalism and Imperialism (Balkans)",
+      "questionType": "cause-effect",
+      "question": "Why did the Balkan region become an explosive powder keg before 1914?",
+      "options": [
+        "Because the Balkans had no ethnic or linguistic diversity",
+        "Because Ottoman disintegration, Slavic nationalist rivalries, and big European power competition collided there",
+        "Because Napoleon annexed the Balkans in 1815",
+        "Because the Balkan states formed a single peaceful customs union"
+      ],
+      "correctIndex": 1,
+      "explanation": "As the Ottoman Empire weakened, Balkan Slavic groups fought for independence and territory against each other while Russia, Germany, England, and Austro-Hungary competed for influence—leading to WWI in 1914."
+    }
+  ]
+}

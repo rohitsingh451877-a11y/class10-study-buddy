@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0f1c">
+  <meta name="description" content="Active recall study buddy for CBSE Class 10 Board Exams (Social Science, Biology, Chemistry). Flashcards with spaced repetition, timed CBSE quizzes, and weak topic practice.">
+  <title>Class 10 Recall — CBSE Study Buddy</title>
+  <link rel="stylesheet" href="css/theme.css?v=4">
+  <link rel="stylesheet" href="css/app.css?v=4">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar" role="banner">
+      <div class="topbar-inner">
+        <div class="topbar-left">
+          <button id="nav-back-btn" class="icon-btn hidden" type="button" aria-label="Go back">
+            <span aria-hidden="true">←</span>
+          </button>
+          <a href="#/" class="brand" id="brand-link">
+            <span class="brand-badge" aria-hidden="true">10</span>
+            <span class="brand-text">
+              <span class="brand-title">Study Buddy</span>
+              <span class="brand-sub">CBSE Class 10 Recall</span>
+            </span>
+          </a>
+        </div>
+        <div class="topbar-actions">
+          <button id="weak-topics-nav-btn" class="pill-btn hidden" type="button" aria-label="Open Weak Topics">
+            <span aria-hidden="true">🎯</span>
+            <span>Weak</span>
+            <span id="weak-count-badge" class="badge-count">0</span>
+          </button>
+          <button id="theme-toggle-btn" class="icon-btn" type="button" aria-label="Switch to dark mode" title="Toggle light/dark mode">
+            <span id="theme-icon" aria-hidden="true">🌙</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app" class="main-content" role="main" tabindex="-1">
+      <div class="loading-state">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Loading your study desk…</p>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <span>Class 10 Study Buddy · Active Recall for CBSE 2026–27</span>
+      <span>Progress saved locally on this device</span>
+    </footer>
+  </div>
+
+  <script type="module" src="js/app.js?v=4"></script>
+</body>
+</html>

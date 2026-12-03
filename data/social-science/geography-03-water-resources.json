@@ -1,0 +1,449 @@
+{
+  "id": "geo-03",
+  "subject": "social-science",
+  "unit": "Geography (Contemporary India II)",
+  "chapterNumber": 3,
+  "title": "Water Resources",
+  "flashcards": [
+    {
+      "id": "geo-03-fc-01",
+      "type": "term-definition",
+      "topic": "Water Scarcity & Need for Conservation",
+      "front": "How much of the Earth's surface is covered with water, and why is freshwater still scarce?",
+      "back": "Three-fourths (about 75%) of Earth's surface is covered with water, but only a small proportion is freshwater that can be put to use (mainly from surface runoff and groundwater renewed by the hydrological cycle). Over-exploitation, excessive use, and unequal access among social groups cause water scarcity.",
+      "hint": "Most water on Earth is salty ocean water"
+    },
+    {
+      "id": "geo-03-fc-02",
+      "type": "cause-effect",
+      "topic": "Water Scarcity & Need for Conservation",
+      "front": "Give two quantitative reasons and one qualitative reason for water scarcity in India.",
+      "back": "• Quantitative: (1) Large growing population needing more water for domestic use and irrigated agriculture (dry-season farming over-exploits groundwater via private wells/tubewells); (2) Intensive industrialisation and urbanisation.\n• Qualitative: Even where water is ample, domestic and industrial wastes, chemicals, pesticides, and fertilisers pollute it, making it hazardous for human use.",
+      "hint": "Quantity vs Quality"
+    },
+    {
+      "id": "geo-03-fc-03",
+      "type": "term-definition",
+      "topic": "Water Scarcity & Need for Conservation",
+      "front": "What are the objectives of the Jal Jeevan Mission (JJM) and Atal Bhujal Yojana (Atal Jal)?",
+      "back": "• Jal Jeevan Mission (JJM): Ensure assured supply of potable piped water at 55 litres per capita per day to every rural household on a long-term basis via functional tap connections.\n• Atal Bhujal Yojana (Atal Jal): Implemented in water-stressed regions across 7 states (Gujarat, Haryana, Karnataka, MP, Maharashtra, Rajasthan, UP) to improve groundwater governance and conservation behaviour.",
+      "hint": "JJM = 55 L/person/day rural tap water; Atal Jal = groundwater governance"
+    },
+    {
+      "id": "geo-03-fc-04",
+      "type": "date-event",
+      "topic": "Multi-Purpose River Projects (Pros & Cons)",
+      "front": "Name 4 ancient hydraulic structures of India mentioned in NCERT Geography Ch. 3.",
+      "back": "1. Sringaverapura (near Allahabad, 1st century BC): Sophisticated water harvesting system channelling Ganga flood water.\n2. Chandragupta Maurya's time: Dams, lakes, and irrigation systems extensively built.\n3. Bhopal Lake (11th century): One of the largest artificial lakes of its time.\n4. Hauz Khas tank (Delhi, 14th century): Constructed by Iltutmish to supply water to Siri Fort area.",
+      "hint": "1st century BC to 14th century AD"
+    },
+    {
+      "id": "geo-03-fc-05",
+      "type": "term-definition",
+      "topic": "Multi-Purpose River Projects (Pros & Cons)",
+      "front": "What is a dam, and why did Jawaharlal Nehru call dams the 'temples of modern India'?",
+      "back": "A dam is a barrier across flowing water that obstructs, directs, or retards the flow, often creating a reservoir/impoundment.\nJawaharlal Nehru proclaimed them 'temples of modern India' because he believed multi-purpose projects would integrate agricultural/village development with rapid industrialisation and urban growth.",
+      "hint": "Named for combining agriculture + industry"
+    },
+    {
+      "id": "geo-03-fc-06",
+      "type": "term-definition",
+      "topic": "Multi-Purpose River Projects (Pros & Cons)",
+      "front": "List 5 uses of Multi-Purpose River Projects.",
+      "back": "1. Irrigation\n2. Electricity generation (hydroelectricity)\n3. Water supply for domestic and industrial uses\n4. Flood control\n5. Recreation, inland navigation, and fish breeding",
+      "hint": "That's why they are called 'multi-purpose'"
+    },
+    {
+      "id": "geo-03-fc-07",
+      "type": "cause-effect",
+      "topic": "Multi-Purpose River Projects (Pros & Cons)",
+      "front": "List 4 ecological and social disadvantages of large multi-purpose river dams.",
+      "back": "1. Regulating/damming rivers affects natural flow, causing excessive sedimentation at the reservoir bottom and poorer rockier stream beds (starving floodplains of fertile silt).\n2. Fragments rivers, making it hard for aquatic fauna to migrate and spawn.\n3. Submerges existing vegetation and soil, causing decomposition.\n4. Large-scale displacement of local communities (triggering movements like Narmada Bachao Andolan & Tehri Dam Andolan), plus inter-state water disputes (e.g., Krishna-Godavari dispute) and changes in cropping patterns toward water-intensive crops (soil salinisation).",
+      "hint": "Silt loss + aquatic migration blocked + displacement + salinisation"
+    },
+    {
+      "id": "geo-03-fc-08",
+      "type": "cause-effect",
+      "topic": "Multi-Purpose River Projects (Pros & Cons)",
+      "front": "How can dams that were built to control floods paradoxically trigger floods?",
+      "back": "Due to sedimentation in the reservoir, storage capacity decreases. During heavy rains, authorities are forced to release huge volumes of water suddenly, causing devastating floods (as seen in Maharashtra and Gujarat in 2006) and washing away topsoil.",
+      "hint": "Reservoir sedimentation + sudden release during heavy rain"
+    },
+    {
+      "id": "geo-03-fc-09",
+      "type": "term-definition",
+      "topic": "Multi-Purpose River Projects (Pros & Cons)",
+      "front": "What is the Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)?",
+      "back": "A programme aimed at ensuring protective irrigation access to all agricultural farms ('Har Khet Ko Pani') and enhancing water-use efficiency ('Per Drop More Crop') through sustainable conservation practices.",
+      "hint": "Har Khet Ko Pani + Per Drop More Crop"
+    },
+    {
+      "id": "geo-03-fc-10",
+      "type": "term-definition",
+      "topic": "Rainwater Harvesting Methods",
+      "front": "Match the traditional Indian water harvesting systems to their regions:\n(a) Guls or Kuls\n(b) Inundation channels\n(c) Khadins and Johads\n(d) Rooftop rainwater harvesting",
+      "back": "(a) Guls / Kuls → Diversion channels in hill and mountainous regions (Western Himalayas) for agriculture.\n(b) Inundation channels → Flood plains of Bengal to irrigate fields.\n(c) Khadins (Jaisalmer) & Johads (other parts of Rajasthan) → Rain-fed storage structures allowing water to moisten soil.\n(d) Rooftop rainwater harvesting → Commonly practised in Rajasthan to store drinking water.",
+      "hint": "Himalayas, Bengal, Rajasthan"
+    },
+    {
+      "id": "geo-03-fc-11",
+      "type": "term-definition",
+      "topic": "Rainwater Harvesting Methods",
+      "front": "What are 'Tankas' in Bikaner, Phalodi, and Barmer (Rajasthan), and what is 'Palar Pani'?",
+      "back": "• Tankas: Underground rooms/tanks built inside main houses or courtyards, connected to sloping roofs by pipes to store rainwater for drinking (while also cooling adjacent underground rooms in summer).\n• Palar Pani: The local term in Rajasthan for rainwater, considered the purest form of natural water.",
+      "hint": "Underground drinking-water tanks + cooling"
+    },
+    {
+      "id": "geo-03-fc-12",
+      "type": "term-definition",
+      "topic": "Rainwater Harvesting Methods",
+      "front": "Why is Gendathur village in Mysuru (Karnataka) famous in NCERT?",
+      "back": "Nearly 200 households in Gendathur installed rooftop rainwater harvesting systems. With ~1,000 mm annual rainfall and 80% collection efficiency, each house harvests ~50,000 litres annually, making the village rich in rainwater.",
+      "hint": "200 households harvesting ~50,000 litres each"
+    },
+    {
+      "id": "geo-03-fc-13",
+      "type": "term-definition",
+      "topic": "Rainwater Harvesting Methods",
+      "front": "Which Indian state is the FIRST to make rooftop rainwater harvesting structures compulsory for all houses across the state?",
+      "back": "Tamil Nadu (with legal provisions to punish defaulters).",
+      "hint": "Southern coastal state"
+    },
+    {
+      "id": "geo-03-fc-14",
+      "type": "term-definition",
+      "topic": "Rainwater Harvesting Methods",
+      "front": "What is Bamboo Drip Irrigation, and in which state is it a 200-year-old practice?",
+      "back": "A system in Meghalaya where stream and spring water is tapped using bamboo pipes over hundreds of metres and reduced down to 20–80 drops per minute right at the roots of plants (e.g., black pepper/betel).",
+      "hint": "Meghalaya; 18–20 litres reduced to 20–80 drops/minute"
+    },
+    {
+      "id": "geo-03-fc-15",
+      "type": "term-definition",
+      "topic": "Major Dams on Indian Rivers (Map Work)",
+      "front": "Locate Salal Dam and Bhakra Nangal Dam (river + state/region).",
+      "back": "• Salal Dam: River Chenab, Jammu & Kashmir.\n• Bhakra Nangal Dam: River Sutlej (Satluj), Himachal Pradesh / Punjab border.",
+      "hint": "Northernmost CBSE map dams"
+    },
+    {
+      "id": "geo-03-fc-16",
+      "type": "term-definition",
+      "topic": "Major Dams on Indian Rivers (Map Work)",
+      "front": "Locate Tehri Dam and Rana Pratap Sagar Dam (river + state).",
+      "back": "• Tehri Dam: River Bhagirathi, Uttarakhand.\n• Rana Pratap Sagar Dam: River Chambal, Rajasthan.",
+      "hint": "Himalayan Uttarakhand vs Chambal in Rajasthan"
+    },
+    {
+      "id": "geo-03-fc-17",
+      "type": "term-definition",
+      "topic": "Major Dams on Indian Rivers (Map Work)",
+      "front": "Locate Sardar Sarovar Dam and Hirakud Dam (river + state).",
+      "back": "• Sardar Sarovar Dam: River Narmada, Gujarat.\n• Hirakud Dam: River Mahanadi, Odisha.",
+      "hint": "West coast Narmada vs East coast Mahanadi"
+    },
+    {
+      "id": "geo-03-fc-18",
+      "type": "term-definition",
+      "topic": "Major Dams on Indian Rivers (Map Work)",
+      "front": "Locate Nagarjuna Sagar Dam and Tungabhadra Dam (river + state).",
+      "back": "• Nagarjuna Sagar Dam: River Krishna, Telangana / Andhra Pradesh border.\n• Tungabhadra Dam: River Tungabhadra (tributary of Krishna), Karnataka.",
+      "hint": "Peninsular South India dams"
+    },
+    {
+      "id": "geo-03-fc-19",
+      "type": "cause-effect",
+      "topic": "Water Scarcity & Need for Conservation",
+      "front": "Why has the practice of rooftop rainwater harvesting declined in parts of western Rajasthan today?",
+      "back": "Because plenty of water is now available due to the perennial Indira Gandhi Canal (though some houses still maintain tankas because they dislike the taste of tap water).",
+      "hint": "Indira Gandhi Canal"
+    },
+    {
+      "id": "geo-03-fc-20",
+      "type": "cause-effect",
+      "topic": "Multi-Purpose River Projects (Pros & Cons)",
+      "front": "What caused the Krishna–Godavari water dispute between Karnataka, Andhra Pradesh, and Maharashtra?",
+      "back": "Karnataka and Andhra Pradesh objected to the diversion of more water at Koyna by the Maharashtra government for a multipurpose project, which would reduce downstream flow in their states with adverse consequences for agriculture and industry.",
+      "hint": "Koyna dam diversion in Maharashtra"
+    },
+    {
+      "id": "geo-03-fc-21",
+      "type": "term-definition",
+      "topic": "Multi-Purpose River Projects (Pros & Cons)",
+      "front": "What proportion of India's total electricity comes from hydroelectric power (according to NCERT)?",
+      "back": "Hydroelectric power contributes approximately 22 per cent of the total electricity produced in India.",
+      "hint": "~22%"
+    },
+    {
+      "id": "geo-03-fc-22",
+      "type": "cause-effect",
+      "topic": "Water Scarcity & Need for Conservation",
+      "front": "How do housing societies and colonies in cities contribute to groundwater depletion even in high-rainfall areas?",
+      "back": "Many urban housing colonies have their own groundwater pumping devices (borewells) to meet water needs, over-exploiting fragile groundwater resources while paved urban surfaces prevent rainwater percolation.",
+      "hint": "Private borewells + paved surfaces"
+    },
+    {
+      "id": "geo-03-fc-23",
+      "type": "cause-effect",
+      "topic": "Multi-Purpose River Projects (Pros & Cons)",
+      "front": "What social movements arose against large dams in India, and who suffers most from displacement?",
+      "back": "Movements: Narmada Bachao Andolan and Tehri Dam Andolan.\nLocal communities (often tribal/poor peasants) lose their land, livelihood, and meagre access/control over resources for the greater good of the nation—while landowners, industrialists, and urban centres gain most of the benefits.",
+      "hint": "Displacement without proportional benefit"
+    },
+    {
+      "id": "geo-03-fc-24",
+      "type": "term-definition",
+      "topic": "Rainwater Harvesting Methods",
+      "front": "Name the capital of Meghalaya where nearly every household has a rooftop rainwater harvesting structure despite heavy nearby rainfall.",
+      "back": "Shillong (about 55 km from Cherapunjee and Mawsynram, the wettest places in the world, yet Shillong faces acute water shortage; rooftop harvesting meets 15–25% of total household water requirement).",
+      "hint": "Located just ~55 km from Mawsynram"
+    },
+    {
+      "id": "geo-03-fc-25",
+      "type": "term-definition",
+      "topic": "Water Scarcity & Need for Conservation",
+      "front": "How does irrigation relate to dry-season agriculture and food security?",
+      "back": "Irrigated agriculture is the largest consumer of water; expanding dry-season irrigated areas helps produce more food for a growing population, which makes drought-resistant crops and dry farming techniques essential to curb groundwater overuse.",
+      "hint": "Largest water consumer = irrigated agriculture"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "geo-03-q-01",
+      "topic": "Water Scarcity & Need for Conservation",
+      "questionType": "mcq",
+      "question": "Which government mission aims to provide assured potable piped water at 55 litres per capita per day to every rural household?",
+      "options": [
+        "Atal Bhujal Yojana",
+        "Jal Jeevan Mission (JJM)",
+        "Pradhan Mantri Krishi Sinchayee Yojana",
+        "Narmada Bachao Andolan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jal Jeevan Mission (JJM) targets functional household tap connections delivering 55 litres per capita per day to every rural household."
+    },
+    {
+      "id": "geo-03-q-02",
+      "topic": "Multi-Purpose River Projects (Pros & Cons)",
+      "questionType": "mcq",
+      "question": "Who built the 14th-century tank in Hauz Khas, Delhi, to supply water to the Siri Fort area?",
+      "options": [
+        "Chandragupta Maurya",
+        "Iltutmish",
+        "Akbar",
+        "Jawaharlal Nehru"
+      ],
+      "correctIndex": 1,
+      "explanation": "In the 14th century, the tank in Hauz Khas, Delhi, was constructed by Iltutmish for supplying water to the Siri Fort area."
+    },
+    {
+      "id": "geo-03-q-03",
+      "topic": "Multi-Purpose River Projects (Pros & Cons)",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Multi-purpose river projects have faced growing opposition and scrutiny in recent years.\nReason (R): Damming rivers disrupts natural sediment flow, fragments aquatic habitats, displaces local communities, and can worsen floods during heavy rains.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ecological harm (sediment trapping, blocked fish migration) and social displacement led to movements like Narmada Bachao Andolan and Tehri Dam Andolan."
+    },
+    {
+      "id": "geo-03-q-04",
+      "topic": "Rainwater Harvesting Methods",
+      "questionType": "mcq",
+      "question": "In the Western Himalayas, diversion channels built by villagers for agriculture are locally known as:",
+      "options": [
+        "Khadins",
+        "Tankas",
+        "Guls or Kuls",
+        "Johads"
+      ],
+      "correctIndex": 2,
+      "explanation": "People built diversion channels called 'guls' or 'kuls' in the Western Himalayas for agriculture. (Khadins, Johads, and Tankas are in Rajasthan.)"
+    },
+    {
+      "id": "geo-03-q-05",
+      "topic": "Rainwater Harvesting Methods",
+      "questionType": "mcq",
+      "question": "Which Indian state was the FIRST to make rooftop rainwater harvesting structures compulsory for all houses across the state?",
+      "options": [
+        "Rajasthan",
+        "Karnataka",
+        "Tamil Nadu",
+        "Meghalaya"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tamil Nadu is the first state in India to make rooftop rainwater harvesting structures compulsory for all houses, with legal penalties for defaulters."
+    },
+    {
+      "id": "geo-03-q-06",
+      "topic": "Rainwater Harvesting Methods",
+      "questionType": "case-based",
+      "question": "In a backward village in Mysuru (Karnataka), nearly 200 households installed rooftop rainwater harvesting systems, collecting about 50,000 litres per house annually. Name this village:",
+      "options": [
+        "Phalodi",
+        "Gendathur",
+        "Sringaverapura",
+        "Bikaner"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gendathur, a remote village in Mysuru, Karnataka, became famous for ~200 households adopting rooftop rainwater harvesting."
+    },
+    {
+      "id": "geo-03-q-07",
+      "topic": "Rainwater Harvesting Methods",
+      "questionType": "mcq",
+      "question": "Bamboo drip irrigation—a 200-year-old system tapping stream and spring water via bamboo pipes—is practised in:",
+      "options": [
+        "Uttarakhand",
+        "Meghalaya",
+        "Rajasthan",
+        "Odisha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Farmers in Meghalaya use the 200-year-old bamboo drip irrigation system to carry stream water over hills down to 20–80 drops per minute at plant roots."
+    },
+    {
+      "id": "geo-03-q-08",
+      "topic": "Major Dams on Indian Rivers (Map Work)",
+      "questionType": "map-based",
+      "question": "Which dam is built on the Mahanadi River in Odisha?",
+      "options": [
+        "Tehri Dam",
+        "Hirakud Dam",
+        "Sardar Sarovar Dam",
+        "Salal Dam"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hirakud Dam is built on the Mahanadi River in Odisha."
+    },
+    {
+      "id": "geo-03-q-09",
+      "topic": "Major Dams on Indian Rivers (Map Work)",
+      "questionType": "map-based",
+      "question": "Match the dam correctly to its river:\nI. Salal Dam — ?\nII. Sardar Sarovar Dam — ?\nIII. Rana Pratap Sagar Dam — ?",
+      "options": [
+        "I-Chenab, II-Narmada, III-Chambal",
+        "I-Sutlej, II-Krishna, III-Bhagirathi",
+        "I-Bhagirathi, II-Mahanadi, III-Chenab",
+        "I-Chambal, II-Narmada, III-Tungabhadra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Salal = Chenab (J&K); Sardar Sarovar = Narmada (Gujarat); Rana Pratap Sagar = Chambal (Rajasthan)."
+    },
+    {
+      "id": "geo-03-q-10",
+      "topic": "Major Dams on Indian Rivers (Map Work)",
+      "questionType": "map-based",
+      "question": "Which dam on the Bhagirathi River in Uttarakhand is part of the CBSE Class 10 Geography map syllabus?",
+      "options": [
+        "Bhakra Nangal Dam",
+        "Tehri Dam",
+        "Nagarjuna Sagar Dam",
+        "Tungabhadra Dam"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tehri Dam is built on the Bhagirathi River in Uttarakhand. (Bhakra Nangal = Sutlej; Nagarjuna Sagar = Krishna; Tungabhadra = Tungabhadra.)"
+    }
+  ],
+  "mapPoints": [
+    {
+      "id": "geo-03-map-salal",
+      "name": "Salal Dam",
+      "category": "dam",
+      "categoryLabel": "Major Dam",
+      "x": 181.7,
+      "y": 261.4,
+      "radius": 32,
+      "state": "Jammu & Kashmir (Chenab)",
+      "prompt": "Tap the location of Salal Dam on the Chenab River in Jammu & Kashmir.",
+      "explanation": "Salal Dam — Chenab River, Jammu & Kashmir."
+    },
+    {
+      "id": "geo-03-map-bhakra",
+      "name": "Bhakra Nangal Dam",
+      "category": "dam",
+      "categoryLabel": "Major Dam",
+      "x": 222.7,
+      "y": 309.4,
+      "radius": 32,
+      "state": "HP / Punjab (Sutlej)",
+      "prompt": "Tap the location of Bhakra Nangal Dam on the Sutlej River.",
+      "explanation": "Bhakra Nangal Dam — Sutlej River, Himachal Pradesh / Punjab border."
+    },
+    {
+      "id": "geo-03-map-tehri",
+      "name": "Tehri Dam",
+      "category": "dam",
+      "categoryLabel": "Major Dam",
+      "x": 271.6,
+      "y": 338.3,
+      "radius": 32,
+      "state": "Uttarakhand (Bhagirathi)",
+      "prompt": "Tap the location of Tehri Dam on the Bhagirathi River in Uttarakhand.",
+      "explanation": "Tehri Dam — Bhagirathi River, Uttarakhand."
+    },
+    {
+      "id": "geo-03-map-rana",
+      "name": "Rana Pratap Sagar Dam",
+      "category": "dam",
+      "categoryLabel": "Major Dam",
+      "x": 212.6,
+      "y": 478.2,
+      "radius": 32,
+      "state": "Rajasthan (Chambal)",
+      "prompt": "Tap the location of Rana Pratap Sagar Dam on the Chambal River in Rajasthan.",
+      "explanation": "Rana Pratap Sagar Dam — Chambal River, Rajasthan."
+    },
+    {
+      "id": "geo-03-map-sardar",
+      "name": "Sardar Sarovar Dam",
+      "category": "dam",
+      "categoryLabel": "Major Dam",
+      "x": 179.3,
+      "y": 558.2,
+      "radius": 32,
+      "state": "Gujarat (Narmada)",
+      "prompt": "Tap the location of Sardar Sarovar Dam on the Narmada River in Gujarat.",
+      "explanation": "Sardar Sarovar Dam — Narmada River, Gujarat."
+    },
+    {
+      "id": "geo-03-map-hirakud",
+      "name": "Hirakud Dam",
+      "category": "dam",
+      "categoryLabel": "Major Dam",
+      "x": 390.2,
+      "y": 562.7,
+      "radius": 32,
+      "state": "Odisha (Mahanadi)",
+      "prompt": "Tap the location of Hirakud Dam on the Mahanadi River in Odisha.",
+      "explanation": "Hirakud Dam — Mahanadi River, Odisha."
+    },
+    {
+      "id": "geo-03-map-nagarjuna",
+      "name": "Nagarjuna Sagar Dam",
+      "category": "dam",
+      "categoryLabel": "Major Dam",
+      "x": 297.6,
+      "y": 694.3,
+      "radius": 32,
+      "state": "Telangana / AP (Krishna)",
+      "prompt": "Tap the location of Nagarjuna Sagar Dam on the Krishna River.",
+      "explanation": "Nagarjuna Sagar Dam — Krishna River, Telangana / Andhra Pradesh border."
+    },
+    {
+      "id": "geo-03-map-tungabhadra",
+      "name": "Tungabhadra Dam",
+      "category": "dam",
+      "categoryLabel": "Major Dam",
+      "x": 241.5,
+      "y": 730.7,
+      "radius": 32,
+      "state": "Karnataka (Tungabhadra)",
+      "prompt": "Tap the location of Tungabhadra Dam in Karnataka.",
+      "explanation": "Tungabhadra Dam — Tungabhadra River, Karnataka."
+    }
+  ]
+}

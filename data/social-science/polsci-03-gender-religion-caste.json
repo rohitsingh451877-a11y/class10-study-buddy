@@ -1,0 +1,351 @@
+{
+  "id": "pol-03",
+  "subject": "social-science",
+  "unit": "Political Science (Democratic Politics II)",
+  "chapterNumber": 3,
+  "title": "Gender, Religion and Caste",
+  "flashcards": [
+    {
+      "id": "pol-03-fc-01",
+      "type": "term-definition",
+      "topic": "Gender Division & Women's Political Representation",
+      "front": "What is 'Sexual Division of Labour'?",
+      "back": "A system in which all work inside the home is either done by the women of the family, or organised by them through domestic helpers, while men do work outside the home (even though when paid, men happily work as tailors or cooks in hotels!).",
+      "hint": "Based on social expectations, not biology"
+    },
+    {
+      "id": "pol-03-fc-02",
+      "type": "term-definition",
+      "topic": "Gender Division & Women's Political Representation",
+      "front": "Define 'Feminist' and 'Patriarchy' as given in NCERT.",
+      "back": "• Feminist: A woman or a man who believes in equal rights and opportunities for women and men.\n• Patriarchy: Literally, rule by father—a system that values men more and gives them power over women.",
+      "hint": "Feminist movements demand equal rights & opportunities"
+    },
+    {
+      "id": "pol-03-fc-03",
+      "type": "date-event",
+      "topic": "Gender Division & Women's Political Representation",
+      "front": "What does the Equal Remuneration Act of 1976 provide, and what happens in practice?",
+      "back": "The Equal Remuneration Act (1976) provides that equal wages should be paid to equal work.\nHowever, in almost all areas of work (sports, cinema, factories, fields), women are still paid less than men even when both do exactly the same work.",
+      "hint": "Equal wages for equal work (1976)"
+    },
+    {
+      "id": "pol-03-fc-04",
+      "type": "term-definition",
+      "topic": "Gender Division & Women's Political Representation",
+      "front": "Give 4 indicators of women's disadvantage in India cited in NCERT.",
+      "back": "1. Literacy: Women's literacy rate is 54% compared to 76% among men (fewer girls go for higher studies).\n2. Unpaid & underpaid work: Women work on average >1 hour more per day than men, yet much of their domestic work is unpaid and unvalued.\n3. Skewed Child Sex Ratio: Fell to 919 girls per 1,000 boys nationally (below 850 or even 800 in some states) due to sex-selective abortion.\n4. Harassment/violence against women in both rural and urban areas.",
+      "hint": "54% vs 76% literacy; 919 child sex ratio"
+    },
+    {
+      "id": "pol-03-fc-05",
+      "type": "term-definition",
+      "topic": "Gender Division & Women's Political Representation",
+      "front": "What was the share of elected women members in the Lok Sabha in 2019 and in State Assemblies?",
+      "back": "• Lok Sabha: Crossed double digits significantly for the first time in 2019, reaching 14.36% of total strength.\n• State Assemblies: Less than 5%.\n(India was among the bottom group of nations in the world, behind developing countries in Africa and Latin America.)",
+      "hint": "14.36% (Lok Sabha 2019), <5% (State Assemblies)"
+    },
+    {
+      "id": "pol-03-fc-06",
+      "type": "date-event",
+      "topic": "Gender Division & Women's Political Representation",
+      "front": "How were women ensured political representation in local governments vs Parliament/Assemblies (2023 Act)?",
+      "back": "• Local bodies (1992): 1/3rd (33%) of seats in panchayats and municipalities reserved for women → over 10 lakh elected women representatives.\n• Parliament & Assemblies (2023): The Nari Shakti Vandan Adhiniyam (Women's Reservation Act, 2023) was passed, reserving 33% seats for women in Lok Sabha, State Legislative Assemblies, and Delhi Assembly.",
+      "hint": "Nari Shakti Vandan Adhiniyam (2023)"
+    },
+    {
+      "id": "pol-03-fc-07",
+      "type": "term-definition",
+      "topic": "Religion, Communalism & Secular State",
+      "front": "What did Mahatma Gandhi mean when he said religion can never be separated from politics?",
+      "back": "He did NOT mean any particular religion like Hinduism or Islam, but moral values that inform all religions—believing politics must be guided by ethics drawn from religion.",
+      "hint": "Ethics & moral values, not religious dominance"
+    },
+    {
+      "id": "pol-03-fc-08",
+      "type": "term-definition",
+      "topic": "Religion, Communalism & Secular State",
+      "front": "What is 'Communalism', and what core flawed ideas define communal politics?",
+      "back": "Communalism arises when religion is seen as the basis of the nation, and one religion is pitted against another.\nCommunal politics believes: followers of a religion must belong to one community with identical fundamental interests; people of different religions cannot belong to the same social community; and either one dominates or they form separate nations.",
+      "hint": "Religion treated as the sole basis of nationhood"
+    },
+    {
+      "id": "pol-03-fc-09",
+      "type": "term-definition",
+      "topic": "Religion, Communalism & Secular State",
+      "front": "List the four forms that Communalism can take in politics.",
+      "back": "1. Everyday beliefs: Religious prejudices, stereotypes of religious communities, belief in superiority of one's religion.\n2. Quest for political dominance: Majoritarian dominance (for majority community) or desire for a separate political unit (for minority).\n3. Political mobilisation on religious lines: Using sacred symbols, religious leaders, emotional appeals, and fear to unite voters of one religion.\n4. Ugly communal violence, riots, and massacre (as at Partition and post-independence).",
+      "hint": "Prejudice → Dominance → Mobilisation → Violence"
+    },
+    {
+      "id": "pol-03-fc-10",
+      "type": "term-definition",
+      "topic": "Religion, Communalism & Secular State",
+      "front": "List the four constitutional features that make India a Secular State.",
+      "back": "1. No official religion for the Indian state (unlike Buddhism in Sri Lanka, Islam in Pakistan, or Christianity in England).\n2. Freedom to all individuals and communities to profess, practice, and propagate any religion, or not to follow any.\n3. Constitution prohibits discrimination on grounds of religion.\n4. Constitution allows the state to intervene in religious matters to ensure equality within religious communities (e.g., banning untouchability).",
+      "hint": "No official religion + Freedom + Non-discrimination + Reform intervention"
+    },
+    {
+      "id": "pol-03-fc-11",
+      "type": "term-definition",
+      "topic": "Religion, Communalism & Secular State",
+      "front": "What are 'Family Laws', and why do women's movements campaign regarding them?",
+      "back": "Laws that deal with family-related matters such as marriage, divorce, adoption, inheritance, etc. In our country, different family laws apply to followers of different religions; women's movements argue these laws of all religions discriminate against women and demand fairer, more equitable laws.",
+      "hint": "Marriage, divorce, adoption, inheritance"
+    },
+    {
+      "id": "pol-03-fc-12",
+      "type": "cause-effect",
+      "topic": "Religion, Communalism & Secular State",
+      "front": "Why is a secular constitution necessary, yet NOT sufficient by itself, to combat communalism?",
+      "back": "Because communal prejudices and propaganda exist in everyday life and religious mobilisation continues in politics. Countering communalism requires active everyday struggle against prejudices and religion-based mobilisation in all arenas.",
+      "hint": "Legal framework alone can't change everyday prejudice"
+    },
+    {
+      "id": "pol-03-fc-13",
+      "type": "term-definition",
+      "topic": "Caste in Politics & Politics in Caste",
+      "front": "What made the traditional caste system in India unique compared to other societies with hereditary division of labour?",
+      "back": "It was based on exclusion of and discrimination against the 'outcaste' groups, who were subjected to the inhuman practice of untouchability; hereditary occupational division was sanctioned by rituals, keeping caste groups as distinct social communities that did not intermarry or dine together.",
+      "hint": "Ritual sanction + untouchability"
+    },
+    {
+      "id": "pol-03-fc-14",
+      "type": "cause-effect",
+      "topic": "Caste in Politics & Politics in Caste",
+      "front": "List 4 factors that have weakened the old rigid caste hierarchy in modern India.",
+      "back": "1. Efforts of social reformers (Jotiba Phule, Gandhiji, B.R. Ambedkar, Periyar Ramaswami Naicker).\n2. Economic development and large-scale urbanisation.\n3. Growth of literacy and education.\n4. Occupational mobility and weakening of landlordism in villages, plus constitutional prohibition of untouchability.",
+      "hint": "Urbanisation + education + occupational mobility + reformers"
+    },
+    {
+      "id": "pol-03-fc-15",
+      "type": "cause-effect",
+      "topic": "Caste in Politics & Politics in Caste",
+      "front": "Give two pieces of evidence showing that caste inequalities STILL persist in contemporary India.",
+      "back": "1. Most people still marry within their own caste or tribe.\n2. Untouchability has not ended completely despite constitutional prohibition.\n3. Centuries of advantage/disadvantage mean 'upper' castes are disproportionately represented among the urban middle class and higher education, while Dalits/Adivasis remain disproportionately poorer.",
+      "hint": "Marriage + persistent socio-economic gaps"
+    },
+    {
+      "id": "pol-03-fc-16",
+      "type": "term-definition",
+      "topic": "Caste in Politics & Politics in Caste",
+      "front": "Define 'Urbanisation' and 'Occupational mobility'.",
+      "back": "• Urbanisation: Shift of population from rural areas to urban areas.\n• Occupational mobility: Shift from one occupation to another, usually when a new generation takes up occupations other than those practised by their ancestors.",
+      "hint": "NCERT Glossary terms"
+    },
+    {
+      "id": "pol-03-fc-17",
+      "type": "term-definition",
+      "topic": "Caste in Politics & Politics in Caste",
+      "front": "Describe the three forms that 'Caste in Politics' can take.",
+      "back": "1. Ticket selection: Parties choose candidates keeping in mind the caste composition of the electorate and nominate candidates from different castes to muster support.\n2. Government formation: Parties ensure representatives of different castes and tribes find a place in the ministry.\n3. Campaign appeals: Parties and candidates appeal to caste sentiment; universal adult franchise forced political leaders to mobilise castes once treated as inferior.",
+      "hint": "Candidates + Cabinet + Campaigning"
+    },
+    {
+      "id": "pol-03-fc-18",
+      "type": "cause-effect",
+      "topic": "Caste in Politics & Politics in Caste",
+      "front": "Give 4 reasons why Indian elections are NOT all about caste ('caste alone cannot win elections').",
+      "back": "1. No parliamentary constituency has a clear majority of one single caste—every candidate needs support from multiple castes/communities.\n2. No party wins the votes of ALL voters of a caste or community ('vote bank' means a large proportion, not all).\n3. Many parties may field candidates from the same caste, splitting that caste's votes.\n4. Ruling parties and sitting MPs/MLAs frequently lose elections—showing voters' choices also depend on party performance, economic issues, and leaders' popularity.",
+      "hint": "No single-caste constituency + split votes + performance matters"
+    },
+    {
+      "id": "pol-03-fc-19",
+      "type": "term-definition",
+      "topic": "Caste in Politics & Politics in Caste",
+      "front": "What does 'Politics in Caste' mean? List 3 ways politics influences the caste system.",
+      "back": "Politics also politicises caste identities by bringing them into the political arena:\n1. Each caste group tries to become bigger by incorporating neighbouring castes or sub-castes earlier excluded.\n2. Various caste groups enter coalitions with other castes/communities through dialogue and negotiation.\n3. New kinds of caste groups have come up in the political arena like 'backward' and 'forward' caste groups.",
+      "hint": "Merging sub-castes + Coalitions + Backward/Forward groups"
+    },
+    {
+      "id": "pol-03-fc-20",
+      "type": "cause-effect",
+      "topic": "Caste in Politics & Politics in Caste",
+      "front": "State one positive and one negative role of caste expression in democratic politics.",
+      "back": "• Positive: Gives disadvantaged communities (Dalits, OBCs) space to demand their share of power, dignity, and access to land/resources.\n• Negative: Exclusive attention to caste can divert attention from pressing issues like poverty, development, and corruption, and can lead to tensions, conflict, and violence.",
+      "hint": "Empowerment of disadvantaged vs distraction/conflict"
+    },
+    {
+      "id": "pol-03-fc-21",
+      "type": "term-definition",
+      "topic": "Gender Division & Women's Political Representation",
+      "front": "Why is gender division NOT based on biology, even though it appears natural?",
+      "back": "Gender division is based on social expectations and stereotypes—not biology. Men and women do not have biological limits on cooking, tailoring, or public office; society assigns private housework to women and public roles to men.",
+      "hint": "Social stereotypes vs biological difference"
+    },
+    {
+      "id": "pol-03-fc-22",
+      "type": "term-definition",
+      "topic": "Gender Division & Women's Political Representation",
+      "front": "How does women's political representation in India compare with Nordic countries (Sweden, Norway, Finland)?",
+      "back": "In Scandinavian/Nordic countries (Sweden, Norway, Finland), participation of women in public life and legislatures is very high (often >40%), whereas in India it was 14.36% in Lok Sabha (2019) and <5% in State Assemblies.",
+      "hint": "India trailed far behind Nordic countries"
+    },
+    {
+      "id": "pol-03-fc-23",
+      "type": "term-definition",
+      "topic": "Religion, Communalism & Secular State",
+      "front": "What are the major religious communities' approximate shares in India's population (2011 Census table in NCERT)?",
+      "back": "Hindus: ~79.8%; Muslims: ~14.2%; Christians: ~2.3%; Sikhs: ~1.7%; Buddhists: ~0.7%; Jains: ~0.4% (with population proportions remaining fairly stable since Independence).",
+      "hint": "Hindu ~80%, Muslim ~14%"
+    },
+    {
+      "id": "pol-03-fc-24",
+      "type": "term-definition",
+      "topic": "Caste in Politics & Politics in Caste",
+      "front": "What does 'Caste hierarchy' mean?",
+      "back": "A ladder-like formation in which all the caste groups are placed from the 'highest' to the 'lowest' castes.",
+      "hint": "Ladder-like ranking of castes"
+    },
+    {
+      "id": "pol-03-fc-25",
+      "type": "cause-effect",
+      "topic": "Gender Division & Women's Political Representation",
+      "front": "Why do feminists and women's movements argue that women's issues won't get adequate attention unless women control power?",
+      "back": "Because political expression of gender division and electing more women representatives directly pushes laws on equal pay, safety, education, and family law reform onto the legislative agenda.",
+      "hint": "More women in power → stronger attention to women's issues"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "pol-03-q-01",
+      "topic": "Gender Division & Women's Political Representation",
+      "questionType": "mcq",
+      "question": "Which Act provides that equal wages should be paid to equal work for both men and women in India?",
+      "options": [
+        "Right to Equality Act, 1950",
+        "Equal Remuneration Act, 1976",
+        "Nari Shakti Vandan Adhiniyam, 2023",
+        "Minimum Wages Act, 1992"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Equal Remuneration Act of 1976 mandates equal wages for equal work, though wage gaps still persist in practice."
+    },
+    {
+      "id": "pol-03-q-02",
+      "topic": "Gender Division & Women's Political Representation",
+      "questionType": "mcq",
+      "question": "What did the Nari Shakti Vandan Adhiniyam (Women's Reservation Act, 2023) provide?",
+      "options": [
+        "10% reservation for women in private companies",
+        "33% reservation of seats for women in Lok Sabha, State Legislative Assemblies, and Delhi Assembly",
+        "50% reservation for women only in Gram Sabhas",
+        "Abolition of women's reserved seats in panchayats"
+      ],
+      "correctIndex": 1,
+      "explanation": "Passed in 2023, the Nari Shakti Vandan Adhiniyam gives 33% reservation of seats for women in the Lok Sabha, State Legislative Assemblies, and the Delhi Assembly."
+    },
+    {
+      "id": "pol-03-q-03",
+      "topic": "Gender Division & Women's Political Representation",
+      "questionType": "mcq",
+      "question": "What caused India's Child Sex Ratio (girls per 1,000 boys) to drop to 919 (and below 850/800 in some states)?",
+      "options": [
+        "Higher literacy among girls",
+        "Preference for sons leading to sex-selective abortion of girl children before birth",
+        "Women's reservation in local bodies",
+        "Equal Remuneration Act"
+      ],
+      "correctIndex": 1,
+      "explanation": "In many parts of India, parents prefer to have sons and find ways to have the girl child aborted before birth, causing the child sex ratio to fall sharply."
+    },
+    {
+      "id": "pol-03-q-04",
+      "topic": "Religion, Communalism & Secular State",
+      "questionType": "mcq",
+      "question": "Which of the following is NOT a feature of India as a Secular State?",
+      "options": [
+        "India has no official state religion",
+        "Every citizen is free to profess, practice, and propagate any religion, or none",
+        "The Constitution prohibits discrimination on grounds of religion",
+        "The state is strictly forbidden from intervening in religious practices even to end untouchability"
+      ],
+      "correctIndex": 3,
+      "explanation": "Indian secularism allows the state to intervene in religious matters in order to ensure equality within religious communities—for instance, banning untouchability."
+    },
+    {
+      "id": "pol-03-q-05",
+      "topic": "Religion, Communalism & Secular State",
+      "questionType": "case-based",
+      "question": "During an election campaign, a candidate uses sacred religious symbols, appeals to fear, and claims followers of one faith have identical political interests opposed to other communities. Which form of communalism is this?",
+      "options": [
+        "Everyday religious stereotype only",
+        "Political mobilisation on religious lines",
+        "Secular intervention for equality",
+        "Occupational mobility"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using sacred symbols, religious leaders, emotional appeals, and plain fear to bring followers of one religion together in politics is political mobilisation on religious lines."
+    },
+    {
+      "id": "pol-03-q-06",
+      "topic": "Religion, Communalism & Secular State",
+      "questionType": "mcq",
+      "question": "When Mahatma Gandhi said that religion can never be separated from politics, what did he mean by 'religion'?",
+      "options": [
+        "Making one specific religion the official state religion",
+        "Moral values and ethics that inform all religions",
+        "Allowing religious leaders to replace Parliament",
+        "Banning religious minorities from voting"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gandhiji meant moral values drawn from all religions should guide politics ethically—not communal sectarianism."
+    },
+    {
+      "id": "pol-03-q-07",
+      "topic": "Caste in Politics & Politics in Caste",
+      "questionType": "mcq",
+      "question": "Which set of factors has helped break down the old notions of caste hierarchy in India?",
+      "options": [
+        "Endogamy and hereditary occupational bans",
+        "Economic development, urbanisation, growth of literacy/education, and occupational mobility",
+        "Banning elections in villages",
+        "Keeping landlords in power"
+      ],
+      "correctIndex": 1,
+      "explanation": "Social reformers, economic development, large-scale urbanisation, spread of education, and occupational mobility have weakened the old caste hierarchy."
+    },
+    {
+      "id": "pol-03-q-08",
+      "topic": "Caste in Politics & Politics in Caste",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Elections in India are not solely determined by caste loyalties.\nReason (R): No parliamentary constituency has a clear majority of a single caste, and no party wins all the votes of any single caste.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Because no constituency is dominated by one caste and voters of any caste split across parties and judge government performance, caste alone cannot decide elections."
+    },
+    {
+      "id": "pol-03-q-09",
+      "topic": "Caste in Politics & Politics in Caste",
+      "questionType": "differentiate",
+      "question": "Which of the following is an example of 'Politics in Caste' (politics shaping caste) rather than 'Caste in Politics'?",
+      "options": [
+        "A political party picks a candidate from the largest caste in a constituency",
+        "Sub-castes merge to form larger 'backward' and 'forward' caste coalitions to bargain politically",
+        "A party promises cabinet posts to different castes before voting",
+        "Candidates appeal to caste pride during rallies"
+      ],
+      "correctIndex": 1,
+      "explanation": "When castes enlarge themselves by absorbing sub-castes, negotiate coalitions with other castes, or form new labels like 'backward' and 'forward', politics is reshaping the caste system."
+    },
+    {
+      "id": "pol-03-q-10",
+      "topic": "Caste in Politics & Politics in Caste",
+      "questionType": "mcq",
+      "question": "Which statement shows that caste inequalities STILL persist in contemporary India?",
+      "options": [
+        "Most people still marry within their own caste or tribe, and upper castes remain disproportionately represented in the urban middle class",
+        "All occupational mobility has stopped completely",
+        "The Constitution still legally enforces untouchability",
+        "Literacy rates are identical across all caste groups"
+      ],
+      "correctIndex": 0,
+      "explanation": "Endogamous marriage remains the norm, untouchability has not vanished completely despite its ban, and historic advantages/disadvantages continue to show in economic status."
+    }
+  ]
+}

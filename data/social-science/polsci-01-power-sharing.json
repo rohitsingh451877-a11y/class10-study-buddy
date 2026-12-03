@@ -1,0 +1,351 @@
+{
+  "id": "pol-01",
+  "subject": "social-science",
+  "unit": "Political Science (Democratic Politics II)",
+  "chapterNumber": 1,
+  "title": "Power Sharing",
+  "flashcards": [
+    {
+      "id": "pol-01-fc-01",
+      "type": "term-definition",
+      "topic": "Belgium Accommodation Model",
+      "front": "Describe the ethnic and linguistic composition of Belgium (countrywide vs Brussels).",
+      "back": "• Country overall: 59% live in the Flemish region and speak Dutch; 40% live in Wallonia and speak French; 1% speak German.\n• Capital city Brussels: 80% speak French and 20% speak Dutch (reverse of the countrywide ratio!).",
+      "hint": "French were a minority nationwide (40%), yet a majority in Brussels (80%)"
+    },
+    {
+      "id": "pol-01-fc-02",
+      "type": "cause-effect",
+      "topic": "Belgium Accommodation Model",
+      "front": "Why did tensions arise between Dutch-speaking and French-speaking communities in Belgium during the 1950s and 1960s?",
+      "back": "The minority French-speaking community was relatively rich and powerful, which was resented by the Dutch-speaking community who got the benefit of economic development and education much later. Tensions were especially acute in Brussels.",
+      "hint": "Economic & educational gap + Brussels contrast"
+    },
+    {
+      "id": "pol-01-fc-03",
+      "type": "date-event",
+      "topic": "Belgium Accommodation Model",
+      "front": "How many times did Belgium amend its constitution between 1970 and 1993 to accommodate diversity?",
+      "back": "Four times (between 1970 and 1993), to work out an innovative arrangement enabling everyone to live together within the same country.",
+      "hint": "4 amendments over 1970–1993"
+    },
+    {
+      "id": "pol-01-fc-04",
+      "type": "term-definition",
+      "topic": "Belgium Accommodation Model",
+      "front": "List the four key elements of the Belgian model of power sharing.",
+      "back": "1. Equal number of Dutch- and French-speaking ministers in the Central Government (special laws need majority of each linguistic group).\n2. Many powers of the Central Government given to State Governments (which are not subordinate to the Centre).\n3. Brussels has a separate government in which both communities have equal representation.\n4. A third 'community government' handles cultural, educational, and language-related issues.",
+      "hint": "Centre + States + Brussels + Community Govt"
+    },
+    {
+      "id": "pol-01-fc-05",
+      "type": "term-definition",
+      "topic": "Belgium Accommodation Model",
+      "front": "What is a 'Community Government' in Belgium, and who elects it?",
+      "back": "A third kind of government apart from Central and State governments, elected by people belonging to one language community—Dutch, French, or German-speaking—no matter where they live. It has powers regarding cultural, educational, and language-related issues.",
+      "hint": "Elected by each language community"
+    },
+    {
+      "id": "pol-01-fc-06",
+      "type": "cause-effect",
+      "topic": "Belgium Accommodation Model",
+      "front": "Why did French-speaking leaders accept equal representation in Brussels even though they made up 80% of the city?",
+      "back": "Because the Dutch-speaking community (59% nationwide) had accepted equal representation in the Central Government.",
+      "hint": "Mutual compromise between national & capital majorities"
+    },
+    {
+      "id": "pol-01-fc-07",
+      "type": "term-definition",
+      "topic": "Belgium Accommodation Model",
+      "front": "Which European city was chosen as the headquarters of the European Union (EU) when many European countries formed it?",
+      "back": "Brussels (Belgium), partly reflecting the success of Belgium's peaceful accommodation model.",
+      "hint": "Capital of Belgium"
+    },
+    {
+      "id": "pol-01-fc-08",
+      "type": "term-definition",
+      "topic": "Sri Lanka Majoritarianism",
+      "front": "Describe the linguistic and religious composition of Sri Lanka.",
+      "back": "• Languages: Sinhala-speakers (74%) and Tamil-speakers (18%, split into 13% Sri Lankan Tamils in north/east and 5% Indian Tamils whose ancestors came as plantation workers).\n• Religions: Most Sinhala-speakers are Buddhists; most Tamils are Hindus or Muslims; ~7% are Christians (both Tamil and Sinhala).",
+      "hint": "74% Sinhala, 18% Tamil"
+    },
+    {
+      "id": "pol-01-fc-09",
+      "type": "term-definition",
+      "topic": "Sri Lanka Majoritarianism",
+      "front": "Define 'Majoritarianism' and 'Civil War'.",
+      "back": "• Majoritarianism: A belief that the majority community should be able to rule a country in whichever way it wants, by disregarding the wishes and needs of the minority.\n• Civil war: A violent conflict between opposing groups within a country that becomes so intense that it appears like a war.",
+      "hint": "NCERT Glossary definitions"
+    },
+    {
+      "id": "pol-01-fc-10",
+      "type": "date-event",
+      "topic": "Sri Lanka Majoritarianism",
+      "front": "When did Sri Lanka become independent, and what majoritarian measures were passed starting in 1956?",
+      "back": "Sri Lanka emerged as an independent country in 1948.\nIn 1956, an Act was passed to recognise Sinhala as the only official language (disregarding Tamil). Governments also followed preferential policies favouring Sinhala applicants for university positions and government jobs, and a new constitution stipulated that the state shall protect and foster Buddhism.",
+      "hint": "1948 independence → 1956 Sinhala-only Act"
+    },
+    {
+      "id": "pol-01-fc-11",
+      "type": "cause-effect",
+      "topic": "Sri Lanka Majoritarianism",
+      "front": "How did Sri Lankan Tamils react to majoritarian policies from 1956 through the 1980s?",
+      "back": "Feeling alienated and denied equal political rights, jobs, and respect for their language/culture, Sri Lankan Tamils launched parties and struggles for recognition of Tamil as an official language, regional autonomy, and equal opportunity. When repeatedly denied, by the 1980s several political organisations demanded an independent Tamil Eelam (state) in northern and eastern Sri Lanka—leading to a devastating civil war (ended in 2009).",
+      "hint": "Alienation → autonomy demand → civil war"
+    },
+    {
+      "id": "pol-01-fc-12",
+      "type": "term-definition",
+      "topic": "Sri Lanka Majoritarianism",
+      "front": "What does the word 'Eelam' mean in 'Tamil Eelam'?",
+      "back": "'State' in Tamil (the demand for an independent Tamil state in northern and eastern Sri Lanka).",
+      "hint": "Used in the 1980s demand"
+    },
+    {
+      "id": "pol-01-fc-13",
+      "type": "term-definition",
+      "topic": "Why Power Sharing is Desirable (Prudential & Moral)",
+      "front": "What is the 'Prudential' reason for power sharing? Define 'Prudential'.",
+      "back": "• Prudential reason: Power sharing helps reduce the possibility of conflict between social groups, preventing violence and political instability and ensuring the stability of political order.\n• Prudential: Based on prudence, or on careful calculation of gains and losses (contrasted with decisions based purely on moral considerations).",
+      "hint": "Reduces conflict + ensures stability"
+    },
+    {
+      "id": "pol-01-fc-14",
+      "type": "term-definition",
+      "topic": "Why Power Sharing is Desirable (Prudential & Moral)",
+      "front": "What is the 'Moral' reason for power sharing?",
+      "back": "Power sharing is the very spirit of democracy. A democratic rule involves sharing power with those affected by its exercise and who have to live with its effects. People have a right to be consulted on how they are to be governed, making a legitimate government one where citizens acquire a stake in the system through participation.",
+      "hint": "Very spirit of democracy + right to be consulted"
+    },
+    {
+      "id": "pol-01-fc-15",
+      "type": "cause-effect",
+      "topic": "Why Power Sharing is Desirable (Prudential & Moral)",
+      "front": "Why is imposing the will of the majority community over others harmful even to the majority in the long run?",
+      "back": "It may look like an attractive option in the short run, but in the long run it undermines the unity of the nation—tyranny of the majority is not just oppressive for the minority; it often brings ruin to the majority as well (as seen in Sri Lanka's civil war).",
+      "hint": "Prudential lesson from Sri Lanka"
+    },
+    {
+      "id": "pol-01-fc-16",
+      "type": "cause-effect",
+      "topic": "Why Power Sharing is Desirable (Prudential & Moral)",
+      "front": "Why did the old idea that 'all power must reside in one person or group' give way to modern power sharing?",
+      "back": "Previously people thought dividing power would delay decisions. With the emergence of democracy, people are the source of all political power, self-government requires respecting diverse groups/views, and everyone has a voice in shaping public policies.",
+      "hint": "Democracy changed who holds political power"
+    },
+    {
+      "id": "pol-01-fc-17",
+      "type": "term-definition",
+      "topic": "Forms of Power Sharing",
+      "front": "Explain Horizontal distribution of power (Checks and Balances).",
+      "back": "Power is shared among different organs of government placed at the same level—Legislature, Executive, and Judiciary.\nNone of the organs can exercise unlimited power because each organ checks the others (e.g., judges appointed by the executive can check executive/legislative laws), creating a balance of power.",
+      "hint": "Same level: Legislature, Executive, Judiciary"
+    },
+    {
+      "id": "pol-01-fc-18",
+      "type": "term-definition",
+      "topic": "Forms of Power Sharing",
+      "front": "Explain Vertical division of power (Federalism).",
+      "back": "Power is shared among governments at different levels: a general government for the entire country (Union/Federal government) and governments at the provincial or regional level (State governments), often extending further down to municipalities and panchayats. The constitution clearly lays down powers of each level.",
+      "hint": "Different levels: Union → State → Local"
+    },
+    {
+      "id": "pol-01-fc-19",
+      "type": "term-definition",
+      "topic": "Forms of Power Sharing",
+      "front": "Explain power sharing among different social groups with examples from Belgium and India.",
+      "back": "Power may be shared among religious and linguistic groups to give minority communities a fair share in power.\n• Belgium: 'Community government'.\n• India: Legal and constitutional arrangements like 'reserved constituencies' in assemblies and the Parliament for socially weaker sections and women.",
+      "hint": "Prevents alienation of minorities"
+    },
+    {
+      "id": "pol-01-fc-20",
+      "type": "term-definition",
+      "topic": "Forms of Power Sharing",
+      "front": "How is power shared among political parties, pressure groups, and movements?",
+      "back": "• Electoral competition ensures power does not remain in one hand—over the long run, power is shared among different political parties representing different ideologies and social groups (directly through coalition governments when two or more parties form an alliance).\n• Interest/pressure groups (traders, businessmen, industrialists, farmers, industrial workers) influence decision-making through participation in governmental committees or movements.",
+      "hint": "Coalitions + interest/pressure groups"
+    },
+    {
+      "id": "pol-01-fc-21",
+      "type": "term-definition",
+      "topic": "Forms of Power Sharing",
+      "front": "Differentiate between Horizontal and Vertical power sharing.",
+      "back": "• Horizontal: Organs at the SAME level (Legislature, Executive, Judiciary); ensures separation of powers and checks & balances.\n• Vertical: Governments at DIFFERENT levels (Central, State, Local); involves higher and lower levels of government under a federal structure.",
+      "hint": "Same level vs higher/lower levels"
+    },
+    {
+      "id": "pol-01-fc-22",
+      "type": "term-definition",
+      "topic": "Belgium Accommodation Model",
+      "front": "Define 'Ethnic' as given in NCERT Political Science Ch. 1.",
+      "back": "A social division based on shared culture. People belonging to the same ethnic group believe in their common descent because of similarities of physical type or of culture or both (they need not always have the same religion or nationality).",
+      "hint": "Shared culture / descent"
+    },
+    {
+      "id": "pol-01-fc-23",
+      "type": "cause-effect",
+      "topic": "Belgium Accommodation Model",
+      "front": "Contrast how Belgium and Sri Lanka handled power sharing, and what resulted in each country.",
+      "back": "• Belgium: Leaders recognised regional differences and cultural diversities, sharing power fairly—resulting in unity, peace, and Brussels becoming EU headquarters.\n• Sri Lanka: Sinhala majority tried to force dominance and refused to share power—resulting in Tamil alienation, ethnic conflict, and a decades-long civil war.",
+      "hint": "Accommodation → unity; Majoritarianism → conflict"
+    },
+    {
+      "id": "pol-01-fc-24",
+      "type": "term-definition",
+      "topic": "Why Power Sharing is Desirable (Prudential & Moral)",
+      "front": "Classify these two examples as Prudential or Moral reasons:\n(a) Reserving constituencies for minorities prevents riots and breaks in political stability.\n(b) Citizens must be consulted because democracy means rule by the people.",
+      "back": "(a) Prudential reason (calculates gains/losses: avoids conflict and instability).\n(b) Moral reason (values power sharing as intrinsically right and the spirit of democracy).",
+      "hint": "Outcome stability = Prudential; Democratic principle = Moral"
+    },
+    {
+      "id": "pol-01-fc-25",
+      "type": "term-definition",
+      "topic": "Forms of Power Sharing",
+      "front": "What is a Coalition Government, and which form of power sharing does it represent?",
+      "back": "A government formed by an alliance of two or more political parties when no single party wins a clear majority (or chooses to share governance). It represents power sharing among political parties.",
+      "hint": "Alliance of 2+ political parties"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "pol-01-q-01",
+      "topic": "Belgium Accommodation Model",
+      "questionType": "mcq",
+      "question": "In Belgium's capital city Brussels, what was the linguistic composition of the population?",
+      "options": [
+        "59% Dutch-speaking, 40% French-speaking, 1% German-speaking",
+        "80% French-speaking, 20% Dutch-speaking",
+        "80% Dutch-speaking, 20% French-speaking",
+        "74% French-speaking, 18% Dutch-speaking"
+      ],
+      "correctIndex": 1,
+      "explanation": "While 59% of Belgium spoke Dutch and 40% French overall, in the capital Brussels 80% spoke French and 20% spoke Dutch."
+    },
+    {
+      "id": "pol-01-q-02",
+      "topic": "Belgium Accommodation Model",
+      "questionType": "mcq",
+      "question": "Which statement about Belgium's 'Community Government' is TRUE?",
+      "options": [
+        "It is elected only by residents living inside Brussels",
+        "It is elected by people belonging to one language community (Dutch, French, or German) regardless of where they live, and handles cultural, educational, and language issues",
+        "It is subordinate to the Central Government on all language laws",
+        "It replaces both State Governments and the Central Government"
+      ],
+      "correctIndex": 1,
+      "explanation": "Belgium's third tier, the community government, is elected by each linguistic community across the country and decides on cultural, educational, and language-related issues."
+    },
+    {
+      "id": "pol-01-q-03",
+      "topic": "Sri Lanka Majoritarianism",
+      "questionType": "mcq",
+      "question": "Which measure was passed in Sri Lanka in 1956 that deepened alienation among Sri Lankan Tamils?",
+      "options": [
+        "Equal representation of Tamils and Sinhalas in Parliament",
+        "An Act recognising Sinhala as the only official language, disregarding Tamil",
+        "Creating a separate Tamil community government",
+        "Making Tamil the official language of northern provinces"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 1956 Act made Sinhala the sole official language alongside preferential job/university policies and constitutional state protection for Buddhism."
+    },
+    {
+      "id": "pol-01-q-04",
+      "topic": "Sri Lanka Majoritarianism",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): By the 1980s, several political organisations in Sri Lanka demanded an independent Tamil Eelam.\nReason (R): Repeated denial of equal political rights, official recognition of Tamil, and regional autonomy alienated Sri Lankan Tamils.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Majoritarian policies from 1956 onward alienated Sri Lankan Tamils, whose demands for autonomy were repeatedly denied, sparking the demand for Tamil Eelam and civil war."
+    },
+    {
+      "id": "pol-01-q-05",
+      "topic": "Why Power Sharing is Desirable (Prudential & Moral)",
+      "questionType": "differentiate",
+      "question": "Which of the following is a PRUDENTIAL reason for power sharing rather than a moral one?",
+      "options": [
+        "Power sharing is the very spirit of democracy",
+        "People have a fundamental right to be consulted on how they are governed",
+        "Power sharing reduces the possibility of violent conflict between social groups and ensures political stability",
+        "Citizens acquire a moral stake in governance through participation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prudential reasons stress practical outcomes (reducing conflict, preserving political stability and national unity), while moral reasons stress democratic principles and rights."
+    },
+    {
+      "id": "pol-01-q-06",
+      "topic": "Why Power Sharing is Desirable (Prudential & Moral)",
+      "questionType": "mcq",
+      "question": "What does the 'Moral' reason for power sharing emphasise?",
+      "options": [
+        "Short-term economic efficiency of centralisation",
+        "That power sharing is the very spirit of democracy and people have a right to be consulted",
+        "Suppression of minority voices to speed up lawmaking",
+        "Concentrating authority in a single executive"
+      ],
+      "correctIndex": 1,
+      "explanation": "The moral reason holds that power sharing is valuable in itself as the spirit of democracy where citizens affected by power have a right to be consulted."
+    },
+    {
+      "id": "pol-01-q-07",
+      "topic": "Forms of Power Sharing",
+      "questionType": "mcq",
+      "question": "Power shared among the Legislature, Executive, and Judiciary so that each organ checks the others is called:",
+      "options": [
+        "Vertical division of power",
+        "Horizontal distribution of power (system of checks and balances)",
+        "Community government",
+        "Coalition politics"
+      ],
+      "correctIndex": 1,
+      "explanation": "Horizontal distribution places Legislature, Executive, and Judiciary at the same level so none exercises unlimited power (checks and balances)."
+    },
+    {
+      "id": "pol-01-q-08",
+      "topic": "Forms of Power Sharing",
+      "questionType": "mcq",
+      "question": "In India, the system of 'reserved constituencies' in assemblies and Parliament is an example of power sharing among:",
+      "options": [
+        "Different organs of government",
+        "Different levels of government",
+        "Different social groups",
+        "Pressure groups only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reserved constituencies give socially weaker sections and women a fair share in government and administration—power sharing among different social groups."
+    },
+    {
+      "id": "pol-01-q-09",
+      "topic": "Forms of Power Sharing",
+      "questionType": "case-based",
+      "question": "After a general election, no single party wins a majority of seats, so three parties sign a common minimum programme and form a government together. Which form of power sharing does this illustrate?",
+      "options": [
+        "Horizontal checks and balances",
+        "Power sharing among political parties (coalition government)",
+        "Vertical division between Union and Panchayats",
+        "Majoritarian rule"
+      ],
+      "correctIndex": 1,
+      "explanation": "When two or more parties form an alliance to contest elections and form a coalition government, they share power directly among political parties."
+    },
+    {
+      "id": "pol-01-q-10",
+      "topic": "Belgium Accommodation Model",
+      "questionType": "mcq",
+      "question": "Which arrangement ensured that neither Dutch-speaking nor French-speaking ministers could pass major decisions unilaterally in Belgium's Central Government?",
+      "options": [
+        "The number of Dutch- and French-speaking ministers is equal, and special laws require support from a majority of members from each linguistic group",
+        "Only Brussels representatives are allowed to vote on federal laws",
+        "German-speaking ministers hold veto over all laws",
+        "The King appoints all ministers from Wallonia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Equal ministers from both communities plus the requirement of a majority from each linguistic group for special laws prevented unilateral decisions by any single community."
+    }
+  ]
+}

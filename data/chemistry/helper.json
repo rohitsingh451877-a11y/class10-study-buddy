@@ -1,0 +1,178 @@
+{
+  "reactionSorter": {
+    "types": [
+      { "id": "combination", "label": "Combination" },
+      { "id": "decomposition", "label": "Decomposition" },
+      { "id": "displacement", "label": "Displacement" },
+      { "id": "double-displacement", "label": "Double Displacement" },
+      { "id": "redox", "label": "Redox" }
+    ],
+    "items": [
+      {
+        "id": "rxn-01",
+        "equation": "CaO(s) + H₂O(l) → Ca(OH)₂(aq) + Heat",
+        "type": "combination",
+        "explanation": "Two reactants (quicklime and water) combine to form a single product (slaked lime)."
+      },
+      {
+        "id": "rxn-02",
+        "equation": "C(s) + O₂(g) → CO₂(g)",
+        "type": "combination",
+        "explanation": "Carbon and oxygen combine to form a single product, carbon dioxide."
+      },
+      {
+        "id": "rxn-03",
+        "equation": "2H₂(g) + O₂(g) → 2H₂O(l)",
+        "type": "combination",
+        "explanation": "Hydrogen and oxygen combine to form a single compound, water."
+      },
+      {
+        "id": "rxn-04",
+        "equation": "CaCO₃(s) —(Heat)→ CaO(s) + CO₂(g)",
+        "type": "decomposition",
+        "explanation": "A single reactant (limestone) breaks down on heating into two simpler products (thermal decomposition)."
+      },
+      {
+        "id": "rxn-05",
+        "equation": "2FeSO₄(s) —(Heat)→ Fe₂O₃(s) + SO₂(g) + SO₃(g)",
+        "type": "decomposition",
+        "explanation": "Ferrous sulphate crystals break down on heating into ferric oxide, sulphur dioxide, and sulphur trioxide."
+      },
+      {
+        "id": "rxn-06",
+        "equation": "2Pb(NO₃)₂(s) —(Heat)→ 2PbO(s) + 4NO₂(g) + O₂(g)",
+        "type": "decomposition",
+        "explanation": "Lead nitrate decomposes on heating to form lead oxide, brown NO₂ fumes, and oxygen gas."
+      },
+      {
+        "id": "rxn-07",
+        "equation": "2AgCl(s) —(Sunlight)→ 2Ag(s) + Cl₂(g)",
+        "type": "decomposition",
+        "explanation": "Photolytic decomposition: white silver chloride splits into grey silver and chlorine in sunlight."
+      },
+      {
+        "id": "rxn-08",
+        "equation": "2H₂O(l) —(Electricity)→ 2H₂(g) + O₂(g)",
+        "type": "decomposition",
+        "explanation": "Electrolytic decomposition splits water into hydrogen and oxygen gases in a 2:1 volume ratio."
+      },
+      {
+        "id": "rxn-09",
+        "equation": "Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s)",
+        "type": "displacement",
+        "explanation": "More reactive iron displaces copper from copper sulphate solution (blue turns light green)."
+      },
+      {
+        "id": "rxn-10",
+        "equation": "Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)",
+        "type": "displacement",
+        "explanation": "Zinc is more reactive than copper and displaces it from CuSO₄ solution."
+      },
+      {
+        "id": "rxn-11",
+        "equation": "Pb(s) + CuCl₂(aq) → PbCl₂(aq) + Cu(s)",
+        "type": "displacement",
+        "explanation": "Lead is more reactive than copper and displaces copper from copper(II) chloride."
+      },
+      {
+        "id": "rxn-12",
+        "equation": "Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g)",
+        "type": "displacement",
+        "explanation": "Zinc displaces hydrogen from dilute sulphuric acid."
+      },
+      {
+        "id": "rxn-13",
+        "equation": "Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ + 2NaCl(aq)",
+        "type": "double-displacement",
+        "explanation": "Exchange of ions between two aqueous compounds forms an insoluble white precipitate of BaSO₄."
+      },
+      {
+        "id": "rxn-14",
+        "equation": "Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s)↓ + 2KNO₃(aq)",
+        "type": "double-displacement",
+        "explanation": "Ions exchange between lead nitrate and potassium iodide to form a yellow precipitate of PbI₂."
+      },
+      {
+        "id": "rxn-15",
+        "equation": "NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l)",
+        "type": "double-displacement",
+        "explanation": "Neutralisation is an exchange of ions (Na⁺ with Cl⁻ and H⁺ with OH⁻) forming salt and water."
+      },
+      {
+        "id": "rxn-16",
+        "equation": "AgNO₃(aq) + NaCl(aq) → AgCl(s)↓ + NaNO₃(aq)",
+        "type": "double-displacement",
+        "explanation": "Exchange of Ag⁺/Na⁺ and NO₃⁻/Cl⁻ ions yields a white precipitate of silver chloride."
+      },
+      {
+        "id": "rxn-17",
+        "equation": "CuO(s) + H₂(g) —(Heat)→ Cu(s) + H₂O(g)",
+        "type": "redox",
+        "explanation": "CuO loses oxygen (reduced to Cu) while H₂ gains oxygen (oxidised to H₂O)."
+      },
+      {
+        "id": "rxn-18",
+        "equation": "ZnO(s) + C(s) → Zn(s) + CO(g)",
+        "type": "redox",
+        "explanation": "ZnO is reduced to Zn (loses oxygen) and carbon is oxidised to CO (gains oxygen)."
+      },
+      {
+        "id": "rxn-19",
+        "equation": "MnO₂(s) + 4HCl(aq) → MnCl₂(aq) + 2H₂O(l) + Cl₂(g)",
+        "type": "redox",
+        "explanation": "MnO₂ is reduced to MnCl₂ (loses oxygen) and HCl is oxidised to Cl₂ (loses hydrogen)."
+      },
+      {
+        "id": "rxn-20",
+        "equation": "Fe₂O₃(s) + 2Al(s) → 2Fe(l) + Al₂O₃(s) + Heat",
+        "type": "redox",
+        "explanation": "Thermit reaction: Fe₂O₃ is reduced to molten Fe while Al is oxidised to Al₂O₃ (also a displacement reaction)."
+      }
+    ]
+  },
+  "reactivitySeries": [
+    { "symbol": "K", "name": "Potassium", "group": "Most reactive (violent with cold water)" },
+    { "symbol": "Na", "name": "Sodium", "group": "Most reactive (violent with cold water)" },
+    { "symbol": "Ca", "name": "Calcium", "group": "Reacts with cold water (floats)" },
+    { "symbol": "Mg", "name": "Magnesium", "group": "Reacts with hot water (floats)" },
+    { "symbol": "Al", "name": "Aluminium", "group": "Reacts with steam only" },
+    { "symbol": "Zn", "name": "Zinc", "group": "Reacts with steam only" },
+    { "symbol": "Fe", "name": "Iron", "group": "Reacts with steam only" },
+    { "symbol": "Pb", "name": "Lead", "group": "Reacts slowly with acids; not with water" },
+    { "symbol": "H", "name": "Hydrogen (Reference)", "group": "Non-metal reference" },
+    { "symbol": "Cu", "name": "Copper", "group": "Below Hydrogen (no H₂ from dil. acids)" },
+    { "symbol": "Hg", "name": "Mercury", "group": "Below Hydrogen (extracted by heating)" },
+    { "symbol": "Ag", "name": "Silver", "group": "Least reactive (often found free)" },
+    { "symbol": "Au", "name": "Gold", "group": "Least reactive (found in free state)" }
+  ],
+  "phReference": {
+    "substances": [
+      { "name": "Gastric juice (stomach HCl)", "ph": "1.2", "phNum": 1.2, "nature": "Strong acid", "color": "#ef4444" },
+      { "name": "Lemon juice", "ph": "2.2", "phNum": 2.2, "nature": "Acidic (citric acid)", "color": "#f97316" },
+      { "name": "Vinegar", "ph": "~3.0", "phNum": 3.0, "nature": "Weak acid (acetic acid)", "color": "#f59e0b" },
+      { "name": "Acid rain", "ph": "< 5.6", "phNum": 5.0, "nature": "Acidic", "color": "#eab308" },
+      { "name": "Tooth decay threshold", "ph": "< 5.5", "phNum": 5.4, "nature": "Corrodes enamel", "color": "#eab308" },
+      { "name": "Pure water", "ph": "7.0", "phNum": 7.0, "nature": "Neutral", "color": "#22c55e" },
+      { "name": "Human blood", "ph": "7.4 (7.0–7.8 body range)", "phNum": 7.4, "nature": "Slightly basic", "color": "#10b981" },
+      { "name": "Baking soda solution (NaHCO₃)", "ph": "~8.3", "phNum": 8.3, "nature": "Mild base", "color": "#06b6d4" },
+      { "name": "Milk of Magnesia [Mg(OH)₂]", "ph": "10", "phNum": 10.0, "nature": "Mild base (antacid)", "color": "#3b82f6" },
+      { "name": "Sodium hydroxide (NaOH) solution", "ph": "14", "phNum": 14.0, "nature": "Strong base", "color": "#7c3aed" }
+    ],
+    "indicators": [
+      { "name": "Blue litmus", "acid": "Turns Red", "base": "No change (stays Blue)" },
+      { "name": "Red litmus", "acid": "No change (stays Red)", "base": "Turns Blue" },
+      { "name": "Turmeric", "acid": "Yellow (no change)", "base": "Reddish-brown" },
+      { "name": "Phenolphthalein", "acid": "Colourless", "base": "Pink" },
+      { "name": "Methyl orange", "acid": "Red", "base": "Yellow" },
+      { "name": "Onion / Vanilla / Clove oil (olfactory)", "acid": "Smell remains", "base": "Smell disappears" }
+    ],
+    "naturalAcids": [
+      { "source": "Vinegar", "acid": "Acetic acid (Ethanoic acid)" },
+      { "source": "Orange / Lemon", "acid": "Citric acid" },
+      { "source": "Tamarind", "acid": "Tartaric acid" },
+      { "source": "Tomato", "acid": "Oxalic acid" },
+      { "source": "Sour milk (Curd)", "acid": "Lactic acid" },
+      { "source": "Ant sting / Nettle sting", "acid": "Methanoic acid (Formic acid)" }
+    ]
+  }
+}

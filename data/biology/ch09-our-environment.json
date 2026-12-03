@@ -1,0 +1,351 @@
+{
+  "id": "bio-09",
+  "subject": "biology",
+  "unit": "Unit V: Natural Resources",
+  "chapterNumber": 9,
+  "title": "Our Environment",
+  "flashcards": [
+    {
+      "id": "bio-09-fc-01",
+      "type": "term-definition",
+      "topic": "Ecosystem Components (Biotic & Abiotic)",
+      "front": "What is an ecosystem? Name its two main components with examples.",
+      "back": "All interacting organisms in an area together with the non-living constituents of the environment form an ecosystem.\n• Biotic (living): Plants, animals, microorganisms, humans.\n• Abiotic (physical/non-living): Temperature, rainfall, wind, soil, minerals.",
+      "hint": "Living + non-living interacting together"
+    },
+    {
+      "id": "bio-09-fc-02",
+      "type": "term-definition",
+      "topic": "Ecosystem Components (Biotic & Abiotic)",
+      "front": "Give two examples each of Natural and Artificial (human-made) ecosystems from NCERT.",
+      "back": "• Natural ecosystems: Forests, ponds, lakes.\n• Artificial (human-made) ecosystems: Gardens, crop-fields, aquariums.",
+      "hint": "Which ones need human maintenance?"
+    },
+    {
+      "id": "bio-09-fc-03",
+      "type": "cause-effect",
+      "topic": "Ecosystem Components (Biotic & Abiotic)",
+      "front": "Why does an aquarium need to be cleaned regularly while a natural pond or lake does not?",
+      "back": "A natural pond has decomposers (bacteria and fungi) and balanced nutrient cycles that break down waste automatically. An artificial aquarium lacks enough decomposers and natural self-cleaning cycles, so waste builds up.",
+      "hint": "Think decomposers"
+    },
+    {
+      "id": "bio-09-fc-04",
+      "type": "term-definition",
+      "topic": "Ecosystem Components (Biotic & Abiotic)",
+      "front": "What are decomposers? State their two essential roles in an ecosystem.",
+      "back": "Microorganisms (bacteria and fungi) that break down dead remains and waste products of organisms.\nRoles: (1) Clean the environment by removing dead matter; (2) Convert complex organic substances into simple inorganic nutrients returned to the soil for plants.",
+      "hint": "Natural recyclers"
+    },
+    {
+      "id": "bio-09-fc-05",
+      "type": "term-definition",
+      "topic": "Food Chains, Food Webs & 10% Law",
+      "front": "What is a trophic level? List the first four trophic levels in order.",
+      "back": "Each step or level of a food chain where energy transfer takes place.\n1st: Producers (autotrophs / green plants)\n2nd: Primary consumers (herbivores)\n3rd: Secondary consumers (small carnivores)\n4th: Tertiary consumers (larger carnivores)",
+      "hint": "Starts with producers"
+    },
+    {
+      "id": "bio-09-fc-06",
+      "type": "term-definition",
+      "topic": "Food Chains, Food Webs & 10% Law",
+      "front": "Roughly what percentage of solar energy falling on leaves is captured by terrestrial green plants for photosynthesis?",
+      "back": "About 1% of the sunlight energy falling on the leaves is captured and converted into food energy.",
+      "hint": "Just 1% from sunlight, then 10% between trophic levels"
+    },
+    {
+      "id": "bio-09-fc-07",
+      "type": "term-definition",
+      "topic": "Food Chains, Food Webs & 10% Law",
+      "front": "State the 10% Law of energy transfer in a food chain.",
+      "back": "Only about 10% of the energy present in food eaten at one trophic level is converted into biomass and made available to the next trophic level (the rest is lost as heat, digestion, movement, and growth).",
+      "hint": "90% is lost/used at each step"
+    },
+    {
+      "id": "bio-09-fc-08",
+      "type": "cause-effect",
+      "topic": "Food Chains, Food Webs & 10% Law",
+      "front": "Why do food chains generally consist of only three or four steps?",
+      "back": "Because energy decreases sharply at every step (10% law), so very little usable energy remains after four trophic levels to support another level.",
+      "hint": "Energy runs too low after 4 steps"
+    },
+    {
+      "id": "bio-09-fc-09",
+      "type": "cause-effect",
+      "topic": "Food Chains, Food Webs & 10% Law",
+      "front": "In a food chain Grass (20,000 J) → Deer → Lion, how much energy will be available to the Lion?",
+      "back": "Grass = 20,000 J → Deer gets 10% = 2,000 J → Lion gets 10% of 2,000 J = 200 J.",
+      "hint": "Divide by 10 at each step"
+    },
+    {
+      "id": "bio-09-fc-10",
+      "type": "cause-effect",
+      "topic": "Food Chains, Food Webs & 10% Law",
+      "front": "Why is the flow of energy in an ecosystem unidirectional, and what is a food web?",
+      "back": "• Unidirectional flow: Energy captured by autotrophs does not revert to the sun, and energy passed to herbivores does not return to autotrophs; it diminishes progressively at each level.\n• Food web: A network of interconnected food chains (each organism is generally eaten by two or more kinds of organisms).",
+      "hint": "Energy never cycles backward"
+    },
+    {
+      "id": "bio-09-fc-11",
+      "type": "cause-effect",
+      "topic": "Food Chains, Food Webs & 10% Law",
+      "front": "Why are there always far more individuals at lower trophic levels (especially producers) than at the top carnivore level?",
+      "back": "Because available energy is highest at the producer level and drops by ~90% at each step upward, supporting progressively fewer organisms.",
+      "hint": "Energy pyramid narrows at the top"
+    },
+    {
+      "id": "bio-09-fc-12",
+      "type": "term-definition",
+      "topic": "Biological Magnification",
+      "front": "What is biological magnification (biomagnification)?",
+      "back": "The progressive increase in concentration of harmful non-biodegradable chemicals (such as pesticides/DDT) at each successive trophic level of a food chain.",
+      "hint": "Chemicals don't break down, so they accumulate upward"
+    },
+    {
+      "id": "bio-09-fc-13",
+      "type": "cause-effect",
+      "topic": "Biological Magnification",
+      "front": "How do pesticides sprayed on crop fields reach high levels in human beings?",
+      "back": "Pesticides wash into soil and water bodies, are absorbed by plants/aquatic organisms, and pass up the food chain. Since they are non-biodegradable and humans occupy the top trophic level, they accumulate to maximum concentration in our bodies.",
+      "hint": "Washing cannot remove pesticides inside grains/tissues"
+    },
+    {
+      "id": "bio-09-fc-14",
+      "type": "term-definition",
+      "topic": "Ozone Layer Depletion",
+      "front": "How is ozone (O₃) formed in the upper atmosphere? Write the two-step reaction.",
+      "back": "High-energy UV radiations split some oxygen (O₂) molecules into free oxygen atoms, which combine with O₂ to form ozone:\n1. O₂ —(UV)→ O + O\n2. O + O₂ → O₃ (Ozone)",
+      "hint": "O + O₂ → O₃"
+    },
+    {
+      "id": "bio-09-fc-15",
+      "type": "cause-effect",
+      "topic": "Ozone Layer Depletion",
+      "front": "Ozone is a deadly poison at ground level, yet it is vital in the stratosphere. Why?",
+      "back": "In the higher levels of the atmosphere, the ozone layer shields the Earth's surface from harmful ultraviolet (UV) radiation from the Sun, which otherwise causes skin cancer and cataracts/damage to living organisms.",
+      "hint": "Blocks UV radiation"
+    },
+    {
+      "id": "bio-09-fc-16",
+      "type": "cause-effect",
+      "topic": "Ozone Layer Depletion",
+      "front": "Which synthetic chemicals caused sharp ozone layer depletion starting in the 1980s, and where were they used?",
+      "back": "Chlorofluorocarbons (CFCs), which were widely used as refrigerants and in fire extinguishers.",
+      "hint": "CFCs"
+    },
+    {
+      "id": "bio-09-fc-17",
+      "type": "date-event",
+      "topic": "Ozone Layer Depletion",
+      "front": "What global agreement did UNEP forge in 1987 regarding CFCs?",
+      "back": "In 1987, the United Nations Environment Programme (UNEP) succeeded in forging an agreement (Montreal Protocol) to freeze CFC production at 1986 levels, and making CFC-free refrigerators is now mandatory worldwide.",
+      "hint": "1987 UNEP agreement"
+    },
+    {
+      "id": "bio-09-fc-18",
+      "type": "term-definition",
+      "topic": "Managing Waste (Biodegradable vs Non-biodegradable)",
+      "front": "Differentiate between Biodegradable and Non-biodegradable wastes with two examples each.",
+      "back": "• Biodegradable: Broken down by biological processes (bacteria/fungi) — e.g., vegetable peels, paper, cotton, cow dung.\n• Non-biodegradable: Cannot be broken down by biological processes — e.g., plastics, glass, synthetic pesticides (DDT), metal cans.",
+      "hint": "Can microbes digest it?"
+    },
+    {
+      "id": "bio-09-fc-19",
+      "type": "cause-effect",
+      "topic": "Managing Waste (Biodegradable vs Non-biodegradable)",
+      "front": "Why do enzymes break down food and paper, yet cannot break down man-made plastics?",
+      "back": "Enzymes are specific in their action—specific enzymes are needed for breaking down a particular substance. Microorganisms lack enzymes that can digest synthetic polymers like plastics.",
+      "hint": "Specificity of enzyme action (NCERT)"
+    },
+    {
+      "id": "bio-09-fc-20",
+      "type": "cause-effect",
+      "topic": "Managing Waste (Biodegradable vs Non-biodegradable)",
+      "front": "Why are disposable clay cups (kulhads) discouraged on trains in favour of disposable paper cups?",
+      "back": "Making kulhads on a large scale resulted in the loss of fertile top-soil. Disposable paper cups are biodegradable and do not deplete fertile topsoil.",
+      "hint": "Think fertile topsoil loss"
+    },
+    {
+      "id": "bio-09-fc-21",
+      "type": "cause-effect",
+      "topic": "Managing Waste (Biodegradable vs Non-biodegradable)",
+      "front": "How do non-biodegradable wastes harm the environment if dumped carelessly?",
+      "back": "They persist for a very long time, clog drains, pollute soil and groundwater, cause biomagnification if toxic, and harm animals that accidentally swallow plastics.",
+      "hint": "Persist inertly for decades/centuries"
+    },
+    {
+      "id": "bio-09-fc-22",
+      "type": "term-definition",
+      "topic": "Managing Waste (Biodegradable vs Non-biodegradable)",
+      "front": "List three practical ways to reduce the problem of solid waste disposal at home and school.",
+      "back": "1. Segregate biodegradable and non-biodegradable waste into separate bins.\n2. Compost biodegradable kitchen/garden waste into manure.\n3. Follow Reduce, Reuse, Recycle (e.g., cloth bags instead of plastic bags).",
+      "hint": "Segregation + Composting + 3Rs"
+    },
+    {
+      "id": "bio-09-fc-23",
+      "type": "cause-effect",
+      "topic": "Food Chains, Food Webs & 10% Law",
+      "front": "What would happen to an ecosystem if ALL decomposers disappeared?",
+      "back": "Dead bodies of plants and animals and organic wastes would pile up without decaying, and essential mineral nutrients would remain locked in dead matter instead of returning to the soil for plants.",
+      "hint": "Waste accumulation + halted nutrient recycling"
+    },
+    {
+      "id": "bio-09-fc-24",
+      "type": "cause-effect",
+      "topic": "Food Chains, Food Webs & 10% Law",
+      "front": "What would happen if all herbivores (2nd trophic level) were killed in a grassland food chain?",
+      "back": "Carnivores depending on herbivores would starve and die out, while grass/producers would grow unchecked initially and disrupt the ecosystem balance.",
+      "hint": "Every trophic level affects both above and below"
+    },
+    {
+      "id": "bio-09-fc-25",
+      "type": "term-definition",
+      "topic": "Ecosystem Components (Biotic & Abiotic)",
+      "front": "Why are green plants called producers (autotrophs) in an ecosystem?",
+      "back": "Because they capture solar energy using chlorophyll and synthesise organic food (sugar/starch) from inorganic CO₂ and water, forming the energy base for all other organisms.",
+      "hint": "Auto = self, troph = nutrition"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bio-09-q-01",
+      "topic": "Ecosystem Components (Biotic & Abiotic)",
+      "questionType": "mcq",
+      "question": "Which group contains ONLY artificial (human-made) ecosystems?",
+      "options": [
+        "Forest, Pond, Lake",
+        "Garden, Crop-field, Aquarium",
+        "Grassland, River, Aquarium",
+        "Desert, Garden, Ocean"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gardens, crop-fields, and aquariums are designed and maintained by humans (artificial ecosystems), whereas forests, ponds, and lakes are natural."
+    },
+    {
+      "id": "bio-09-q-02",
+      "topic": "Ecosystem Components (Biotic & Abiotic)",
+      "questionType": "mcq",
+      "question": "If decomposers (bacteria and fungi) were completely removed from a forest ecosystem, what would be the immediate consequence?",
+      "options": [
+        "Solar energy capture by plants would double",
+        "Dead organic matter would accumulate and nutrient replenishment in soil would stop",
+        "Herbivores would convert into carnivores",
+        "Energy flow would become bidirectional"
+      ],
+      "correctIndex": 1,
+      "explanation": "Decomposers break down dead organisms and wastes into simple inorganic nutrients for the soil. Without them, garbage piles up and mineral recycling stops."
+    },
+    {
+      "id": "bio-09-q-03",
+      "topic": "Food Chains, Food Webs & 10% Law",
+      "questionType": "mcq",
+      "question": "In the food chain Grass → Grasshopper → Frog → Snake → Eagle, if 50,000 J of solar energy falls on the grass leaves, how much energy is available to the Frog?",
+      "options": [
+        "5,000 J",
+        "500 J",
+        "50 J",
+        "5 J"
+      ],
+      "correctIndex": 3,
+      "explanation": "Grass captures ~1% of 50,000 J sunlight = 500 J. Grasshopper gets 10% = 50 J. Frog gets 10% of 50 J = 5 J."
+    },
+    {
+      "id": "bio-09-q-04",
+      "topic": "Food Chains, Food Webs & 10% Law",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Food chains generally do not have more than 3 or 4 trophic levels.\nReason (R): Only about 10% of the energy from one trophic level is transferred to the next, leaving very little usable energy after 4 steps.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Because ~90% of energy is lost at each transfer (10% law), almost no usable energy remains beyond the 4th trophic level."
+    },
+    {
+      "id": "bio-09-q-05",
+      "topic": "Food Chains, Food Webs & 10% Law",
+      "questionType": "mcq",
+      "question": "Which statement about energy flow in an ecosystem is TRUE?",
+      "options": [
+        "Energy flow is cyclic between producers and decomposers",
+        "Energy flow is unidirectional from sun → producers → consumers",
+        "Top carnivores receive the maximum energy",
+        "100% of energy absorbed by herbivores passes to carnivores"
+      ],
+      "correctIndex": 1,
+      "explanation": "Energy enters via producers and flows progressively up trophic levels; it never returns backward to previous levels or the sun."
+    },
+    {
+      "id": "bio-09-q-06",
+      "topic": "Biological Magnification",
+      "questionType": "case-based",
+      "question": "A river is contaminated with a non-biodegradable pesticide. Water samples show 0.02 ppm, algae show 0.5 ppm, small fish show 4 ppm, and fish-eating birds show 30 ppm. This phenomenon is called:",
+      "options": [
+        "Eutrophication",
+        "Biological magnification",
+        "Decomposition",
+        "Ozone depletion"
+      ],
+      "correctIndex": 1,
+      "explanation": "Biological magnification is the increasing concentration of non-biodegradable toxic chemicals at each successive trophic level."
+    },
+    {
+      "id": "bio-09-q-07",
+      "topic": "Ozone Layer Depletion",
+      "questionType": "mcq",
+      "question": "How does the ozone layer in the upper atmosphere protect life on Earth?",
+      "options": [
+        "It traps oxygen near the ground",
+        "It absorbs harmful ultraviolet (UV) radiation from the Sun",
+        "It prevents global warming by blocking infrared rays",
+        "It breaks down CFCs into harmless water"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stratospheric ozone shields Earth's surface from damaging UV rays, which can cause skin cancer in humans."
+    },
+    {
+      "id": "bio-09-q-08",
+      "topic": "Ozone Layer Depletion",
+      "questionType": "mcq",
+      "question": "Which step did UNEP take in 1987 to protect the ozone layer?",
+      "options": [
+        "Banned all plastic packaging globally",
+        "Forged an agreement to freeze CFC production at 1986 levels",
+        "Replaced all fossil fuels with solar power",
+        "Stopped the use of nitrogen fertilisers"
+      ],
+      "correctIndex": 1,
+      "explanation": "In 1987, UNEP forged an international agreement to freeze CFC production at 1986 levels."
+    },
+    {
+      "id": "bio-09-q-09",
+      "topic": "Managing Waste (Biodegradable vs Non-biodegradable)",
+      "questionType": "differentiate",
+      "question": "Why are enzymes able to break down vegetable peels and paper, but NOT polythene bags?",
+      "options": [
+        "Polythene bags have a pH of 14",
+        "Enzymes are specific in their action and microbes lack enzymes for synthetic plastics",
+        "Vegetable peels contain chlorophyll",
+        "Polythene bags evaporate before bacteria reach them"
+      ],
+      "correctIndex": 1,
+      "explanation": "Enzyme action is substrate-specific; saprophytes possess enzymes for natural organic matter like cellulose/starch, not synthetic plastics."
+    },
+    {
+      "id": "bio-09-q-10",
+      "topic": "Managing Waste (Biodegradable vs Non-biodegradable)",
+      "questionType": "mcq",
+      "question": "Why did railways stop using disposable clay kulhads and switch to disposable paper cups?",
+      "options": [
+        "Kulhads were non-biodegradable",
+        "Large-scale kulhad production depleted fertile topsoil",
+        "Paper cups are made from plastic polymers",
+        "Kulhads released CFCs on heating"
+      ],
+      "correctIndex": 1,
+      "explanation": "Making millions of clay kulhads consumed vast amounts of fertile topsoil, whereas paper cups are biodegradable without topsoil loss."
+    }
+  ]
+}

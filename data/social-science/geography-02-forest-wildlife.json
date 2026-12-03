@@ -1,0 +1,351 @@
+{
+  "id": "geo-02",
+  "subject": "social-science",
+  "unit": "Geography (Contemporary India II)",
+  "chapterNumber": 2,
+  "title": "Forest and Wildlife Resources",
+  "flashcards": [
+    {
+      "id": "geo-02-fc-01",
+      "type": "term-definition",
+      "topic": "Conservation of Forest and Wildlife in India",
+      "front": "What is Biodiversity (Biological Diversity), and why are forests and wildlife vital to human life?",
+      "back": "Biodiversity is the immense richness in wildlife and cultivated species, diverse in form and function but closely integrated in a system through multiple networks of interdependencies.\nPlants, animals, and micro-organisms recreate the quality of the air we breathe, the water we drink, and the soil that produces our food—forests are also the primary producers on which all other living beings depend.",
+      "hint": "Air, water, soil + primary producers"
+    },
+    {
+      "id": "geo-02-fc-02",
+      "type": "cause-effect",
+      "topic": "Conservation of Forest and Wildlife in India",
+      "front": "Why do we need to conserve our forests and wildlife urgently?",
+      "back": "1. Conservation preserves ecological diversity and our life-support systems (water, air, and soil).\n2. It preserves genetic diversity of plants and animals for better growth of species and breeding (e.g., agriculture still depends on traditional crop varieties, and fisheries depend on aquatic biodiversity).",
+      "hint": "Ecological diversity + genetic diversity"
+    },
+    {
+      "id": "geo-02-fc-03",
+      "type": "date-event",
+      "topic": "Project Tiger & Wildlife Protection Act 1972",
+      "front": "What key measures did the Indian Wildlife (Protection) Act of 1972 introduce?",
+      "back": "Implemented in 1972 with provisions for protecting habitats:\n1. Published an all-India list of protected species.\n2. Banned hunting.\n3. Gave legal protection to wildlife habitats.\n4. Restricted trade in wildlife.\nCentral and state governments also established National Parks and Wildlife Sanctuaries.",
+      "hint": "1972 landmark conservation law"
+    },
+    {
+      "id": "geo-02-fc-04",
+      "type": "date-event",
+      "topic": "Project Tiger & Wildlife Protection Act 1972",
+      "front": "How did the Wildlife Protection Act expand its focus in 1980, 1986, and 1991?",
+      "back": "• Wildlife Act of 1980 and 1986: Added several hundred butterflies, moths, beetles, and one dragonfly to the list of protected species.\n• 1991: For the first time, plants were added to the protected list, starting with six species.",
+      "hint": "Shifted from big animals to insects and plants too"
+    },
+    {
+      "id": "geo-02-fc-05",
+      "type": "term-definition",
+      "topic": "Project Tiger & Wildlife Protection Act 1972",
+      "front": "Name 6 threatened animals given full or partial legal protection by central government projects in India.",
+      "back": "Tiger, one-horned rhinoceros, Kashmir stag (hangul), three types of crocodiles (freshwater, saltwater, gharial), Asiatic lion, and also Indian elephant, blackbuck (chinkara), great Indian bustard (godawan), and snow leopard.",
+      "hint": "Look for Kashmir stag, gharial, bustard"
+    },
+    {
+      "id": "geo-02-fc-06",
+      "type": "date-event",
+      "topic": "Project Tiger & Wildlife Protection Act 1972",
+      "front": "When was Project Tiger launched, and why did the tiger population drop so sharply?",
+      "back": "Launched in 1973 after authorities realised the tiger population had dwindled to 1,827 from an estimated 55,000 at the turn of the century.\nMajor threats: Poaching for trade (skins, bones in traditional medicines), shrinking habitat, depletion of prey base species, and growing human population.",
+      "hint": "India and Nepal hold about two-thirds of the surviving tiger population"
+    },
+    {
+      "id": "geo-02-fc-07",
+      "type": "term-definition",
+      "topic": "Project Tiger & Wildlife Protection Act 1972",
+      "front": "Match the 6 NCERT Tiger Reserves to their states:\nCorbett, Sunderbans, Bandhavgarh, Sariska, Manas, Periyar.",
+      "back": "• Corbett National Park → Uttarakhand\n• Sunderbans National Park → West Bengal\n• Bandhavgarh National Park → Madhya Pradesh\n• Sariska Wildlife Sanctuary → Rajasthan\n• Manas Tiger Reserve → Assam\n• Periyar Tiger Reserve → Kerala",
+      "hint": "Six classic reserves listed in NCERT"
+    },
+    {
+      "id": "geo-02-fc-08",
+      "type": "term-definition",
+      "topic": "Types & Distribution of Forests",
+      "front": "What are Reserved Forests, and what share of India's total forest land do they cover?",
+      "back": "More than half of India's total forest land has been declared Reserved Forests. They are regarded as the most valuable as far as the conservation of forest and wildlife resources is concerned.",
+      "hint": "More than 50%; strictest protection"
+    },
+    {
+      "id": "geo-02-fc-09",
+      "type": "term-definition",
+      "topic": "Types & Distribution of Forests",
+      "front": "What are Protected Forests, and what fraction of India's total forest area do they represent?",
+      "back": "Almost one-third of the total forest area is Protected Forest, as declared by the Forest Department. These forest lands are protected from any further depletion.",
+      "hint": "About 1/3rd of forest area"
+    },
+    {
+      "id": "geo-02-fc-10",
+      "type": "term-definition",
+      "topic": "Types & Distribution of Forests",
+      "front": "What are Unclassed Forests, and where do they form a very high percentage?",
+      "back": "Other forests and wastelands belonging to both government and private individuals and communities.\nAll North-eastern states and parts of Gujarat have a very high percentage of their forests as unclassed forests managed by local communities.",
+      "hint": "North-East + parts of Gujarat"
+    },
+    {
+      "id": "geo-02-fc-11",
+      "type": "term-definition",
+      "topic": "Types & Distribution of Forests",
+      "front": "What are 'Permanent Forest Estates', and which Indian state has the largest area under them?",
+      "back": "Reserved and Protected forests together are referred to as Permanent Forest Estates (maintained for producing timber and other forest produce, and for protective reasons).\nMadhya Pradesh has the largest area under permanent forests, constituting 75% of its total forest area.",
+      "hint": "Reserved + Protected; MP leads with 75%"
+    },
+    {
+      "id": "geo-02-fc-12",
+      "type": "term-definition",
+      "topic": "Types & Distribution of Forests",
+      "front": "Name states with high percentages of:\n(a) Reserved forests\n(b) Protected forests",
+      "back": "• High Reserved forests: Jammu and Kashmir, Andhra Pradesh, Uttarakhand, Kerala, Tamil Nadu, West Bengal, and Maharashtra.\n• Bulk under Protected forests: Bihar, Haryana, Punjab, Himachal Pradesh, Odisha, and Rajasthan.",
+      "hint": "Distinguish Reserved vs Protected state clusters"
+    },
+    {
+      "id": "geo-02-fc-13",
+      "type": "term-definition",
+      "topic": "Community and Conservation",
+      "front": "How did villagers protect wildlife in Sariska Tiger Reserve and Alwar district (Rajasthan)?",
+      "back": "• Sariska Tiger Reserve: Villagers fought against mining by citing the Wildlife Protection Act.\n• Alwar district: Inhabitants of 5 villages declared 1,200 hectares of forest as the 'Bhairodev Dakav Sonchuri', declaring their own rules and regulations banning hunting and protecting wildlife from outside encroachments.",
+      "hint": "Bhairodev Dakav 'Sonchuri'"
+    },
+    {
+      "id": "geo-02-fc-14",
+      "type": "term-definition",
+      "topic": "Community and Conservation",
+      "front": "What were the achievements of the Chipko Movement in the Himalayas?",
+      "back": "It not only successfully resisted deforestation in several areas (by hugging trees) but also showed that community afforestation with indigenous species can be enormously successful.",
+      "hint": "Resisted deforestation + indigenous afforestation"
+    },
+    {
+      "id": "geo-02-fc-15",
+      "type": "term-definition",
+      "topic": "Community and Conservation",
+      "front": "What have the 'Beej Bachao Andolan' in Tehri and 'Navdanya' shown?",
+      "back": "Farmers and citizen groups have shown that adequate levels of diversified crop production without the use of synthetic chemicals are possible and economically viable.",
+      "hint": "Chemical-free diversified farming in Tehri"
+    },
+    {
+      "id": "geo-02-fc-16",
+      "type": "date-event",
+      "topic": "Community and Conservation",
+      "front": "What is Joint Forest Management (JFM)? When did it formally begin and which state passed the first resolution?",
+      "back": "JFM is a programme involving local communities in the management and restoration of degraded forests. It has been in formal existence since 1988, when the state of Odisha passed the first resolution for Joint Forest Management.",
+      "hint": "1988, Odisha"
+    },
+    {
+      "id": "geo-02-fc-17",
+      "type": "term-definition",
+      "topic": "Community and Conservation",
+      "front": "How do local village institutions benefit under the Joint Forest Management (JFM) programme?",
+      "back": "Local village institutions undertake protection activities mostly on degraded forest land managed by the forest department. In return, community members receive intermediary benefits like non-timber forest produces and a share in the timber harvested by 'successful protection'.",
+      "hint": "Non-timber produce + share in timber"
+    },
+    {
+      "id": "geo-02-fc-18",
+      "type": "term-definition",
+      "topic": "Community and Conservation",
+      "front": "What are 'Sacred Groves' (the forests of God and Goddesses)?",
+      "back": "Patches of forest (or parts of large forests) left untouched by local people based on age-old nature worship beliefs; any interference with them is banned, preserving rare virgin forests.",
+      "hint": "Nature worship protects virgin biodiversity"
+    },
+    {
+      "id": "geo-02-fc-19",
+      "type": "term-definition",
+      "topic": "Community and Conservation",
+      "front": "Which sacred trees are worshipped by Mundas and Santhals of Chota Nagpur, and by tribals of Odisha and Bihar?",
+      "back": "• Mundas and Santhals (Chota Nagpur region): Worship Mahua (Bassia latifolia) and Kadamba (Anthocephalus cadamba) trees.\n• Tribals of Odisha and Bihar: Worship Tamarind (Tamarindus indica) and Mango (Mangifera indica) trees during weddings.",
+      "hint": "Mahua & Kadamba vs Tamarind & Mango"
+    },
+    {
+      "id": "geo-02-fc-20",
+      "type": "term-definition",
+      "topic": "Community and Conservation",
+      "front": "How do Bishnoi villages in Rajasthan contribute to wildlife conservation?",
+      "back": "In and around Bishnoi villages in Rajasthan, herds of blackbuck (chinkara), nilgai, and peacocks are seen as an integral part of the community and nobody harms them.",
+      "hint": "Blackbuck, nilgai, and peacocks live safely there"
+    },
+    {
+      "id": "geo-02-fc-21",
+      "type": "term-definition",
+      "topic": "Community and Conservation",
+      "front": "Give two examples of animals protected around Indian temples through cultural beliefs.",
+      "back": "Troops of macaques and langurs are found around many temples, fed daily and treated as a part of temple devotees.",
+      "hint": "Macaques and langurs"
+    },
+    {
+      "id": "geo-02-fc-22",
+      "type": "cause-effect",
+      "topic": "Conservation of Forest and Wildlife in India",
+      "front": "How have modern conservation projects in India shifted their focus in recent years?",
+      "back": "Instead of focusing only on a few big components or charismatic species, conservation projects are now focusing more intensively on overall biodiversity—including insects and plants.",
+      "hint": "Shifted from single animals to full biodiversity"
+    },
+    {
+      "id": "geo-02-fc-23",
+      "type": "cause-effect",
+      "topic": "Project Tiger & Wildlife Protection Act 1972",
+      "front": "Why did the Wildlife Protection Act of 1972 restrict wildlife trade alongside banning hunting?",
+      "back": "Because poaching for illegal trade in animal parts (like tiger skins and bones for traditional medicines, ivory, and rhino horns) was one of the biggest threats driving species toward extinction.",
+      "hint": "Illegal trade fuels poaching"
+    },
+    {
+      "id": "geo-02-fc-24",
+      "type": "term-definition",
+      "topic": "Community and Conservation",
+      "front": "Summarise Gautama Buddha's quote on trees from NCERT Geography Ch. 2 (487 BCE).",
+      "back": "'The tree is a peculiar organism of unlimited kindness and benevolence and makes no demand for its sustenance, and extends generously the products of its life activity. It affords protection to all beings, offering shade even to the axemen who destroy it.'",
+      "hint": "Offers shade even to the axeman"
+    },
+    {
+      "id": "geo-02-fc-25",
+      "type": "cause-effect",
+      "topic": "Types & Distribution of Forests",
+      "front": "Why are local communities in many parts of India resisting outsiders while managing their own forests?",
+      "back": "Because local communities depend directly on forests for livelihood and recognise that conserving habitats alongside government agencies—or on their own terms (as in Alwar's Sonchuri)—secures their own long-term livelihood.",
+      "hint": "Conservation tied to community livelihood"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "geo-02-q-01",
+      "topic": "Project Tiger & Wildlife Protection Act 1972",
+      "questionType": "mcq",
+      "question": "In which year was the Indian Wildlife (Protection) Act implemented, and in which year was 'Project Tiger' launched?",
+      "options": [
+        "1952 and 1972",
+        "1972 and 1973",
+        "1980 and 1988",
+        "1973 and 1991"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Indian Wildlife (Protection) Act was implemented in 1972, and Project Tiger was launched in 1973."
+    },
+    {
+      "id": "geo-02-q-02",
+      "topic": "Project Tiger & Wildlife Protection Act 1972",
+      "questionType": "mcq",
+      "question": "Which pair correctly matches a Tiger Reserve with its state?",
+      "options": [
+        "Manas – Kerala",
+        "Bandhavgarh – Madhya Pradesh",
+        "Sariska – Uttarakhand",
+        "Periyar – Assam"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bandhavgarh is in Madhya Pradesh. (Corbett = Uttarakhand, Sariska = Rajasthan, Manas = Assam, Periyar = Kerala, Sunderbans = West Bengal.)"
+    },
+    {
+      "id": "geo-02-q-03",
+      "topic": "Project Tiger & Wildlife Protection Act 1972",
+      "questionType": "mcq",
+      "question": "In which year were plants added for the first time to the protected species list under India's Wildlife Protection framework?",
+      "options": [
+        "1972",
+        "1980",
+        "1986",
+        "1991"
+      ],
+      "correctIndex": 3,
+      "explanation": "Informs 1980 & 1986 added insects (butterflies, moths, beetles, one dragonfly); in 1991, for the first time, plants (starting with 6 species) were added."
+    },
+    {
+      "id": "geo-02-q-04",
+      "topic": "Types & Distribution of Forests",
+      "questionType": "mcq",
+      "question": "Which Indian state has the largest area under 'permanent forests' (Reserved + Protected), making up 75% of its total forest area?",
+      "options": [
+        "Odisha",
+        "Madhya Pradesh",
+        "Rajasthan",
+        "Assam"
+      ],
+      "correctIndex": 1,
+      "explanation": "Madhya Pradesh has the largest area under permanent forests, constituting 75% of its total forest area."
+    },
+    {
+      "id": "geo-02-q-05",
+      "topic": "Types & Distribution of Forests",
+      "questionType": "differentiate",
+      "question": "How are 'Unclassed Forests' different from 'Reserved Forests' in India?",
+      "options": [
+        "Reserved forests belong to private owners only; unclassed belong strictly to the central government",
+        "Reserved forests are most valuable for conservation (>50% of forest land); unclassed forests are other forests/wastelands owned by government, private individuals, and communities (high in NE states & parts of Gujarat)",
+        "Unclassed forests have the strictest ban on all human entry",
+        "Reserved forests cover only 10% of India's forest area"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reserved forests (>50% of forest land) are the most valuable for conservation; unclassed forests are government/private/community wastelands & forests, especially common in North-East India and parts of Gujarat."
+    },
+    {
+      "id": "geo-02-q-06",
+      "topic": "Community and Conservation",
+      "questionType": "case-based",
+      "question": "In Alwar district of Rajasthan, inhabitants of five villages declared 1,200 hectares of forest as the 'Bhairodev Dakav Sonchuri' and made their own rules against hunting and outside encroachment. What does this illustrate?",
+      "options": [
+        "Only central government forces can protect forests",
+        "Community-led conservation where local people actively protect habitats without relying solely on the government",
+        "Commercial logging is necessary for wildlife survival",
+        "Unclassed forests cannot support wildlife"
+      ],
+      "correctIndex": 1,
+      "explanation": "Villagers in Alwar created their own community rules to ban hunting and protect wildlife—a prime NCERT example of community conservation."
+    },
+    {
+      "id": "geo-02-q-07",
+      "topic": "Community and Conservation",
+      "questionType": "mcq",
+      "question": "Which Indian state passed the first formal resolution for Joint Forest Management (JFM) in 1988?",
+      "options": [
+        "Uttarakhand",
+        "Rajasthan",
+        "Odisha",
+        "Kerala"
+      ],
+      "correctIndex": 2,
+      "explanation": "Joint Forest Management (JFM) has been in formal existence since 1988 when Odisha passed the first resolution involving local communities in restoring degraded forests."
+    },
+    {
+      "id": "geo-02-q-08",
+      "topic": "Community and Conservation",
+      "questionType": "mcq",
+      "question": "Which two trees are worshipped as sacred by the Mundas and the Santhals of the Chota Nagpur region?",
+      "options": [
+        "Neem and Teak",
+        "Mahua and Kadamba",
+        "Pine and Deodar",
+        "Eucalyptus and Bamboo"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Mundas and Santhals of Chota Nagpur worship Mahua (Bassia latifolia) and Kadamba (Anthocephalus cadamba) trees, preserving sacred groves."
+    },
+    {
+      "id": "geo-02-q-09",
+      "topic": "Community and Conservation",
+      "questionType": "mcq",
+      "question": "What did the 'Beej Bachao Andolan' in Tehri and 'Navdanya' demonstrate?",
+      "options": [
+        "Only hybrid seeds with heavy pesticides can feed India",
+        "Diversified crop production without synthetic chemicals is both possible and economically viable",
+        "Hunting should be allowed in protected forests",
+        "Monoculture plantations improve biodiversity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Farmers and citizen groups like Beej Bachao Andolan (Tehri) and Navdanya showed chemical-free diversified farming is viable."
+    },
+    {
+      "id": "geo-02-q-10",
+      "topic": "Conservation of Forest and Wildlife in India",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Conservation of forests and wildlife is essential for maintaining ecological balance.\nReason (R): Forests are primary producers and help recreate the quality of air, water, and soil on which all living beings depend.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Conservation protects life-support systems (air, water, soil) and biodiversity because forests act as primary producers."
+    }
+  ]
+}

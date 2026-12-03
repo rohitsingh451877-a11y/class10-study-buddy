@@ -1,0 +1,564 @@
+{
+  "id": "bio-07",
+  "subject": "biology",
+  "unit": "Unit II: World of Living",
+  "chapterNumber": 7,
+  "title": "How do Organisms Reproduce?",
+  "flashcards": [
+    {
+      "id": "bio-07-fc-01",
+      "type": "cause-effect",
+      "topic": "DNA Copying & Modes of Asexual Reproduction",
+      "front": "Why is DNA copying essential in reproduction, and why are variations useful for a species?",
+      "back": "DNA carries the blueprint for body design, so DNA copying passes traits to offspring. Biochemical reactions are not 100% identical, creating slight variations. Variations give a population a better chance of surviving sudden environmental changes (like temperature shifts).",
+      "hint": "Variation helps species survival"
+    },
+    {
+      "id": "bio-07-fc-02",
+      "type": "term-definition",
+      "topic": "DNA Copying & Modes of Asexual Reproduction",
+      "front": "Compare Binary Fission in Amoeba and Leishmania, and Multiple Fission in Plasmodium.",
+      "back": "• Amoeba: Splits into two cells in ANY plane.\n• Leishmania (causes kala-azar): Has a whip-like flagellum at one end, so binary fission occurs in a DEFINITE orientation.\n• Plasmodium (malarial parasite): Divides into many daughter cells simultaneously by multiple fission.",
+      "hint": "Orientation matters for Leishmania"
+    },
+    {
+      "id": "bio-07-fc-03",
+      "type": "term-definition",
+      "topic": "DNA Copying & Modes of Asexual Reproduction",
+      "front": "Differentiate between Fragmentation (Spirogyra) and Regeneration (Planaria / Hydra).",
+      "back": "• Fragmentation: Simple multicellular organism breaks into pieces upon maturation, and each piece grows into a new individual (Spirogyra).\n• Regeneration: Specialised cells proliferate and differentiate to regrow a whole organism from cut body parts (Planaria, Hydra)—cannot work if an organism is complex.",
+      "hint": "Regeneration uses specialised cells"
+    },
+    {
+      "id": "bio-07-fc-04",
+      "type": "term-definition",
+      "topic": "DNA Copying & Modes of Asexual Reproduction",
+      "front": "How do Hydra and Bryophyllum reproduce asexually? State two advantages of vegetative propagation.",
+      "back": "• Hydra: Budding (a bud grows via repeated cell division at a specific site and detaches).\n• Bryophyllum: Vegetative propagation via buds along leaf margins.\nAdvantages: Seedless plants (banana, orange, rose, jasmine) can be grown; plants bear flowers/fruits earlier and are genetically similar to parent.",
+      "hint": "Notches on Bryophyllum leaf margins"
+    },
+    {
+      "id": "bio-07-fc-05",
+      "type": "term-definition",
+      "topic": "DNA Copying & Modes of Asexual Reproduction",
+      "front": "How does Rhizopus (bread mould) reproduce via spores, and why are spores advantageous?",
+      "back": "Thread-like hyphae develop tiny blob-on-a-stick structures called sporangia containing spores. Spores are covered by thick walls that protect them during unfavourable conditions until they land on a moist surface and grow.",
+      "hint": "Blob-on-a-stick = sporangia"
+    },
+    {
+      "id": "bio-07-fc-06",
+      "type": "term-definition",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "front": "Name the male and female reproductive parts of a flower and their sub-parts.",
+      "back": "• Stamen (male): Anther (produces pollen grains) + Filament.\n• Pistil / Carpel (female): Stigma (receives pollen), Style (middle elongated part), and Ovary (swollen base containing ovules with egg cells).",
+      "hint": "Sepals & petals are accessory; stamen & pistil are reproductive"
+    },
+    {
+      "id": "bio-07-fc-07",
+      "type": "term-definition",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "front": "Differentiate between unisexual and bisexual flowers with two NCERT examples each.",
+      "back": "• Unisexual (contain either stamens OR pistil): Papaya, Watermelon.\n• Bisexual (contain BOTH stamens and pistil): Hibiscus, Mustard.",
+      "hint": "Hibiscus & Mustard have both"
+    },
+    {
+      "id": "bio-07-fc-08",
+      "type": "term-definition",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "front": "Differentiate between Self-pollination and Cross-pollination.",
+      "back": "• Self-pollination: Transfer of pollen from anther to stigma of the SAME flower (or another flower on the same plant).\n• Cross-pollination: Transfer of pollen from one flower to the stigma of a DIFFERENT plant's flower via wind, water, or animals.",
+      "hint": "Same flower/plant vs different plant"
+    },
+    {
+      "id": "bio-07-fc-09",
+      "type": "term-definition",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "front": "Trace what happens in a flower AFTER pollination until seed and fruit formation.",
+      "back": "1. Pollen grain lands on stigma and grows a pollen tube down the style to reach the ovule.\n2. Male germ cell fuses with egg cell in the ovule → Zygote → Embryo.\n3. Ovule develops a tough coat and becomes the Seed.\n4. Ovary grows rapidly and ripens to form the Fruit.",
+      "hint": "Ovule → Seed; Ovary → Fruit"
+    },
+    {
+      "id": "bio-07-fc-10",
+      "type": "term-definition",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "front": "In a germinating seed, what are the roles of the Cotyledon, Plumule, and Radicle?",
+      "back": "• Cotyledon: Stores food for the developing embryo.\n• Plumule: Future shoot.\n• Radicle: Future root.",
+      "hint": "R for Radicle = Root"
+    },
+    {
+      "id": "bio-07-fc-11",
+      "type": "cause-effect",
+      "topic": "Human Male & Female Reproductive Systems",
+      "front": "Why does sexual reproduction require meiosis (halving chromosome number) during germ-cell formation?",
+      "back": "If gametes did not halve the chromosome number, each fertilisation would double the DNA/chromosome count every generation. Gametes carry half the chromosomes (n) so fusion restores the normal diploid count (2n).",
+      "hint": "46 → 23 + 23 → 46 in humans"
+    },
+    {
+      "id": "bio-07-fc-12",
+      "type": "cause-effect",
+      "topic": "Human Male & Female Reproductive Systems",
+      "front": "Why are testes located outside the abdominal cavity in the scrotum?",
+      "back": "Sperm formation requires a temperature lower than the normal internal body temperature (about 2–2.5 °C lower).",
+      "hint": "Lower temperature needed for spermatogenesis"
+    },
+    {
+      "id": "bio-07-fc-13",
+      "type": "term-definition",
+      "topic": "Human Male & Female Reproductive Systems",
+      "front": "State the functions of the Vas deferens, Prostate gland, and Seminal vesicles.",
+      "back": "• Vas deferens: Carries sperms from testes and joins the tube from the urinary bladder.\n• Prostate gland & Seminal vesicles: Add fluid secretions so sperms are in a fluid medium that eases transport and provides nutrition.",
+      "hint": "Fluid + nutrition for sperms"
+    },
+    {
+      "id": "bio-07-fc-14",
+      "type": "term-definition",
+      "topic": "Human Male & Female Reproductive Systems",
+      "front": "List the main parts of the human female reproductive system and state where fertilisation happens.",
+      "back": "Parts: A pair of ovaries (produce eggs & oestrogen), a pair of oviducts / fallopian tubes, uterus (hollow muscular bag where embryo implants/develops), cervix, and vagina.\nSite of fertilisation: Oviduct (Fallopian tube).",
+      "hint": "Fertilisation occurs in the tube, NOT the uterus"
+    },
+    {
+      "id": "bio-07-fc-15",
+      "type": "term-definition",
+      "topic": "Human Male & Female Reproductive Systems",
+      "front": "What happens in girls and boys at puberty (secondary sexual changes)?",
+      "back": "• Common: Thick hair in armpits and genital area, oily skin/pimples.\n• Girls: Breast size increases, darkening of nipples, menstruation begins.\n• Boys: Thick facial hair, voice begins to crack/deepen, occasional penis enlargement.",
+      "hint": "Driven by oestrogen and testosterone"
+    },
+    {
+      "id": "bio-07-fc-16",
+      "type": "term-definition",
+      "topic": "Fertilisation, Placenta & Menstruation",
+      "front": "Trace the early stages after human fertilisation up to implantation.",
+      "back": "Sperm fuses with egg in the oviduct → Zygote → divides repeatedly into a ball of cells (embryo) → moves down into the uterus → implants in the thick, spongy, blood-rich lining of the uterus.",
+      "hint": "Oviduct → Uterus lining"
+    },
+    {
+      "id": "bio-07-fc-17",
+      "type": "term-definition",
+      "topic": "Fertilisation, Placenta & Menstruation",
+      "front": "What is the Placenta, and how is it structured for exchange between mother and embryo?",
+      "back": "A special disc-like tissue embedded in the uterine wall. It has finger-like villi on the embryo's side and blood spaces on the mother's side—creating a huge surface area for glucose and O₂ to pass from mother to embryo, and waste substances from embryo to mother's blood.",
+      "hint": "Large surface area via villi"
+    },
+    {
+      "id": "bio-07-fc-18",
+      "type": "cause-effect",
+      "topic": "Fertilisation, Placenta & Menstruation",
+      "front": "What happens if the egg is NOT fertilised? What is this process called?",
+      "back": "Since the thick, spongy uterine lining is not needed without a fertilised egg, it slowly breaks down and comes out through the vagina as blood and mucous. This cycle occurs roughly every month (lasting ~2–8 days) and is called menstruation.",
+      "hint": "Occurs roughly once every 28 days"
+    },
+    {
+      "id": "bio-07-fc-19",
+      "type": "term-definition",
+      "topic": "Fertilisation, Placenta & Menstruation",
+      "front": "How long does the development of a human child inside the mother's body take?",
+      "back": "Approximately nine months (gestation period), ending with rhythmic contractions of uterine muscles at birth.",
+      "hint": "About 9 months"
+    },
+    {
+      "id": "bio-07-fc-20",
+      "type": "term-definition",
+      "topic": "Reproductive Health & Contraception",
+      "front": "Name two bacterial and two viral Sexually Transmitted Diseases (STDs) mentioned in NCERT.",
+      "back": "• Bacterial STDs: Gonorrhoea and Syphilis.\n• Viral STDs: Warts and HIV-AIDS.",
+      "hint": "Can be prevented using condoms during sexual act"
+    },
+    {
+      "id": "bio-07-fc-21",
+      "type": "term-definition",
+      "topic": "Reproductive Health & Contraception",
+      "front": "How do mechanical barrier methods (like condoms) work, and what extra benefit do they give?",
+      "back": "They physically block sperm from reaching the egg (preventing pregnancy), and they also help prevent transmission of sexually transmitted diseases (STDs).",
+      "hint": "Dual protection: pregnancy + STDs"
+    },
+    {
+      "id": "bio-07-fc-22",
+      "type": "cause-effect",
+      "topic": "Reproductive Health & Contraception",
+      "front": "How do oral contraceptive pills prevent pregnancy, and what is their main drawback?",
+      "back": "They change the hormonal balance of the body so that eggs are NOT released (no ovulation) and fertilisation cannot occur. Drawback: Altering hormonal balance can cause side effects.",
+      "hint": "Hormonal method"
+    },
+    {
+      "id": "bio-07-fc-23",
+      "type": "term-definition",
+      "topic": "Reproductive Health & Contraception",
+      "front": "Give two examples of Intrauterine Contraceptive Devices (IUCDs). Where are they placed, and what can they cause?",
+      "back": "Loop or Copper-T, placed inside the uterus to prevent pregnancy.\nSide effect: Can cause irritation of the uterus.",
+      "hint": "Placed inside the uterus"
+    },
+    {
+      "id": "bio-07-fc-24",
+      "type": "term-definition",
+      "topic": "Reproductive Health & Contraception",
+      "front": "Explain the two surgical methods of contraception (Vasectomy vs Tubectomy).",
+      "back": "• Male (Vasectomy): Vas deferens is blocked so sperm transfer is prevented.\n• Female (Tubectomy): Fallopian tube (oviduct) is blocked so the egg cannot reach the uterus and fertilisation is prevented.",
+      "hint": "Blocks the tubes carrying gametes"
+    },
+    {
+      "id": "bio-07-fc-25",
+      "type": "cause-effect",
+      "topic": "Reproductive Health & Contraception",
+      "front": "Why has the government banned prenatal sex determination in India?",
+      "back": "Because reckless female foeticide has caused an alarming drop in the child sex ratio in some sections of society. Maintaining a healthy female–male sex ratio is essential for a healthy society.",
+      "hint": "Preventing female foeticide"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bio-07-q-01",
+      "topic": "DNA Copying & Modes of Asexual Reproduction",
+      "questionType": "mcq",
+      "question": "Which organism divides by binary fission along a definite orientation because of its whip-like structure at one end?",
+      "options": [
+        "Amoeba",
+        "Leishmania",
+        "Plasmodium",
+        "Spirogyra"
+      ],
+      "correctIndex": 1,
+      "explanation": "Leishmania (which causes kala-azar) has a whip-like flagellum at one end, so binary fission takes place in a definite orientation."
+    },
+    {
+      "id": "bio-07-q-02",
+      "topic": "DNA Copying & Modes of Asexual Reproduction",
+      "questionType": "mcq",
+      "question": "A farmer wants to grow seedless bananas and jasmine plants that are exact copies of a high-yielding parent plant. Which method should be used?",
+      "options": [
+        "Spore formation",
+        "Cross-pollination",
+        "Vegetative propagation",
+        "Multiple fission"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vegetative propagation allows seedless plants (banana, orange, rose, jasmine) to be propagated and produces plants genetically similar to the parent."
+    },
+    {
+      "id": "bio-07-q-03",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "questionType": "mcq",
+      "question": "Which pair of flowers are BOTH unisexual?",
+      "options": [
+        "Hibiscus and Mustard",
+        "Papaya and Watermelon",
+        "Hibiscus and Papaya",
+        "Mustard and Watermelon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Papaya and watermelon have unisexual flowers (either stamens or pistil). Hibiscus and mustard have bisexual flowers."
+    },
+    {
+      "id": "bio-07-q-04",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "questionType": "mcq",
+      "question": "After fertilisation in a flowering plant, the ovule and ovary respectively develop into:",
+      "options": [
+        "Fruit and Seed",
+        "Seed and Fruit",
+        "Embryo and Stigma",
+        "Cotyledon and Pollen tube"
+      ],
+      "correctIndex": 1,
+      "explanation": "Post-fertilisation, the ovule develops a tough coat and becomes the seed, while the ovary ripens into the fruit."
+    },
+    {
+      "id": "bio-07-q-05",
+      "topic": "Human Male & Female Reproductive Systems",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Testes are located outside the abdominal cavity in a pouch called scrotum.\nReason (R): Sperm formation requires a temperature higher than normal body temperature.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "Assertion is true, but Reason is false: sperm formation requires a LOWER (not higher) temperature than normal internal body temperature."
+    },
+    {
+      "id": "bio-07-q-06",
+      "topic": "Human Male & Female Reproductive Systems",
+      "questionType": "mcq",
+      "question": "In the human male reproductive system, which glands add fluid secretions to provide nutrition and ease transport of sperms?",
+      "options": [
+        "Testes and Scrotum",
+        "Prostate gland and Seminal vesicles",
+        "Urethra and Vas deferens",
+        "Kidney and Urinary bladder"
+      ],
+      "correctIndex": 1,
+      "explanation": "The prostate gland and seminal vesicles secrete fluids into the vas deferens so sperms travel in a fluid medium that also nourishes them."
+    },
+    {
+      "id": "bio-07-q-07",
+      "topic": "Fertilisation, Placenta & Menstruation",
+      "questionType": "mcq",
+      "question": "In human females, fertilisation of the egg by a sperm normally takes place in the:",
+      "options": [
+        "Ovary",
+        "Uterus",
+        "Oviduct (Fallopian tube)",
+        "Cervix"
+      ],
+      "correctIndex": 2,
+      "explanation": "Eggs are released from the ovary into the oviduct (fallopian tube), where fertilisation occurs before the embryo moves to the uterus."
+    },
+    {
+      "id": "bio-07-q-08",
+      "topic": "Fertilisation, Placenta & Menstruation",
+      "questionType": "mcq",
+      "question": "Which structure provides glucose and oxygen from the mother's blood to the developing embryo and removes its wastes?",
+      "options": [
+        "Oviduct",
+        "Placenta",
+        "Cervix",
+        "Endometrium alone without villi"
+      ],
+      "correctIndex": 1,
+      "explanation": "The placenta has villi on the embryo's side and blood spaces on the mother's side to exchange nutrients, oxygen, and waste products."
+    },
+    {
+      "id": "bio-07-q-09",
+      "topic": "Reproductive Health & Contraception",
+      "questionType": "differentiate",
+      "question": "Which contraceptive method protects against BOTH unwanted pregnancy AND sexually transmitted diseases (STDs)?",
+      "options": [
+        "Oral contraceptive pills",
+        "Copper-T (IUCD)",
+        "Condom (mechanical barrier)",
+        "Tubectomy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mechanical barriers like condoms physically block sperm and prevent exchange of body fluids, lowering the risk of STDs as well as pregnancy."
+    },
+    {
+      "id": "bio-07-q-10",
+      "topic": "Reproductive Health & Contraception",
+      "questionType": "case-based",
+      "question": "A couple opts for a permanent surgical method where the doctor blocks the vas deferens in the male. How does this prevent pregnancy?",
+      "options": [
+        "It stops testosterone production in testes",
+        "It prevents sperm transfer from the testes to the urethra",
+        "It blocks egg release from the ovary",
+        "It kills sperms inside the uterus using copper ions"
+      ],
+      "correctIndex": 1,
+      "explanation": "Blocking the vas deferens (vasectomy) prevents sperms produced in the testes from travelling out into semen, preventing fertilisation."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "bio-flower",
+      "shortTitle": "Flower",
+      "title": "Longitudinal Section of a Flower",
+      "svgPath": "assets/diagrams/flower.svg",
+      "viewBox": "0 0 692.57628 399.92478",
+      "labels": [
+        {
+          "id": "stigma",
+          "text": "Stigma",
+          "x": 361,
+          "y": 147,
+          "description": "Sticky terminal part of the pistil/carpel that receives pollen grains."
+        },
+        {
+          "id": "style",
+          "text": "Style",
+          "x": 354,
+          "y": 172,
+          "description": "Middle elongated tube of the pistil through which the pollen tube grows."
+        },
+        {
+          "id": "ovary",
+          "text": "Ovary",
+          "x": 355,
+          "y": 255,
+          "description": "Swollen bottom part of the pistil containing ovules; ripens into the fruit."
+        },
+        {
+          "id": "ovule",
+          "text": "Ovule",
+          "x": 348,
+          "y": 285,
+          "description": "Contains the egg cell inside the ovary; develops into the seed after fertilisation."
+        },
+        {
+          "id": "anther",
+          "text": "Anther",
+          "x": 416,
+          "y": 179,
+          "description": "Tip of the stamen producing yellowish pollen grains."
+        },
+        {
+          "id": "filament",
+          "text": "Filament",
+          "x": 532,
+          "y": 232,
+          "description": "Stalk supporting the anther in a stamen."
+        },
+        {
+          "id": "petal",
+          "text": "Petal",
+          "x": 559,
+          "y": 165,
+          "description": "Often brightly coloured to attract pollinators like insects."
+        },
+        {
+          "id": "sepal",
+          "text": "Sepal",
+          "x": 552,
+          "y": 319,
+          "description": "Green leaf-like structure protecting the flower in the bud stage."
+        }
+      ]
+    },
+    {
+      "id": "bio-female-repro",
+      "shortTitle": "Female System",
+      "title": "Human Female Reproductive System",
+      "svgPath": "assets/diagrams/female-reproductive.svg",
+      "viewBox": "0 0 567.39252 334.0473",
+      "labels": [
+        {
+          "id": "oviduct",
+          "text": "Oviduct (Fallopian tube)",
+          "x": 190,
+          "y": 126,
+          "description": "Carries egg from ovary to uterus; normal site of fertilisation."
+        },
+        {
+          "id": "ovary",
+          "text": "Ovary",
+          "x": 158,
+          "y": 212,
+          "description": "Produces female germ-cells (eggs) and secretes oestrogen."
+        },
+        {
+          "id": "uterus",
+          "text": "Uterus",
+          "x": 283,
+          "y": 148,
+          "description": "Elastic bag-like structure where the embryo implants and develops."
+        },
+        {
+          "id": "cervix",
+          "text": "Cervix",
+          "x": 283,
+          "y": 224,
+          "description": "Lower narrow neck of the uterus opening into the vagina."
+        },
+        {
+          "id": "vagina",
+          "text": "Vagina",
+          "x": 283,
+          "y": 278,
+          "description": "Muscular tube receiving sperms and serving as the birth canal."
+        }
+      ]
+    },
+    {
+      "id": "bio-male-repro",
+      "shortTitle": "Male System",
+      "title": "Human Male Reproductive System",
+      "svgPath": "assets/diagrams/male-reproductive.svg",
+      "viewBox": "0 0 556.52295 280.01059",
+      "labels": [
+        {
+          "id": "testis",
+          "text": "Testis",
+          "x": 218,
+          "y": 205,
+          "description": "Located in scrotum (lower temp); produces sperms and testosterone."
+        },
+        {
+          "id": "vas-deferens",
+          "text": "Vas deferens",
+          "x": 245,
+          "y": 70,
+          "description": "Tube carrying sperms from the testes up toward the urethra."
+        },
+        {
+          "id": "bladder",
+          "text": "Urinary bladder",
+          "x": 265,
+          "y": 80,
+          "description": "Stores urine; joins the reproductive tract into a common urethra."
+        },
+        {
+          "id": "seminal-vesicle",
+          "text": "Seminal vesicle",
+          "x": 321,
+          "y": 95,
+          "description": "Adds nutrient-rich fluid secretions to sperms."
+        },
+        {
+          "id": "prostate",
+          "text": "Prostate gland",
+          "x": 286,
+          "y": 125,
+          "description": "Secretes fluid medium making sperm transport easier."
+        },
+        {
+          "id": "urethra",
+          "text": "Urethra",
+          "x": 210,
+          "y": 155,
+          "description": "Common passage for both sperms and urine."
+        },
+        {
+          "id": "penis",
+          "text": "Penis",
+          "x": 178,
+          "y": 160,
+          "description": "Delivers sperms to the site of fertilisation."
+        }
+      ]
+    },
+    {
+      "id": "bio-seed-germination",
+      "shortTitle": "Seed Germination",
+      "title": "Germination of a Seed (Dicot)",
+      "svgPath": "assets/diagrams/seed-germination.svg",
+      "viewBox": "0 0 840.2 411.9",
+      "labels": [
+        {
+          "id": "seed-imbibed",
+          "text": "Seed coat / Germinating seed",
+          "x": 135,
+          "y": 255,
+          "description": "Protective tough outer coat softens on absorbing water to begin germination."
+        },
+        {
+          "id": "radicle",
+          "text": "Radicle (Future root)",
+          "x": 244,
+          "y": 288,
+          "description": "First embryonic part emerging downward toward gravity (positive geotropism) to anchor the plant."
+        },
+        {
+          "id": "cotyledon",
+          "text": "Cotyledon / Stem axis",
+          "x": 434,
+          "y": 225,
+          "description": "Seed leaf storing food to nourish the growing embryo until green leaves appear."
+        },
+        {
+          "id": "plumule",
+          "text": "Plumule (Future shoot)",
+          "x": 586,
+          "y": 125,
+          "description": "Embryonic shoot growing upward toward light (positive phototropism) forming stem and leaves."
+        },
+        {
+          "id": "developing-root",
+          "text": "Root system",
+          "x": 630,
+          "y": 321,
+          "description": "Maturing primary and lateral roots absorbing water and minerals from the soil."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,617 @@
+{
+  "id": "geo-05",
+  "subject": "social-science",
+  "unit": "Geography (Contemporary India II)",
+  "chapterNumber": 5,
+  "title": "Minerals and Energy Resources",
+  "flashcards": [
+    {
+      "id": "geo-05-fc-01",
+      "type": "term-definition",
+      "topic": "Mode of Occurrence of Minerals",
+      "front": "What is a mineral, and why does a single mineral (like diamond and graphite, or quartz) vary in colour/hardness?",
+      "back": "A homogenous, naturally occurring substance with a definable internal structure.\nA mineral's properties (colour, hardness, crystal forms, lustre, density) depend on the physical and chemical conditions under which the material forms.",
+      "hint": "Form depends on physical & chemical conditions"
+    },
+    {
+      "id": "geo-05-fc-02",
+      "type": "term-definition",
+      "topic": "Mode of Occurrence of Minerals",
+      "front": "List the 5 modes of occurrence of minerals with one example each.",
+      "back": "1. Igneous & metamorphic rocks (cracks/crevices/faults — smaller are 'veins', larger are 'lodes'): Tin, copper, zinc, lead.\n2. Sedimentary rocks (beds/layers by deposition): Coal, some iron ore, gypsum, potash salt, sodium salt.\n3. Decomposition of surface rocks (leaving residual weathered mass): Bauxite.\n4. Alluvial / 'placer deposits' (valley floors & base of hills, not corroded by water): Gold, silver, tin, platinum.\n5. Ocean waters / beds: Common salt, magnesium, bromine, manganese nodules.",
+      "hint": "Veins/lodes, Beds, Residual mass, Placer deposits, Oceans"
+    },
+    {
+      "id": "geo-05-fc-03",
+      "type": "term-definition",
+      "topic": "Mode of Occurrence of Minerals",
+      "front": "What is 'Rat-hole mining' in Meghalaya (Jowai and Cherrapunjee), and what did the NGT declare about it?",
+      "back": "In most tribal areas of north-east India, minerals are owned by individuals or communities. In Meghalaya, coal mining in Jowai and Cherrapunjee is done by family members in the form of a long narrow tunnel known as 'rat-hole mining'. The National Green Tribunal (NGT) declared it illegal and recommended stopping it.",
+      "hint": "Narrow tunnels in Meghalaya"
+    },
+    {
+      "id": "geo-05-fc-04",
+      "type": "term-definition",
+      "topic": "Ferrous & Non-Ferrous Minerals",
+      "front": "Differentiate between Magnetite and Hematite iron ores.",
+      "back": "• Magnetite: Finest iron ore with a very high iron content up to 70%; has excellent magnetic qualities (especially valuable in the electrical industry).\n• Hematite: Most important industrial iron ore in terms of quantity used, with slightly lower iron content (50–60%).",
+      "hint": "70% magnetic vs 50–60% highest quantity"
+    },
+    {
+      "id": "geo-05-fc-05",
+      "type": "term-definition",
+      "topic": "Ferrous & Non-Ferrous Minerals",
+      "front": "Name the four major iron ore belts in India and one major mine/port in each.",
+      "back": "1. Odisha–Jharkhand belt: Badampahar mines (Mayurbhanj & Kendujhar, Odisha) and Gua/Noamundi (Singhbhum, Jharkhand).\n2. Durg–Bastar–Chandrapur belt (Chhattisgarh & Maharashtra): Bailadila hills (14 deposits of super high-grade hematite, exported via Vishakhapatnam port).\n3. Ballari–Chitradurga–Chikkamagaluru–Tumakuru belt (Karnataka): Kudremukh mines (100% export unit; slurry pipeline to Mangaluru port).\n4. Maharashtra–Goa belt: Goa & Ratnagiri (Marmagao port).",
+      "hint": "Kudremukh means 'horse face' in Kannada"
+    },
+    {
+      "id": "geo-05-fc-06",
+      "type": "term-definition",
+      "topic": "Ferrous & Non-Ferrous Minerals",
+      "front": "What are the main uses of Manganese, and roughly how much is required to manufacture 1 tonne of steel?",
+      "back": "Mainly used in the manufacturing of steel and ferro-manganese alloy (nearly 10 kg of manganese is required to manufacture 1 tonne of steel). Also used in manufacturing bleaching powder, insecticides, and paints.",
+      "hint": "~10 kg per tonne of steel"
+    },
+    {
+      "id": "geo-05-fc-07",
+      "type": "term-definition",
+      "topic": "Ferrous & Non-Ferrous Minerals",
+      "front": "Name the three major Copper-producing areas of India and state why copper is used in electrical cables.",
+      "back": "Areas: Balaghat mines (Madhya Pradesh), Khetri mines (Rajasthan), and Singhbhum district (Jharkhand).\nUses: Malleable, ductile, and a good conductor—mainly used in electrical cables, electronics, and chemical industries.",
+      "hint": "Balaghat, Khetri, Singhbhum"
+    },
+    {
+      "id": "geo-05-fc-08",
+      "type": "term-definition",
+      "topic": "Ferrous & Non-Ferrous Minerals",
+      "front": "From which ore is Aluminium obtained, and which state/area is India's largest producer?",
+      "back": "Ore: Bauxite (a clay-like substance from which alumina and later aluminium is obtained).\nRegions: Amarkantak plateau, Maikal hills, plateau region of Bilaspur–Katni. Odisha is the largest bauxite-producing state in India (Panchpatmali deposits in Koraput district).",
+      "hint": "Combines strength of iron with extreme lightness & good conductivity"
+    },
+    {
+      "id": "geo-05-fc-09",
+      "type": "term-definition",
+      "topic": "Non-Metallic Minerals & Conservation",
+      "front": "Why is Mica indispensable in the electric and electronic industries, and where are India's major mica belts?",
+      "back": "Mica is made of thin plates/leaves, has excellent di-electric strength, low power loss factor, insulating properties, and resistance to high voltage.\nMajor belts: Koderma–Gaya–Hazaribagh belt (Jharkhand, leading producer), around Ajmer (Rajasthan), and Nellore mica belt (Andhra Pradesh).",
+      "hint": "Koderma-Gaya-Hazaribagh belt"
+    },
+    {
+      "id": "geo-05-fc-10",
+      "type": "term-definition",
+      "topic": "Non-Metallic Minerals & Conservation",
+      "front": "What are the two major uses of Limestone?",
+      "back": "Found in sedimentary rocks of most geological formations (composed of calcium carbonates or Ca/Mg carbonates). It is the basic raw material for the cement industry and essential for smelting iron ore in the blast furnace.",
+      "hint": "Cement + blast furnace"
+    },
+    {
+      "id": "geo-05-fc-11",
+      "type": "cause-effect",
+      "topic": "Non-Metallic Minerals & Conservation",
+      "front": "Why is mining often called a 'killer industry', and why must we conserve mineral resources?",
+      "back": "• Hazards: Miners inhale dust and noxious fumes causing pulmonary diseases; risk of collapsing mine roofs, inundation, and fires; water contamination and land degradation from dumping slurry/waste.\n• Conservation: Mineral formation takes millions of years (finite & non-renewable). Recycling metals, using scrap, and improving technology for low-grade ores extend reserves.",
+      "hint": "Finite geological formation vs rapid consumption"
+    },
+    {
+      "id": "geo-05-fc-12",
+      "type": "term-definition",
+      "topic": "Conventional Energy (Coal, Petroleum, Power Plants)",
+      "front": "List the four types of coal in order from lowest to highest quality/carbon content.",
+      "back": "1. Peat: Low carbon, high moisture, low heating capacity (decaying plants in swamps).\n2. Lignite: Low-grade brown coal, soft with high moisture (e.g., Neyveli in Tamil Nadu).\n3. Bituminous: Buried deep, high temperature; most popular coal in commercial use (metallurgical coal is high-grade bituminous for smelting iron).\n4. Anthracite: Highest quality hard coal.",
+      "hint": "P → L → B → A"
+    },
+    {
+      "id": "geo-05-fc-13",
+      "type": "term-definition",
+      "topic": "Conventional Energy (Coal, Petroleum, Power Plants)",
+      "front": "Differentiate between Gondwana and Tertiary coal fields in India.",
+      "back": "• Gondwana coal (over 200 million years old): Metallurgical coal in Damodar valley (West Bengal–Jharkhand: Jharia, Raniganj, Bokaro) and Godavari, Mahanadi, Son, and Wardha valleys.\n• Tertiary coal (about 55 million years old): Found in north-eastern states of Meghalaya, Assam, Arunachal Pradesh, and Nagaland.",
+      "hint": "200 million yrs vs 55 million yrs"
+    },
+    {
+      "id": "geo-05-fc-14",
+      "type": "term-definition",
+      "topic": "Conventional Energy (Coal, Petroleum, Power Plants)",
+      "front": "Why is Petroleum called a 'nodal industry', and name the major Indian oil fields (CBSE map items).",
+      "back": "Refineries act as a 'nodal industry' for synthetic textile, fertiliser, and numerous chemical industries.\nMajor oil fields: Mumbai High and Bassein (offshore Maharashtra), Ankaleshwar and Kalol (Gujarat), Digboi (oldest oil field in India), Naharkatiya, and Moran-Hugrijan (Assam).",
+      "hint": "Digboi (Assam) is India's oldest oil field"
+    },
+    {
+      "id": "geo-05-fc-15",
+      "type": "term-definition",
+      "topic": "Conventional Energy (Coal, Petroleum, Power Plants)",
+      "front": "Why is Natural Gas considered an environment-friendly fuel, and what is the HVJ pipeline?",
+      "back": "Natural gas has low CO₂ emissions and is used as fuel (CNG for vehicles, PNG for homes) and raw material in power/fertiliser/petrochemical industries.\nThe 1,700-km Hazira–Vijaipur–Jagdishpur (HVJ) cross-country gas pipeline linked Mumbai High and Bassein gas fields with fertiliser, power, and industrial complexes in western and northern India.",
+      "hint": "HVJ = Hazira–Vijaipur–Jagdishpur"
+    },
+    {
+      "id": "geo-05-fc-16",
+      "type": "term-definition",
+      "topic": "Conventional Energy (Coal, Petroleum, Power Plants)",
+      "front": "Differentiate between Hydroelectricity and Thermal Electricity, and name the 3 CBSE map Thermal Power Plants.",
+      "back": "• Hydroelectricity: Generated by fast-flowing water driving hydro turbines (renewable; e.g., Bhakra Nangal, Damodar Valley).\n• Thermal electricity: Generated by burning coal, petroleum, or natural gas to drive turbines (non-renewable).\nCBSE map Thermal Power Plants: Namrup (Assam), Singrauli (MP/UP), Ramagundam (Telangana).",
+      "hint": "Namrup, Singrauli, Ramagundam"
+    },
+    {
+      "id": "geo-05-fc-17",
+      "type": "term-definition",
+      "topic": "Conventional Energy (Coal, Petroleum, Power Plants)",
+      "front": "Name the 4 Nuclear Power Plants in the CBSE Class 10 map syllabus and their states.",
+      "back": "1. Narora — Uttar Pradesh\n2. Kakrapara — Gujarat\n3. Tarapur — Maharashtra\n4. Kalpakkam — Tamil Nadu",
+      "hint": "N-K-T-K"
+    },
+    {
+      "id": "geo-05-fc-18",
+      "type": "term-definition",
+      "topic": "Non-Conventional Energy Resources",
+      "front": "Which minerals generate Nuclear (Atomic) Energy in India, and where are they found?",
+      "back": "Uranium and Thorium.\n• Found in Jharkhand and the Aravalli ranges of Rajasthan.\n• Monazite sands of Kerala are rich in Thorium.",
+      "hint": "Monazite sands of Kerala = Thorium"
+    },
+    {
+      "id": "geo-05-fc-19",
+      "type": "cause-effect",
+      "topic": "Non-Conventional Energy Resources",
+      "front": "Why does India have huge potential for Solar Energy, and how does it help rural households?",
+      "back": "India is a tropical country with abundant sunlight. Photovoltaic technology converts sunlight directly into electricity, reducing rural dependence on firewood and dung cakes—which helps conserve the environment and preserves dung for organic manure in agriculture.",
+      "hint": "Tropical location + photovoltaic tech"
+    },
+    {
+      "id": "geo-05-fc-20",
+      "type": "term-definition",
+      "topic": "Non-Conventional Energy Resources",
+      "front": "Where is India's largest wind farm cluster located, and what other states have important wind farms?",
+      "back": "The largest wind farm cluster is in Tamil Nadu from Nagarcoil to Madurai. Other major wind farm states include Andhra Pradesh, Karnataka, Gujarat, Kerala, Maharashtra, and Lakshadweep (Nagarcoil and Jaisalmer are well known for effective wind energy use).",
+      "hint": "Nagarcoil to Madurai in Tamil Nadu"
+    },
+    {
+      "id": "geo-05-fc-21",
+      "type": "term-definition",
+      "topic": "Non-Conventional Energy Resources",
+      "front": "What are 'Gobar gas plants' (Biogas), and what twin benefits do they offer to farmers?",
+      "back": "Biogas plants decompose shrubs, farm waste, and animal/human waste to produce gas with higher thermal efficiency than kerosene, dung cake, and charcoal.\nTwin benefits: (1) Clean energy for cooking/lighting; (2) Improved quality of organic manure, preventing loss of trees/manure from burning fuelwood & cow dung cakes.",
+      "hint": "Energy + rich manure"
+    },
+    {
+      "id": "geo-05-fc-22",
+      "type": "term-definition",
+      "topic": "Non-Conventional Energy Resources",
+      "front": "Name the three regions in India ideal for Tidal Energy.",
+      "back": "1. Gulf of Khambhat (Gujarat)\n2. Gulf of Kuchchh (Gujarat, western coast)\n3. Gangetic delta in the Sunderbans region (West Bengal)",
+      "hint": "Two gulfs in Gujarat + Sunderbans"
+    },
+    {
+      "id": "geo-05-fc-23",
+      "type": "term-definition",
+      "topic": "Non-Conventional Energy Resources",
+      "front": "What is Geothermal Energy? Name the two experimental geothermal projects in India.",
+      "back": "Heat and electricity produced by using heat from the interior of the Earth (hot groundwater rising as steam to drive turbines).\nTwo experimental projects in India:\n1. Parvati valley near Manikaran (Himachal Pradesh)\n2. Puga Valley (Ladakh)",
+      "hint": "Manikaran (HP) and Puga Valley (Ladakh)"
+    },
+    {
+      "id": "geo-05-fc-24",
+      "type": "term-definition",
+      "topic": "Conventional Energy (Coal, Petroleum, Power Plants)",
+      "front": "Match the CBSE map Iron Ore Mines and Coal Mines to their states:\nIron Ore: Mayurbhanj, Durg, Bailadila, Bellary, Kudremukh.\nCoal: Raniganj, Bokaro, Talcher, Neyveli.",
+      "back": "• Iron ore: Mayurbhanj (Odisha), Durg & Bailadila (Chhattisgarh), Bellary & Kudremukh (Karnataka).\n• Coal: Raniganj (West Bengal), Bokaro (Jharkhand), Talcher (Odisha), Neyveli (Tamil Nadu).",
+      "hint": "Know state positions for Identification map questions"
+    },
+    {
+      "id": "geo-05-fc-25",
+      "type": "cause-effect",
+      "topic": "Non-Conventional Energy Resources",
+      "front": "What does 'Energy saved is energy produced' mean, and how can we conserve energy in India?",
+      "back": "India is one of the least energy-efficient countries in the world; saving energy avoids having to generate new power from depleting fossil fuels.\nSteps: Using public transport instead of individual vehicles, switching off electricity when not in use, using power-saving devices, and adopting non-conventional energy sources.",
+      "hint": "Cautious use of limited energy resources"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "geo-05-q-01",
+      "topic": "Mode of Occurrence of Minerals",
+      "questionType": "mcq",
+      "question": "Which group of minerals is found in 'placer deposits' in the sands of valley floors and the base of hills because they are not corroded by water?",
+      "options": [
+        "Coal, gypsum, and potash salt",
+        "Gold, silver, tin, and platinum",
+        "Bauxite and limestone",
+        "Mica and uranium"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alluvial (placer) deposits occur in valley floor sands and hill bases for minerals not corroded by water: gold, silver, tin, and platinum."
+    },
+    {
+      "id": "geo-05-q-02",
+      "topic": "Mode of Occurrence of Minerals",
+      "questionType": "mcq",
+      "question": "In which state is 'rat-hole mining' (narrow tunnel coal mining by families) practised in Jowai and Cherrapunjee, which the National Green Tribunal declared illegal?",
+      "options": [
+        "Jharkhand",
+        "Chhattisgarh",
+        "Meghalaya",
+        "Odisha"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rat-hole coal mining in Jowai and Cherrapunjee is practised in Meghalaya; the NGT declared it illegal."
+    },
+    {
+      "id": "geo-05-q-03",
+      "topic": "Ferrous & Non-Ferrous Minerals",
+      "questionType": "differentiate",
+      "question": "How does Magnetite differ from Hematite iron ore?",
+      "options": [
+        "Magnetite has up to 70% iron and magnetic qualities; Hematite has 50–60% iron and is the most important industrial ore by quantity",
+        "Hematite has 70% iron; Magnetite is a non-ferrous ore",
+        "Magnetite is obtained from bauxite",
+        "Hematite is found only in ocean beds"
+      ],
+      "correctIndex": 0,
+      "explanation": "Magnetite is the finest iron ore (up to 70% iron, magnetic, used in electrical industry); Hematite (50–60% iron) is the largest-used industrial iron ore."
+    },
+    {
+      "id": "geo-05-q-04",
+      "topic": "Ferrous & Non-Ferrous Minerals",
+      "questionType": "mcq",
+      "question": "Which state is the largest producer of Bauxite (aluminium ore) in India, with major deposits at Panchpatmali in Koraput district?",
+      "options": [
+        "Rajasthan",
+        "Odisha",
+        "Punjab",
+        "Kerala"
+      ],
+      "correctIndex": 1,
+      "explanation": "Odisha is India's largest bauxite-producing state, with Panchpatmali deposits in Koraput district being the most important."
+    },
+    {
+      "id": "geo-05-q-05",
+      "topic": "Non-Metallic Minerals & Conservation",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Mica is one of the most indispensable minerals used in the electric and electronic industries.\nReason (R): Mica has excellent di-electric strength, low power loss factor, insulating properties, and resistance to high voltage.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Mica's insulating properties, high-voltage resistance, and di-electric strength make it essential in electrical and electronic industries."
+    },
+    {
+      "id": "geo-05-q-06",
+      "topic": "Conventional Energy (Coal, Petroleum, Power Plants)",
+      "questionType": "mcq",
+      "question": "Which grade of coal is low-grade brown coal with high moisture content, notably mined at Neyveli in Tamil Nadu?",
+      "options": [
+        "Anthracite",
+        "Bituminous",
+        "Lignite",
+        "Peat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lignite is low-grade brown coal, soft with high moisture; principal reserves are in Neyveli (Tamil Nadu) used for electricity generation."
+    },
+    {
+      "id": "geo-05-q-07",
+      "topic": "Conventional Energy (Coal, Petroleum, Power Plants)",
+      "questionType": "map-based",
+      "question": "Which set consists ONLY of Nuclear Power Plants included in the CBSE Class 10 map list?",
+      "options": [
+        "Namrup, Singrauli, Ramagundam",
+        "Narora, Kakrapara, Tarapur, Kalpakkam",
+        "Digboi, Kalol, Ankaleshwar, Bassein",
+        "Raniganj, Bokaro, Talcher, Neyveli"
+      ],
+      "correctIndex": 1,
+      "explanation": "Narora (UP), Kakrapara (Gujarat), Tarapur (Maharashtra), and Kalpakkam (Tamil Nadu) are the four CBSE nuclear power plant map items. (Namrup/Singrauli/Ramagundam are thermal plants.)"
+    },
+    {
+      "id": "geo-05-q-08",
+      "topic": "Conventional Energy (Coal, Petroleum, Power Plants)",
+      "questionType": "map-based",
+      "question": "Identify the correct state-mine pair:",
+      "options": [
+        "Bailadila iron ore mine — Karnataka",
+        "Kudremukh iron ore mine — Chhattisgarh",
+        "Bokaro coal mine — Jharkhand",
+        "Singrauli thermal plant — Tamil Nadu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bokaro coal mine is in Jharkhand. (Bailadila is in Chhattisgarh, Kudremukh is in Karnataka, Singrauli is in MP/UP.)"
+    },
+    {
+      "id": "geo-05-q-09",
+      "topic": "Non-Conventional Energy Resources",
+      "questionType": "mcq",
+      "question": "The Monazite sands of Kerala are rich in which atomic/nuclear mineral?",
+      "options": [
+        "Bauxite",
+        "Thorium",
+        "Manganese",
+        "Lignite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Monazite sands of Kerala are rich in Thorium, used for generating nuclear/atomic power."
+    },
+    {
+      "id": "geo-05-q-10",
+      "topic": "Non-Conventional Energy Resources",
+      "questionType": "case-based",
+      "question": "Experimental projects harnessing heat from Earth's interior to drive steam turbines have been set up at Manikaran (Parvati valley) and Puga Valley. Which energy source is this?",
+      "options": [
+        "Tidal energy",
+        "Geothermal energy",
+        "Biogas energy",
+        "Wind energy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Parvati valley near Manikaran (Himachal Pradesh) and Puga Valley (Ladakh) are India's two experimental geothermal energy projects."
+    }
+  ],
+  "mapPoints": [
+    {
+      "id": "geo-05-map-mayurbhanj",
+      "name": "Mayurbhanj",
+      "category": "iron-ore",
+      "categoryLabel": "Iron Ore Mine",
+      "x": 450.4,
+      "y": 550.2,
+      "radius": 32,
+      "state": "Odisha",
+      "prompt": "Tap the Mayurbhanj iron ore mine in Odisha.",
+      "explanation": "Mayurbhanj (Badampahar) iron ore belt, Odisha."
+    },
+    {
+      "id": "geo-05-map-durg",
+      "name": "Durg",
+      "category": "iron-ore",
+      "categoryLabel": "Iron Ore Mine",
+      "x": 336.2,
+      "y": 574.6,
+      "radius": 32,
+      "state": "Chhattisgarh",
+      "prompt": "Tap the Durg iron ore mine in Chhattisgarh.",
+      "explanation": "Durg iron ore mine, Chhattisgarh."
+    },
+    {
+      "id": "geo-05-map-bailadila",
+      "name": "Bailadila",
+      "category": "iron-ore",
+      "categoryLabel": "Iron Ore Mine",
+      "x": 335.0,
+      "y": 638.2,
+      "radius": 32,
+      "state": "Chhattisgarh",
+      "prompt": "Tap the Bailadila iron ore mine in southern Chhattisgarh.",
+      "explanation": "Bailadila (high-grade hematite exported via Vishakhapatnam), Chhattisgarh."
+    },
+    {
+      "id": "geo-05-map-bellary",
+      "name": "Bellary (Ballari)",
+      "category": "iron-ore",
+      "categoryLabel": "Iron Ore Mine",
+      "x": 252.9,
+      "y": 733.5,
+      "radius": 32,
+      "state": "Karnataka",
+      "prompt": "Tap the Bellary (Ballari) iron ore mine in Karnataka.",
+      "explanation": "Ballari–Chitradurga iron ore belt, Karnataka."
+    },
+    {
+      "id": "geo-05-map-kudremukh",
+      "name": "Kudremukh",
+      "category": "iron-ore",
+      "categoryLabel": "Iron Ore Mine",
+      "x": 224.4,
+      "y": 787.1,
+      "radius": 32,
+      "state": "Karnataka",
+      "prompt": "Tap the Kudremukh iron ore mine in Karnataka.",
+      "explanation": "Kudremukh mines in the Western Ghats, Karnataka."
+    },
+    {
+      "id": "geo-05-map-raniganj",
+      "name": "Raniganj",
+      "category": "coal",
+      "categoryLabel": "Coal Mine",
+      "x": 461.9,
+      "y": 507.6,
+      "radius": 32,
+      "state": "West Bengal",
+      "prompt": "Tap the Raniganj coal field in West Bengal.",
+      "explanation": "Raniganj (Damodar valley), West Bengal."
+    },
+    {
+      "id": "geo-05-map-bokaro",
+      "name": "Bokaro",
+      "category": "coal",
+      "categoryLabel": "Coal Mine",
+      "x": 440.9,
+      "y": 507.6,
+      "radius": 32,
+      "state": "Jharkhand",
+      "prompt": "Tap the Bokaro coal field in Jharkhand.",
+      "explanation": "Bokaro (Damodar valley), Jharkhand."
+    },
+    {
+      "id": "geo-05-map-talcher",
+      "name": "Talcher",
+      "category": "coal",
+      "categoryLabel": "Coal Mine",
+      "x": 417.8,
+      "y": 576.7,
+      "radius": 32,
+      "state": "Odisha",
+      "prompt": "Tap the Talcher coal mine in Odisha.",
+      "explanation": "Talcher coal field (Mahanadi valley), Odisha."
+    },
+    {
+      "id": "geo-05-map-neyveli",
+      "name": "Neyveli",
+      "category": "coal",
+      "categoryLabel": "Coal Mine",
+      "x": 303.3,
+      "y": 822.0,
+      "radius": 32,
+      "state": "Tamil Nadu",
+      "prompt": "Tap the Neyveli lignite coal mine in Tamil Nadu.",
+      "explanation": "Neyveli lignite reserves, Tamil Nadu."
+    },
+    {
+      "id": "geo-05-map-digboi",
+      "name": "Digboi",
+      "category": "oil",
+      "categoryLabel": "Oil Field",
+      "x": 660.5,
+      "y": 400.9,
+      "radius": 32,
+      "state": "Assam",
+      "prompt": "Tap Digboi (India's oldest oil field) in Assam.",
+      "explanation": "Digboi, Assam — Oldest oil field in India."
+    },
+    {
+      "id": "geo-05-map-naharkatiya",
+      "name": "Naharkatiya",
+      "category": "oil",
+      "categoryLabel": "Oil Field",
+      "x": 653.5,
+      "y": 404.1,
+      "radius": 32,
+      "state": "Assam",
+      "prompt": "Tap the Naharkatiya oil field in Assam.",
+      "explanation": "Naharkatiya oil field, upper Assam."
+    },
+    {
+      "id": "geo-05-map-mumbai-high",
+      "name": "Mumbai High",
+      "category": "oil",
+      "categoryLabel": "Oil Field",
+      "x": 136.2,
+      "y": 622.5,
+      "radius": 32,
+      "state": "Offshore (Arabian Sea, Maharashtra)",
+      "prompt": "Tap the offshore Mumbai High oil field west of Mumbai.",
+      "explanation": "Mumbai High offshore oil field (~160 km off Mumbai coast)."
+    },
+    {
+      "id": "geo-05-map-bassein",
+      "name": "Bassein",
+      "category": "oil",
+      "categoryLabel": "Oil Field",
+      "x": 152.3,
+      "y": 623.5,
+      "radius": 32,
+      "state": "Offshore (Arabian Sea, Maharashtra)",
+      "prompt": "Tap the offshore Bassein oil & gas field off the Maharashtra coast.",
+      "explanation": "Bassein offshore oil and natural gas field."
+    },
+    {
+      "id": "geo-05-map-kalol",
+      "name": "Kalol",
+      "category": "oil",
+      "categoryLabel": "Oil Field",
+      "x": 149.8,
+      "y": 519.7,
+      "radius": 32,
+      "state": "Gujarat",
+      "prompt": "Tap the Kalol oil field in Gujarat.",
+      "explanation": "Kalol oil field, Gujarat."
+    },
+    {
+      "id": "geo-05-map-ankaleshwar",
+      "name": "Ankaleshwar",
+      "category": "oil",
+      "categoryLabel": "Oil Field",
+      "x": 164.6,
+      "y": 563.1,
+      "radius": 32,
+      "state": "Gujarat",
+      "prompt": "Tap the Ankaleshwar oil field in Gujarat.",
+      "explanation": "Ankaleshwar — most important oil field of Gujarat."
+    },
+    {
+      "id": "geo-05-map-namrup",
+      "name": "Namrup",
+      "category": "thermal",
+      "categoryLabel": "Thermal Power Plant",
+      "x": 653.3,
+      "y": 406.5,
+      "radius": 32,
+      "state": "Assam",
+      "prompt": "Tap the Namrup Thermal Power Plant in Assam.",
+      "explanation": "Namrup Thermal Power Plant, Assam."
+    },
+    {
+      "id": "geo-05-map-singrauli",
+      "name": "Singrauli",
+      "category": "thermal",
+      "categoryLabel": "Thermal Power Plant",
+      "x": 366.3,
+      "y": 497.2,
+      "radius": 32,
+      "state": "Madhya Pradesh",
+      "prompt": "Tap the Singrauli Thermal Power Plant in eastern MP.",
+      "explanation": "Singrauli Thermal Power Plant, Madhya Pradesh."
+    },
+    {
+      "id": "geo-05-map-ramagundam",
+      "name": "Ramagundam",
+      "category": "thermal",
+      "categoryLabel": "Thermal Power Plant",
+      "x": 299.7,
+      "y": 638.0,
+      "radius": 32,
+      "state": "Telangana",
+      "prompt": "Tap the Ramagundam Thermal Power Plant in Telangana.",
+      "explanation": "Ramagundam Thermal Power Plant, Telangana."
+    },
+    {
+      "id": "geo-05-map-narora",
+      "name": "Narora",
+      "category": "nuclear",
+      "categoryLabel": "Nuclear Power Plant",
+      "x": 271.1,
+      "y": 394.9,
+      "radius": 32,
+      "state": "Uttar Pradesh",
+      "prompt": "Tap the Narora Nuclear Power Plant in Uttar Pradesh.",
+      "explanation": "Narora Atomic Power Station, Uttar Pradesh."
+    },
+    {
+      "id": "geo-05-map-kakrapara",
+      "name": "Kakrapara",
+      "category": "nuclear",
+      "categoryLabel": "Nuclear Power Plant",
+      "x": 172.2,
+      "y": 573.6,
+      "radius": 32,
+      "state": "Gujarat",
+      "prompt": "Tap the Kakrapara Nuclear Power Plant in Gujarat.",
+      "explanation": "Kakrapara Atomic Power Station, Gujarat."
+    },
+    {
+      "id": "geo-05-map-tarapur",
+      "name": "Tarapur",
+      "category": "nuclear",
+      "categoryLabel": "Nuclear Power Plant",
+      "x": 161.3,
+      "y": 610.5,
+      "radius": 32,
+      "state": "Maharashtra",
+      "prompt": "Tap the Tarapur Nuclear Power Plant in Maharashtra.",
+      "explanation": "Tarapur Atomic Power Station, Maharashtra."
+    },
+    {
+      "id": "geo-05-map-kalpakkam",
+      "name": "Kalpakkam",
+      "category": "nuclear",
+      "categoryLabel": "Nuclear Power Plant",
+      "x": 315.3,
+      "y": 796.5,
+      "radius": 32,
+      "state": "Tamil Nadu",
+      "prompt": "Tap the Kalpakkam Nuclear Power Plant south of Chennai in Tamil Nadu.",
+      "explanation": "Kalpakkam (Madras Atomic Power Station), Tamil Nadu."
+    }
+  ]
+}

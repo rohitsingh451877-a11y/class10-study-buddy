@@ -1,0 +1,351 @@
+{
+  "id": "eco-01",
+  "subject": "social-science",
+  "unit": "Economics (Understanding Economic Development)",
+  "chapterNumber": 1,
+  "title": "Development",
+  "flashcards": [
+    {
+      "id": "eco-01-fc-01",
+      "type": "term-definition",
+      "topic": "Different People, Different Goals & Income vs Other Criteria",
+      "front": "What two key ideas do we learn from comparing developmental goals of different people (like a landless labourer vs an industrialist vs a tribal)?",
+      "back": "1. Different persons can have different developmental goals.\n2. What may be development for one may NOT be development for the other—it may even be destructive for the other (e.g., an industrialist wanting more dams vs tribals displaced by submergence).",
+      "hint": "Different goals + conflicting goals"
+    },
+    {
+      "id": "eco-01-fc-02",
+      "type": "term-definition",
+      "topic": "Different People, Different Goals & Income vs Other Criteria",
+      "front": "List 5 non-material things people desire for development besides regular work and better income.",
+      "back": "Equal treatment, freedom, security, respect from others, and absence of discrimination (plus friendship, safe environment, and time for family).",
+      "hint": "People look at a mix of goals"
+    },
+    {
+      "id": "eco-01-fc-03",
+      "type": "cause-effect",
+      "topic": "Different People, Different Goals & Income vs Other Criteria",
+      "front": "Why might someone choose a job with slightly lower pay over a higher-paying job far away?",
+      "back": "Because people consider a mix of goals: job security, regular employment, time for family, sense of safety, and working atmosphere—not just income alone.",
+      "hint": "Quality of life depends on non-material things too"
+    },
+    {
+      "id": "eco-01-fc-04",
+      "type": "cause-effect",
+      "topic": "Different People, Different Goals & Income vs Other Criteria",
+      "front": "How does women's paid work outside the home affect dignity in the household?",
+      "back": "If women are engaged in paid work, their dignity in the household and society increases; there is also greater sharing of housework and acceptance of women working outside, while a safe/secure environment enables more women to take jobs or run businesses.",
+      "hint": "Paid work + safety"
+    },
+    {
+      "id": "eco-01-fc-05",
+      "type": "term-definition",
+      "topic": "Comparing Countries (Per Capita Income & World Bank)",
+      "front": "Why do we use Average Income (Per Capita Income) rather than Total Income to compare countries, and how is it calculated?",
+      "back": "Countries have different populations, so total income does not tell us what an average person is likely to earn.\nPer Capita Income = Total Income of the country ÷ Total Population.",
+      "hint": "Total income ÷ Total population"
+    },
+    {
+      "id": "eco-01-fc-06",
+      "type": "term-definition",
+      "topic": "Comparing Countries (Per Capita Income & World Bank)",
+      "front": "How does the World Bank's World Development Report classify rich (high-income) and low-income countries (2019 data in NCERT)?",
+      "back": "• High-income (rich) countries: Per capita income of US$ 49,300 per annum and above (excluding Middle East & certain small countries, generally called developed countries).\n• Low-income countries: Per capita income of US$ 2,500 or less.\n• India comes in the category of low-middle-income countries.",
+      "hint": "US$ 49,300+ vs ≤ US$ 2,500"
+    },
+    {
+      "id": "eco-01-fc-07",
+      "type": "cause-effect",
+      "topic": "Comparing Countries (Per Capita Income & World Bank)",
+      "front": "What is the major limitation of using Average (Per Capita) Income to compare two countries?",
+      "back": "Averages are useful for comparison, but they HIDE disparities (how income is distributed among people). Country A (five people earning ₹9,500–₹10,500 each) and Country B (four earning ₹500 and one earning ₹48,000) have the exact same ₹10,000 average—yet Country A is far more equitable!",
+      "hint": "Averages hide income distribution inequalities"
+    },
+    {
+      "id": "eco-01-fc-08",
+      "type": "term-definition",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "front": "Comparing Haryana, Kerala, and Bihar in NCERT: which state leads in Per Capita Income, and which leads in Literacy & low IMR?",
+      "back": "• Highest Per Capita Income: Haryana (lowest: Bihar).\n• Best Literacy Rate, Net Attendance Ratio, and lowest Infant Mortality Rate (IMR): Kerala (Bihar lags behind both).",
+      "hint": "Money alone doesn't buy the best health & education"
+    },
+    {
+      "id": "eco-01-fc-09",
+      "type": "term-definition",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "front": "Define Infant Mortality Rate (IMR), Literacy Rate, and Net Attendance Ratio.",
+      "back": "• Infant Mortality Rate (IMR): Number of children who die before the age of one year as a proportion of 1,000 live children born in that particular year.\n• Literacy Rate: Proportion of literate population in the 7-and-above age group.\n• Net Attendance Ratio: Total number of children of age group 14 and 15 years attending school as a percentage of total number of children in the same age group.",
+      "hint": "Per 1,000 live births; 7+ years; 14–15 years"
+    },
+    {
+      "id": "eco-01-fc-10",
+      "type": "cause-effect",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "front": "Why can money in your pocket NOT buy all the goods and services you need to live well?",
+      "back": "Individual money cannot buy a pollution-free environment, unadulterated medicines, or protection from infectious diseases unless the whole community takes preventive steps. Many services—like clean water, security, schools, and clinics—are best and cheapest when provided collectively as Public Facilities.",
+      "hint": "Public facilities + community health"
+    },
+    {
+      "id": "eco-01-fc-11",
+      "type": "cause-effect",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "front": "Why does Kerala have a low Infant Mortality Rate despite lower per capita income than Haryana?",
+      "back": "Because Kerala has adequate provision of basic health and educational facilities (and well-functioning Public Distribution System / PDS in states like Tamil Nadu/Kerala ensures nutritional status).",
+      "hint": "Adequate basic health + education + PDS"
+    },
+    {
+      "id": "eco-01-fc-12",
+      "type": "term-definition",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "front": "How is Body Mass Index (BMI) calculated, and what values indicate undernourishment vs overweight in adults?",
+      "back": "BMI = Weight in kg ÷ (Height in metres)²\n• BMI < 18.5: Undernourished\n• BMI > 25: Overweight\n(Not applicable to growing children.)",
+      "hint": "kg / m²; 18.5 and 25 cutoffs"
+    },
+    {
+      "id": "eco-01-fc-13",
+      "type": "term-definition",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "front": "Who publishes the Human Development Report (HDR), and which three indicators does it compare countries on?",
+      "back": "Published by the United Nations Development Programme (UNDP).\nThree indicators:\n1. Educational levels of the people (mean years of schooling / literacy)\n2. Health status (life expectancy at birth)\n3. Per capita income (GNI in PPP US$)",
+      "hint": "Education + Health + Income (UNDP)"
+    },
+    {
+      "id": "eco-01-fc-14",
+      "type": "term-definition",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "front": "In the UNDP Human Development Report table in NCERT, which smaller neighbouring country ranks HIGHER than India in HDI?",
+      "back": "Sri Lanka ranks much higher than India on the Human Development Index (higher life expectancy, schooling, and per capita income).",
+      "hint": "Island neighbour to India's south"
+    },
+    {
+      "id": "eco-01-fc-15",
+      "type": "term-definition",
+      "topic": "Sustainability of Development",
+      "front": "What does 'Sustainability of Development' mean?",
+      "back": "Ensuring that the current level and type of development can be sustained for future generations without exhausting non-renewable resources or degrading the environment ('We have not inherited the world from our forefathers — we have borrowed it from our children').",
+      "hint": "Think future generations"
+    },
+    {
+      "id": "eco-01-fc-16",
+      "type": "term-definition",
+      "topic": "Sustainability of Development",
+      "front": "Differentiate between Renewable and Non-renewable resources with examples from NCERT Economics Ch. 1.",
+      "back": "• Renewable resources: Replenished by nature (e.g., crops, plants, groundwater), though they can STILL be overused if extraction exceeds replenishment.\n• Non-renewable resources: Have a fixed stock and get exhausted after years of use (e.g., crude oil, coal).",
+      "hint": "Groundwater is renewable yet overused!"
+    },
+    {
+      "id": "eco-01-fc-17",
+      "type": "cause-effect",
+      "topic": "Sustainability of Development",
+      "front": "Why is groundwater in India facing a crisis of overuse even though it is a renewable resource?",
+      "back": "If we use more groundwater than what is being replenished by rain, we are overusing it. About 300 districts have reported a water-level decline of >4 metres in the last 20 years, and nearly one-third of India is overusing groundwater reserves (especially agriculturally prosperous Punjab and Western UP, rocky plateau areas, and rapidly growing urban settlements).",
+      "hint": "Extraction exceeds rainfall replenishment"
+    },
+    {
+      "id": "eco-01-fc-18",
+      "type": "cause-effect",
+      "topic": "Sustainability of Development",
+      "front": "What problem does the world face regarding Crude Oil reserves (NCERT Example 2)?",
+      "back": "Crude oil is a non-renewable resource being extracted faster than new reserves can form; at current extraction rates, global reserves would last only about 50 years (Middle East ~70 years, USA ~10.5 years). Countries like India depend heavily on imports, facing steep price shocks and supply risks.",
+      "hint": "Roughly ~50 years of global crude oil reserves"
+    },
+    {
+      "id": "eco-01-fc-19",
+      "type": "cause-effect",
+      "topic": "Sustainability of Development",
+      "front": "Why is environmental degradation NOT a national or state-specific issue anymore?",
+      "back": "Consequences of environmental degradation do not respect national or state boundaries—air pollution, river pollution, climate change, and resource depletion affect everyone globally, linking our futures together.",
+      "hint": "Pollution crosses borders"
+    },
+    {
+      "id": "eco-01-fc-20",
+      "type": "term-definition",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "front": "What does 'Life Expectancy at birth' mean?",
+      "back": "The average expected length of life of a person at the time of birth.",
+      "hint": "Health indicator in UNDP's HDI"
+    },
+    {
+      "id": "eco-01-fc-21",
+      "type": "term-definition",
+      "topic": "Comparing Countries (Per Capita Income & World Bank)",
+      "front": "What does 'Purchasing Power Parity (PPP)' ensure when UNDP compares GNI per capita across countries?",
+      "back": "Per capita income is calculated in dollars for all countries so every dollar buys the same amount of goods and services in any country.",
+      "hint": "Equalises buying power across currencies"
+    },
+    {
+      "id": "eco-01-fc-22",
+      "type": "term-definition",
+      "topic": "Different People, Different Goals & Income vs Other Criteria",
+      "front": "Define 'National Development'.",
+      "back": "Thinking about what a fair and just path of progress for ALL citizens of a country would be—whether an idea benefits a large number of people or only a small group.",
+      "hint": "Fair & just path for all, not just a few"
+    },
+    {
+      "id": "eco-01-fc-23",
+      "type": "cause-effect",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "front": "Why is collective provision of schools by government/society necessary in rural areas?",
+      "back": "Even if a parent wants their child to study, an individual family cannot open a school on its own; children can study only if the government or society opens adequate schools and provides facilities so other children also study.",
+      "hint": "Public facility example in NCERT"
+    },
+    {
+      "id": "eco-01-fc-24",
+      "type": "term-definition",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "front": "A person weighs 45 kg and is 1.5 m tall. Calculate their BMI and classify their nutritional status.",
+      "back": "BMI = 45 ÷ (1.5 × 1.5) = 45 ÷ 2.25 = 20.\nSince 20 is between 18.5 and 25, the person is nourished (normal weight).",
+      "hint": "45 / 2.25"
+    },
+    {
+      "id": "eco-01-fc-25",
+      "type": "term-definition",
+      "topic": "Sustainability of Development",
+      "front": "Why is sustainability of development considered a relatively new area of knowledge bringing scientists, economists, and philosophers together?",
+      "back": "Since the second half of the twentieth century, many scientists warned that the present type and levels of development are not sustainable—requiring joint efforts across disciplines to balance growth with ecological survival.",
+      "hint": "Interdisciplinary challenge"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "eco-01-q-01",
+      "topic": "Different People, Different Goals & Income vs Other Criteria",
+      "questionType": "case-based",
+      "question": "An industrialist wants more large dams built for cheap electricity, whereas local tribal communities protest because the reservoir will submerge their ancestral villages and farmland. What key principle of development does this illustrate?",
+      "options": [
+        "All people always share identical developmental goals",
+        "What may be development for one may not be development for another, and may even be destructive for the other",
+        "Income is the only goal that matters in development",
+        "Tribal communities do not need electricity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Different people have different goals, and sometimes one group's development (dams for industry) can be destructive for another (displaced tribals)."
+    },
+    {
+      "id": "eco-01-q-02",
+      "topic": "Comparing Countries (Per Capita Income & World Bank)",
+      "questionType": "mcq",
+      "question": "Which criterion is used by the World Bank's World Development Reports to classify countries into High-Income and Low-Income groups?",
+      "options": [
+        "Literacy rate",
+        "Life expectancy at birth",
+        "Per Capita Income (Average Income)",
+        "Body Mass Index (BMI)"
+      ],
+      "correctIndex": 2,
+      "explanation": "The World Bank uses Per Capita Income (Total income ÷ Total population) as its main criterion to classify countries."
+    },
+    {
+      "id": "eco-01-q-03",
+      "topic": "Comparing Countries (Per Capita Income & World Bank)",
+      "questionType": "mcq",
+      "question": "Country X and Country Y both have an average monthly income of ₹10,000 across 5 citizens. In Country X, all 5 earn ₹9,500–₹10,500; in Country Y, four earn ₹500 and one earns ₹48,000. What limitation of Average Income does this show?",
+      "options": [
+        "Average income cannot be calculated for small populations",
+        "Average income hides disparities in how income is distributed among citizens",
+        "Country Y is automatically fairer than Country X",
+        "Total income is always better than average income"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average income is useful for comparisons, but it hides income inequalities between rich and poor citizens."
+    },
+    {
+      "id": "eco-01-q-04",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "questionType": "mcq",
+      "question": "What does 'Infant Mortality Rate (IMR)' measure?",
+      "options": [
+        "Number of children dying before age 5 per 100 births",
+        "Number of children who die before the age of one year per 1,000 live births in that year",
+        "Percentage of illiterate adults aged 7 and above",
+        "Average life span of a newborn"
+      ],
+      "correctIndex": 1,
+      "explanation": "IMR indicates the number of children dying before age 1 as a proportion of 1,000 live children born in that particular year."
+    },
+    {
+      "id": "eco-01-q-05",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Kerala has a much lower Infant Mortality Rate than Haryana even though Haryana has a higher per capita income.\nReason (R): Kerala has adequate provision of basic public health and educational facilities.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Money alone cannot buy collective health/education outcomes; Kerala's strong public health and education systems result in lower IMR and higher literacy."
+    },
+    {
+      "id": "eco-01-q-06",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "questionType": "mcq",
+      "question": "An adult weighs 50 kg and is 2.0 metres tall. What is their BMI, and how is it classified?",
+      "options": [
+        "BMI = 25; Overweight",
+        "BMI = 12.5; Undernourished",
+        "BMI = 20; Normal",
+        "BMI = 18.5; Overweight"
+      ],
+      "correctIndex": 1,
+      "explanation": "BMI = 50 ÷ (2.0)² = 50 ÷ 4 = 12.5. Since BMI < 18.5, the adult is classified as undernourished."
+    },
+    {
+      "id": "eco-01-q-07",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "questionType": "differentiate",
+      "question": "How does the UNDP's Human Development Report (HDI) improve upon the World Bank's World Development Report?",
+      "options": [
+        "UNDP ignores income completely and measures only crude oil reserves",
+        "UNDP compares countries on educational levels and health status (life expectancy) IN ADDITION to per capita income",
+        "World Bank measures literacy while UNDP measures only GDP",
+        "UNDP uses only infant mortality rate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unlike the World Bank (which relies solely on per capita income), UNDP's Human Development Report combines per capita income with health (life expectancy) and educational levels."
+    },
+    {
+      "id": "eco-01-q-08",
+      "topic": "Sustainability of Development",
+      "questionType": "mcq",
+      "question": "Why is groundwater in regions like Punjab and Western Uttar Pradesh facing serious depletion even though it is a renewable resource?",
+      "options": [
+        "Rainfall has completely stopped in India",
+        "Extraction of groundwater exceeds what is replenished by rain",
+        "Groundwater is a non-renewable fossil fuel",
+        "Public facilities prevent rainwater harvesting"
+      ],
+      "correctIndex": 1,
+      "explanation": "Even renewable resources like groundwater get overused when humans extract more water than rainfall can replenish."
+    },
+    {
+      "id": "eco-01-q-09",
+      "topic": "Sustainability of Development",
+      "questionType": "mcq",
+      "question": "Which statement best reflects the idea behind 'Sustainability of Development'?",
+      "options": [
+        "Maximising crude oil extraction right now regardless of future supply",
+        "We have not inherited the world from our forefathers; we have borrowed it from our children",
+        "Industrial pollution affects only the district where a factory stands",
+        "Non-renewable resources replenish automatically every year"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sustainable development requires using resources responsibly today without jeopardising the ability of future generations to meet their needs."
+    },
+    {
+      "id": "eco-01-q-10",
+      "topic": "Public Facilities, BMI & Human Development Report",
+      "questionType": "mcq",
+      "question": "Which of the following cannot be bought solely with money in an individual's pocket, making public facilities essential?",
+      "options": [
+        "A new bicycle",
+        "A pollution-free environment and protection from infectious diseases",
+        "Packaged snacks",
+        "A television set"
+      ],
+      "correctIndex": 1,
+      "explanation": "Clean air, unadulterated medicines, and community protection from infectious diseases require collective public action and public facilities."
+    }
+  ]
+}

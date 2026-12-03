@@ -1,0 +1,114 @@
+{
+  "timelines": [
+    {
+      "id": "tl-europe",
+      "title": "Rise of Nationalism in Europe",
+      "subject": "History Ch. 1",
+      "events": [
+        { "year": "1789", "label": "French Revolution transfers sovereignty to citizens" },
+        { "year": "1804", "label": "Napoleonic Civil Code abolishes birth privileges" },
+        { "year": "1815", "label": "Treaty of Vienna restores conservative monarchies" },
+        { "year": "1834", "label": "Zollverein customs union formed in Prussia" },
+        { "year": "1848", "label": "Frankfurt Parliament meets; Sorrieu publishes prints" },
+        { "year": "1861", "label": "Victor Emmanuel II proclaimed King of united Italy" },
+        { "year": "1871", "label": "Kaiser William I proclaimed German Emperor at Versailles" }
+      ]
+    },
+    {
+      "id": "tl-india",
+      "title": "Nationalism in India",
+      "subject": "History Ch. 2",
+      "events": [
+        { "year": "1917", "label": "Champaran & Kheda Satyagrahas led by Gandhiji" },
+        { "year": "1919", "label": "Rowlatt Act & Jallianwala Bagh massacre (13 April)" },
+        { "year": "1920", "label": "Calcutta (Sept) & Nagpur (Dec) INC sessions adopt Non-Cooperation" },
+        { "year": "1922", "label": "Chauri Chaura incident leads Gandhi to call off Non-Cooperation" },
+        { "year": "1929", "label": "Lahore Congress formalises Purna Swaraj demand" },
+        { "year": "1930", "label": "Dandi Salt March breaks Salt Law (6 April)" },
+        { "year": "1932", "label": "Poona Pact signed between Gandhi and Dr B.R. Ambedkar" }
+      ]
+    },
+    {
+      "id": "tl-print",
+      "title": "Print Culture Milestones",
+      "subject": "History Ch. 4",
+      "events": [
+        { "year": "AD 594", "label": "Woodblock printing begins in China" },
+        { "year": "AD 868", "label": "Oldest Japanese printed book (Diamond Sutra)" },
+        { "year": "1295", "label": "Marco Polo brings woodblock knowledge to Italy" },
+        { "year": "1448", "label": "Johann Gutenberg perfects movable-type printing press" },
+        { "year": "1517", "label": "Martin Luther writes Ninety Five Theses" },
+        { "year": "1780", "label": "James Augustus Hickey starts Bengal Gazette in Calcutta" },
+        { "year": "1878", "label": "Vernacular Press Act passed by colonial government" }
+      ]
+    },
+    {
+      "id": "tl-civics-eco",
+      "title": "Modern India & Global Milestones",
+      "subject": "Civics & Economics",
+      "events": [
+        { "year": "1948", "label": "Sri Lanka becomes independent" },
+        { "year": "1956", "label": "Sri Lanka passes Sinhala-only Official Language Act" },
+        { "year": "1973", "label": "Project Tiger launched in India (after 1972 Wildlife Act)" },
+        { "year": "1987", "label": "UNEP Montreal agreement freezes CFC production; Brundtland Report" },
+        { "year": "1991", "label": "India begins economic liberalisation removing trade barriers" },
+        { "year": "1992", "label": "India's 1992 Decentralisation Amendment & Rio Earth Summit" },
+        { "year": "2005", "label": "MGNREGA enacted guaranteeing 100 days rural wage work" }
+      ]
+    }
+  ],
+  "matchSets": [
+    {
+      "id": "match-bio-enzymes",
+      "title": "Biology: Enzymes & Hormones",
+      "subject": "Biology Ch. 5 & 6",
+      "pairs": [
+        { "id": "p1", "left": "Salivary amylase", "right": "Breaks starch into simple sugar in mouth" },
+        { "id": "p2", "left": "Pepsin", "right": "Digests proteins in acidic stomach medium" },
+        { "id": "p3", "left": "Bile juice", "right": "Emulsifies fats & makes chyme alkaline (no enzymes)" },
+        { "id": "p4", "left": "Insulin (Pancreas)", "right": "Lowers blood glucose via feedback mechanism" },
+        { "id": "p5", "left": "Thyroxine (Thyroid)", "right": "Needs iodine; regulates carbohydrate/protein/fat metabolism" },
+        { "id": "p6", "left": "Abscisic acid (ABA)", "right": "Plant growth inhibitor causing wilting of leaves" }
+      ]
+    },
+    {
+      "id": "match-chem-compounds",
+      "title": "Chemistry: Salts, Alloys & Tests",
+      "subject": "Chemistry Ch. 2, 3 & 4",
+      "pairs": [
+        { "id": "c1", "left": "Bleaching powder (CaOCl₂)", "right": "Chlorine on dry slaked lime; disinfects water" },
+        { "id": "c2", "left": "Plaster of Paris (CaSO₄·½H₂O)", "right": "Gypsum heated at 373 K; sets fractured bones" },
+        { "id": "c3", "left": "Brass vs Bronze", "right": "Brass = Cu + Zn; Bronze = Cu + Sn" },
+        { "id": "c4", "left": "Solder", "right": "Pb + Sn; low melting point for welding wires" },
+        { "id": "c5", "left": "Al₂O₃ and ZnO", "right": "Amphoteric oxides (react with both acids & bases)" },
+        { "id": "c6", "left": "Alkaline KMnO₄ + Heat", "right": "Oxidises ethanol into ethanoic acid" }
+      ]
+    },
+    {
+      "id": "match-geo-dams",
+      "title": "Geography: Major Dams ↔ Rivers",
+      "subject": "Geography Ch. 3",
+      "pairs": [
+        { "id": "d1", "left": "Salal Dam (J&K)", "right": "Chenab River" },
+        { "id": "d2", "left": "Bhakra Nangal (HP/Punjab)", "right": "Sutlej River" },
+        { "id": "d3", "left": "Tehri Dam (Uttarakhand)", "right": "Bhagirathi River" },
+        { "id": "d4", "left": "Rana Pratap Sagar (Rajasthan)", "right": "Chambal River" },
+        { "id": "d5", "left": "Sardar Sarovar (Gujarat)", "right": "Narmada River" },
+        { "id": "d6", "left": "Hirakud Dam (Odisha)", "right": "Mahanadi River" }
+      ]
+    },
+    {
+      "id": "match-sst-parties",
+      "title": "Civics & History: Parties, Lists & Books",
+      "subject": "Social Science",
+      "pairs": [
+        { "id": "s1", "left": "Concurrent List", "right": "Education, Forest, Marriage, Adoption" },
+        { "id": "s2", "left": "Residuary Subjects", "right": "Computer software (Union Govt legislates)" },
+        { "id": "s3", "left": "NPP (2013, P.A. Sangma)", "right": "First National Party from North-East India" },
+        { "id": "s4", "left": "Amar Jiban (1876)", "right": "Rashsundari Debi (first Bengali autobiography)" },
+        { "id": "s5", "left": "Gulamgiri (1871)", "right": "Jyotiba Phule (against caste injustices)" },
+        { "id": "s6", "left": "Vinoba Bhave", "right": "Bhoodan–Gramdan (Blood-less Revolution)" }
+      ]
+    }
+  ]
+}

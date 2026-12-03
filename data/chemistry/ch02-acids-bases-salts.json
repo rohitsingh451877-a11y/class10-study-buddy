@@ -1,0 +1,351 @@
+{
+  "id": "chem-02",
+  "subject": "chemistry",
+  "unit": "Unit I: Chemical Substances - Nature and Behaviour",
+  "chapterNumber": 2,
+  "title": "Acids, Bases and Salts",
+  "flashcards": [
+    {
+      "id": "chem-02-fc-01",
+      "type": "term-definition",
+      "topic": "Indicators & Chemical Properties of Acids/Bases",
+      "front": "What are olfactory indicators? Name three examples from NCERT.",
+      "back": "Substances whose odour changes in acidic or basic media.\nExamples: Onion, vanilla essence, and clove oil. (Their characteristic smell disappears in basic solutions like NaOH, but remains in acids.)",
+      "hint": "Think sense of smell"
+    },
+    {
+      "id": "chem-02-fc-02",
+      "type": "term-definition",
+      "topic": "Indicators & Chemical Properties of Acids/Bases",
+      "front": "State the colour changes of Phenolphthalein and Methyl Orange in acids vs bases.",
+      "back": "Phenolphthalein: Colourless in acid → Pink in base.\nMethyl orange: Red/pinkish-red in acid → Yellow in base.",
+      "hint": "Both are synthetic indicators"
+    },
+    {
+      "id": "chem-02-fc-03",
+      "type": "cause-effect",
+      "topic": "Indicators & Chemical Properties of Acids/Bases",
+      "front": "Why does a yellow turmeric stain on a white shirt turn reddish-brown when washed with soap, and turn yellow again after rinsing with lemon/water?",
+      "back": "Turmeric is a natural indicator that turns reddish-brown in basic soap solution. Rinsing with plenty of water (or acidic lemon juice) removes/neutralises the base, restoring yellow.",
+      "hint": "Soap is basic in nature"
+    },
+    {
+      "id": "chem-02-fc-04",
+      "type": "reaction-equation",
+      "topic": "Indicators & Chemical Properties of Acids/Bases",
+      "front": "Write the balanced equation when zinc granules react with warm sodium hydroxide (NaOH) solution.",
+      "back": "2NaOH(aq) + Zn(s) → Na₂ZnO₂(aq) + H₂(g)\nProduct salt: Sodium zincate; Hydrogen gas burns with a pop sound.",
+      "hint": "Not all metals react with bases, but zinc does"
+    },
+    {
+      "id": "chem-02-fc-05",
+      "type": "reaction-equation",
+      "topic": "Indicators & Chemical Properties of Acids/Bases",
+      "front": "What happens when CO₂ gas is passed through lime water first in small amounts, and then in excess?",
+      "back": "1. Small amount: Turns milky due to insoluble white CaCO₃:\nCa(OH)₂(aq) + CO₂(g) → CaCO₃(s)↓ + H₂O(l)\n2. Excess CO₂: Milkiness disappears as soluble calcium hydrogencarbonate forms:\nCaCO₃(s) + H₂O(l) + CO₂(g) → Ca(HCO₃)₂(aq)",
+      "hint": "Standard test for carbon dioxide"
+    },
+    {
+      "id": "chem-02-fc-06",
+      "type": "reaction-equation",
+      "topic": "Indicators & Chemical Properties of Acids/Bases",
+      "front": "What happens when black copper(II) oxide (CuO) is added to dilute HCl? What does this show about metal oxides?",
+      "back": "CuO(s) + 2HCl(aq) → CuCl₂(aq) + H₂O(l)\nThe solution turns blue-green due to copper(II) chloride. This shows metal oxides are basic in nature (like neutralisation).",
+      "hint": "Compare with Acid + Base → Salt + Water"
+    },
+    {
+      "id": "chem-02-fc-07",
+      "type": "term-definition",
+      "topic": "Indicators & Chemical Properties of Acids/Bases",
+      "front": "Are non-metallic oxides acidic or basic? Give an NCERT example.",
+      "back": "Non-metallic oxides are acidic in nature.\nExample: CO₂ reacts with base Ca(OH)₂ to give salt CaCO₃ and water.",
+      "hint": "Opposite of metallic oxides"
+    },
+    {
+      "id": "chem-02-fc-08",
+      "type": "cause-effect",
+      "topic": "What Acids and Bases Have in Common",
+      "front": "Why do aqueous solutions of HCl and HNO₃ conduct electricity, whereas glucose and alcohol solutions do not?",
+      "back": "Acids dissociate in water to produce free H⁺(aq) / H₃O⁺ ions that carry electric current. Glucose and alcohol contain hydrogen but do not ionise in water to give ions.",
+      "hint": "Conduction in solutions needs free ions"
+    },
+    {
+      "id": "chem-02-fc-09",
+      "type": "cause-effect",
+      "topic": "What Acids and Bases Have in Common",
+      "front": "Why does dry HCl gas NOT change the colour of dry blue litmus paper, while moist blue litmus turns red?",
+      "back": "Hydrogen ions (H⁺) cannot be separated from HCl molecules in the absence of water. Only in aqueous solution does HCl form H₃O⁺ ions that show acidic behaviour.",
+      "hint": "Water is needed for ionisation"
+    },
+    {
+      "id": "chem-02-fc-10",
+      "type": "cause-effect",
+      "topic": "What Acids and Bases Have in Common",
+      "front": "While diluting a concentrated acid, why must acid always be added slowly to water (and NEVER water to acid)?",
+      "back": "Dissolving an acid in water is highly exothermic. Adding water to concentrated acid generates sudden heat that may cause the mixture to splash out and cause acid burns or break the glass container.",
+      "hint": "Think heat generation and splashing"
+    },
+    {
+      "id": "chem-02-fc-11",
+      "type": "term-definition",
+      "topic": "What Acids and Bases Have in Common",
+      "front": "What is an alkali? Are all bases alkalis?",
+      "back": "A base that dissolves in water is called an alkali (e.g., NaOH, KOH). No, not all bases are alkalis — insoluble bases like Cu(OH)₂ or Fe(OH)₃ are bases but not alkalis.",
+      "hint": "Water solubility is the test"
+    },
+    {
+      "id": "chem-02-fc-12",
+      "type": "term-definition",
+      "topic": "Strength of Acids/Bases & pH in Everyday Life",
+      "front": "What is the pH scale range, and what do pH < 7, pH = 7, and pH > 7 indicate?",
+      "back": "pH ranges from 0 (very acidic) to 14 (very alkaline).\npH < 7: Acidic (more H₃O⁺ ions)\npH = 7: Neutral\npH > 7: Basic (more OH⁻ ions)",
+      "hint": "Lower pH = higher H⁺ concentration"
+    },
+    {
+      "id": "chem-02-fc-13",
+      "type": "term-definition",
+      "topic": "Strength of Acids/Bases & pH in Everyday Life",
+      "front": "State the critical pH values for: (a) Human body working range, (b) Acid rain, (c) Tooth decay.",
+      "back": "(a) Human body: 7.0 to 7.8\n(b) Acid rain: pH less than 5.6\n(c) Tooth decay: mouth pH falls below 5.5",
+      "hint": "5.6, 5.5, and 7.0–7.8"
+    },
+    {
+      "id": "chem-02-fc-14",
+      "type": "cause-effect",
+      "topic": "Strength of Acids/Bases & pH in Everyday Life",
+      "front": "How do toothpastes prevent tooth decay?",
+      "back": "Bacteria in the mouth produce acids by degrading sugar and food particles, lowering pH below 5.5 and corroding tooth enamel (calcium hydroxyapatite). Toothpastes are generally basic and neutralise excess acid.",
+      "hint": "Enamel is calcium hydroxyapatite"
+    },
+    {
+      "id": "chem-02-fc-15",
+      "type": "term-definition",
+      "topic": "Strength of Acids/Bases & pH in Everyday Life",
+      "front": "Name the natural acid present in: Vinegar, Tamarind, Tomato, Curd, and Ant/Nettle sting.",
+      "back": "Vinegar → Acetic acid\nTamarind → Tartaric acid\nTomato → Oxalic acid\nCurd (sour milk) → Lactic acid\nAnt / Nettle sting → Methanoic acid",
+      "hint": "NCERT Table 2.3"
+    },
+    {
+      "id": "chem-02-fc-16",
+      "type": "cause-effect",
+      "topic": "Strength of Acids/Bases & pH in Everyday Life",
+      "front": "Why do we use Milk of Magnesia [Mg(OH)₂] for indigestion and baking soda on a honey-bee sting?",
+      "back": "During indigestion, excess HCl in the stomach causes pain; mild base Mg(OH)₂ neutralises it. A honey-bee sting injects methanoic acid; a mild base like baking soda neutralises it for relief.",
+      "hint": "Neutralisation in everyday life"
+    },
+    {
+      "id": "chem-02-fc-17",
+      "type": "term-definition",
+      "topic": "Salts: Common Salt, NaOH, Bleaching Powder",
+      "front": "What decides whether a salt is acidic, basic, or neutral?",
+      "back": "• Strong acid + Strong base → Neutral salt (pH = 7), e.g., NaCl\n• Strong acid + Weak base → Acidic salt (pH < 7), e.g., NH₄Cl\n• Weak acid + Strong base → Basic salt (pH > 7), e.g., Na₂CO₃",
+      "hint": "Whichever parent (acid or base) is stronger wins"
+    },
+    {
+      "id": "chem-02-fc-18",
+      "type": "reaction-equation",
+      "topic": "Salts: Common Salt, NaOH, Bleaching Powder",
+      "front": "What is the Chlor-alkali process? Write its balanced equation and name the products at each electrode.",
+      "back": "Electrolysis of aqueous NaCl (brine):\n2NaCl(aq) + 2H₂O(l) —(Electricity)→ 2NaOH(aq) + Cl₂(g) + H₂(g)\n• Cl₂ gas at anode\n• H₂ gas at cathode\n• NaOH solution formed near cathode",
+      "hint": "'Chlor' for chlorine, 'alkali' for NaOH"
+    },
+    {
+      "id": "chem-02-fc-19",
+      "type": "reaction-equation",
+      "topic": "Salts: Common Salt, NaOH, Bleaching Powder",
+      "front": "How is bleaching powder prepared? Write its formula, equation, and two uses.",
+      "back": "Formula: CaOCl₂ (Calcium oxychloride)\nEquation: Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O (chlorine on dry slaked lime)\nUses: Bleaching cotton/linen and wood pulp; disinfecting drinking water; oxidising agent.",
+      "hint": "Uses chlorine from the chlor-alkali process"
+    },
+    {
+      "id": "chem-02-fc-20",
+      "type": "reaction-equation",
+      "topic": "Baking Soda, Washing Soda & Plaster of Paris",
+      "front": "Write the chemical name, formula, and preparation equation of Baking Soda.",
+      "back": "Name: Sodium hydrogencarbonate (NaHCO₃)\nPreparation: NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃\nIt is a mild non-corrosive basic salt.",
+      "hint": "Made from common salt, water, CO₂, and ammonia"
+    },
+    {
+      "id": "chem-02-fc-21",
+      "type": "cause-effect",
+      "topic": "Baking Soda, Washing Soda & Plaster of Paris",
+      "front": "Differentiate between Baking Soda and Baking Powder. Why does baking powder make cakes soft and spongy?",
+      "back": "Baking soda is NaHCO₃ alone. Baking powder is a mixture of baking soda (NaHCO₃) and a mild edible acid (like tartaric acid).\nOn heating/mixing with water: NaHCO₃ + H⁺ → CO₂ + H₂O + sodium salt of acid. Trapped CO₂ bubbles make cakes soft and spongy (and tartaric acid neutralises bitter Na₂CO₃).",
+      "hint": "Baking powder has an added mild acid"
+    },
+    {
+      "id": "chem-02-fc-22",
+      "type": "reaction-equation",
+      "topic": "Baking Soda, Washing Soda & Plaster of Paris",
+      "front": "How is Washing Soda prepared from baking soda? Write its formula and two industrial/domestic uses.",
+      "back": "Formula: Na₂CO₃·10H₂O\n1. Heat baking soda: 2NaHCO₃ —(Heat)→ Na₂CO₃ + H₂O + CO₂\n2. Recrystallise: Na₂CO₃ + 10H₂O → Na₂CO₃·10H₂O\nUses: Glass, soap & paper industries; removing permanent hardness of water.",
+      "hint": "Contains 10 molecules of water of crystallisation"
+    },
+    {
+      "id": "chem-02-fc-23",
+      "type": "term-definition",
+      "topic": "Baking Soda, Washing Soda & Plaster of Paris",
+      "front": "What is 'water of crystallisation'? Explain with the example of blue copper sulphate crystals.",
+      "back": "The fixed number of water molecules present in one formula unit of a salt.\nBlue CuSO₄·5H₂O crystals turn white (anhydrous CuSO₄) on heating, and turn blue again when moistened with water.",
+      "hint": "Blue vitriol loses 5 H₂O on heating"
+    },
+    {
+      "id": "chem-02-fc-24",
+      "type": "reaction-equation",
+      "topic": "Baking Soda, Washing Soda & Plaster of Paris",
+      "front": "Write the formula, chemical name, and preparation of Plaster of Paris (POP).",
+      "back": "Name: Calcium sulphate hemihydrate (CaSO₄·½H₂O)\nPrepared by heating gypsum (CaSO₄·2H₂O) at 373 K:\nCaSO₄·2H₂O —(373 K)→ CaSO₄·½H₂O + 1½H₂O",
+      "hint": "Heated to 373 K (100 °C)"
+    },
+    {
+      "id": "chem-02-fc-25",
+      "type": "cause-effect",
+      "topic": "Baking Soda, Washing Soda & Plaster of Paris",
+      "front": "Why should Plaster of Paris be stored in a moisture-proof container?",
+      "back": "In the presence of moisture, Plaster of Paris absorbs water and sets into a hard solid mass (gypsum), making it useless:\nCaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O",
+      "hint": "Reverse of its preparation"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "chem-02-q-01",
+      "topic": "Indicators & Chemical Properties of Acids/Bases",
+      "questionType": "mcq",
+      "question": "A student tests an unknown aqueous solution with phenolphthalein and gets a pink colour, and with methyl orange gets a yellow colour. The solution is:",
+      "options": [
+        "Acidic",
+        "Basic",
+        "Neutral",
+        "A mixture of HCl and NaCl"
+      ],
+      "correctIndex": 1,
+      "explanation": "Phenolphthalein turns pink and methyl orange turns yellow in basic (alkaline) solutions."
+    },
+    {
+      "id": "chem-02-q-02",
+      "topic": "Indicators & Chemical Properties of Acids/Bases",
+      "questionType": "mcq",
+      "question": "When CO₂ gas is passed through lime water, it turns milky. On passing excess CO₂, the milkiness disappears due to the formation of:",
+      "options": [
+        "Calcium oxide (CaO)",
+        "Calcium carbonate (CaCO₃)",
+        "Calcium hydrogencarbonate [Ca(HCO₃)₂]",
+        "Calcium chloride (CaCl₂)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Initial milkiness is due to insoluble CaCO₃. Excess CO₂ reacts with CaCO₃ and water to form soluble Ca(HCO₃)₂, turning the solution clear."
+    },
+    {
+      "id": "chem-02-q-03",
+      "topic": "What Acids and Bases Have in Common",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Dry HCl gas does not change the colour of dry blue litmus paper.\nReason (R): HCl produces hydrogen ions (H⁺ / H₃O⁺) only in the presence of water.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dry HCl gas has no free H⁺ ions. Water is required for HCl to dissociate into H₃O⁺ and Cl⁻ ions and show acidic properties."
+    },
+    {
+      "id": "chem-02-q-04",
+      "topic": "What Acids and Bases Have in Common",
+      "questionType": "mcq",
+      "question": "Which precaution MUST be followed while diluting concentrated sulphuric acid?",
+      "options": [
+        "Add water quickly to the acid in a closed flask",
+        "Add concentrated acid slowly to water with constant stirring",
+        "Heat the acid first, then pour water into it",
+        "Mix equal volumes of acid and water at once"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dilution of concentrated acid is highly exothermic. Adding acid slowly to water with stirring allows the large volume of water to absorb the heat safely."
+    },
+    {
+      "id": "chem-02-q-05",
+      "topic": "Strength of Acids/Bases & pH in Everyday Life",
+      "questionType": "mcq",
+      "question": "Four solutions A, B, C, and D have pH values 2, 6, 8, and 13 respectively. Which solution has the highest concentration of H⁺(aq) ions?",
+      "options": [
+        "Solution A (pH 2)",
+        "Solution B (pH 6)",
+        "Solution C (pH 8)",
+        "Solution D (pH 13)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lower pH corresponds to higher H⁺(aq) ion concentration. Solution A (pH 2) is the strongest acid among the four."
+    },
+    {
+      "id": "chem-02-q-06",
+      "topic": "Strength of Acids/Bases & pH in Everyday Life",
+      "questionType": "mcq",
+      "question": "Tooth decay starts when the pH of the mouth falls below:",
+      "options": [
+        "7.0",
+        "6.5",
+        "5.5",
+        "4.0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tooth enamel (calcium hydroxyapatite) begins to corrode when the pH in the mouth drops below 5.5 due to acids produced by bacteria."
+    },
+    {
+      "id": "chem-02-q-07",
+      "topic": "Salts: Common Salt, NaOH, Bleaching Powder",
+      "questionType": "mcq",
+      "question": "Which salt among the following will form an aqueous solution with pH less than 7?",
+      "options": [
+        "Sodium chloride (NaCl)",
+        "Sodium carbonate (Na₂CO₃)",
+        "Ammonium chloride (NH₄Cl)",
+        "Sodium acetate (CH₃COONa)"
+      ],
+      "correctIndex": 2,
+      "explanation": "NH₄Cl is formed from a strong acid (HCl) and a weak base (NH₄OH), so its aqueous solution is acidic (pH < 7)."
+    },
+    {
+      "id": "chem-02-q-08",
+      "topic": "Salts: Common Salt, NaOH, Bleaching Powder",
+      "questionType": "mcq",
+      "question": "During the chlor-alkali process (electrolysis of brine), which products are formed at the anode and cathode respectively?",
+      "options": [
+        "H₂ at anode, Cl₂ at cathode",
+        "Cl₂ at anode, H₂ at cathode",
+        "NaOH at anode, Cl₂ at cathode",
+        "O₂ at anode, Na at cathode"
+      ],
+      "correctIndex": 1,
+      "explanation": "2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + Cl₂(g) + H₂(g). Chlorine gas is liberated at the anode, hydrogen gas at the cathode, and NaOH solution forms near the cathode."
+    },
+    {
+      "id": "chem-02-q-09",
+      "topic": "Baking Soda, Washing Soda & Plaster of Paris",
+      "questionType": "differentiate",
+      "question": "Which salt is used to remove permanent hardness of water and is obtained by recrystallisation of sodium carbonate?",
+      "options": [
+        "Baking soda (NaHCO₃)",
+        "Bleaching powder (CaOCl₂)",
+        "Plaster of Paris (CaSO₄·½H₂O)",
+        "Washing soda (Na₂CO₃·10H₂O)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Washing soda (sodium carbonate decahydrate, Na₂CO₃·10H₂O) is obtained by recrystallising Na₂CO₃ and is used to remove permanent hardness of water."
+    },
+    {
+      "id": "chem-02-q-10",
+      "topic": "Baking Soda, Washing Soda & Plaster of Paris",
+      "questionType": "case-based",
+      "question": "A doctor mixes a white powder with water to form a paste that sets into a hard solid within minutes to support a fractured bone. The white powder and the hard solid formed are respectively:",
+      "options": [
+        "Gypsum and Plaster of Paris",
+        "Plaster of Paris and Gypsum",
+        "Bleaching powder and Slaked lime",
+        "Baking soda and Washing soda"
+      ],
+      "correctIndex": 1,
+      "explanation": "The white powder is Plaster of Paris (CaSO₄·½H₂O). On mixing with water, it sets into a hard solid mass called Gypsum (CaSO₄·2H₂O)."
+    }
+  ]
+}

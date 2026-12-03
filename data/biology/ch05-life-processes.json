@@ -1,0 +1,740 @@
+{
+  "id": "bio-05",
+  "subject": "biology",
+  "unit": "Unit II: World of Living",
+  "chapterNumber": 5,
+  "title": "Life Processes",
+  "flashcards": [
+    {
+      "id": "bio-05-fc-01",
+      "type": "term-definition",
+      "topic": "Autotrophic & Heterotrophic Nutrition",
+      "front": "List the three main events that occur during photosynthesis in green plants.",
+      "back": "1. Absorption of light energy by chlorophyll.\n2. Conversion of light energy to chemical energy and splitting of water molecules into hydrogen and oxygen.\n3. Reduction of carbon dioxide to carbohydrates.",
+      "hint": "Notice how desert plants do step 3 at a different time from CO₂ intake"
+    },
+    {
+      "id": "bio-05-fc-02",
+      "type": "cause-effect",
+      "topic": "Autotrophic & Heterotrophic Nutrition",
+      "front": "How do desert plants carry out photosynthesis without losing too much water during the day?",
+      "back": "They open stomata at night to take up CO₂ and prepare an intermediate compound, which is then acted upon by the energy absorbed by chlorophyll during the day.",
+      "hint": "Stomata stay closed in daytime heat"
+    },
+    {
+      "id": "bio-05-fc-03",
+      "type": "cause-effect",
+      "topic": "Autotrophic & Heterotrophic Nutrition",
+      "front": "How do guard cells control the opening and closing of stomatal pores?",
+      "back": "When water flows into guard cells, they swell and curve outward, causing the stomatal pore to open. When they lose water and shrink, the pore closes.",
+      "hint": "Driven by water flow into or out of guard cells"
+    },
+    {
+      "id": "bio-05-fc-04",
+      "type": "term-definition",
+      "topic": "Autotrophic & Heterotrophic Nutrition",
+      "front": "Differentiate between saprotrophic, parasitic, and holozoic nutrition with one NCERT example each.",
+      "back": "• Saprotrophic: Break down food outside the body and absorb it (bread moulds, yeast, mushrooms).\n• Parasitic: Derive nutrition from living hosts without killing them (Cuscuta / amar-bel, ticks, lice, tapeworms).\n• Holozoic: Take in whole food and digest inside the body (Amoeba, humans).",
+      "hint": "Outside digestion vs living host vs internal digestion"
+    },
+    {
+      "id": "bio-05-fc-05",
+      "type": "term-definition",
+      "topic": "Human Digestive System",
+      "front": "Which enzyme is present in saliva, and what chemical reaction does it perform in the mouth?",
+      "back": "Salivary amylase breaks down complex starch into simple sugar (maltose).",
+      "hint": "Chewed chapati tastes sweet after a while because of this"
+    },
+    {
+      "id": "bio-05-fc-06",
+      "type": "term-definition",
+      "topic": "Human Digestive System",
+      "front": "State the three substances secreted by gastric glands in the stomach and their exact functions.",
+      "back": "1. Hydrochloric acid (HCl): Creates an acidic medium so pepsin works, and kills bacteria.\n2. Pepsin: Protein-digesting enzyme.\n3. Mucus: Protects the inner stomach lining from the action of HCl under normal conditions.",
+      "hint": "Acid + Enzyme + Protective lining"
+    },
+    {
+      "id": "bio-05-fc-07",
+      "type": "cause-effect",
+      "topic": "Human Digestive System",
+      "front": "Why is the small intestine much longer in herbivores (like cows) than in carnivores (like tigers)?",
+      "back": "Herbivores eat grass containing cellulose, which takes longer to digest. Meat is easier to digest, so carnivores have a shorter small intestine.",
+      "hint": "Cellulose digestion takes more time"
+    },
+    {
+      "id": "bio-05-fc-08",
+      "type": "term-definition",
+      "topic": "Human Digestive System",
+      "front": "What are the two functions of bile juice (secreted by liver, stored in gall bladder)?",
+      "back": "1. Makes acidic food coming from the stomach alkaline so pancreatic enzymes can act.\n2. Bile salts break large fat globules into smaller globules (emulsification) to increase enzyme action efficiency.",
+      "hint": "Bile has NO enzymes, yet is essential for fat digestion"
+    },
+    {
+      "id": "bio-05-fc-09",
+      "type": "term-definition",
+      "topic": "Human Digestive System",
+      "front": "Name the three pancreatic enzymes and the final end-products of digestion in the small intestine.",
+      "back": "• Pancreatic trypsin → digests proteins; lipase → breaks down emulsified fats (plus intestinal juice enzymes).\n• Final products: Carbohydrates → Glucose; Proteins → Amino acids; Fats → Fatty acids and Glycerol.",
+      "hint": "Small intestine is the site of complete digestion"
+    },
+    {
+      "id": "bio-05-fc-10",
+      "type": "term-definition",
+      "topic": "Human Digestive System",
+      "front": "What are villi, and how are they adapted for efficient absorption of digested food?",
+      "back": "Villi are numerous finger-like projections on the inner lining of the small intestine. They vastly increase surface area for absorption and are richly supplied with blood vessels to carry absorbed food to every cell.",
+      "hint": "Surface area maximisation"
+    },
+    {
+      "id": "bio-05-fc-11",
+      "type": "term-definition",
+      "topic": "Respiration (Aerobic & Anaerobic)",
+      "front": "What is the first step in all respiration pathways? Where does it occur?",
+      "back": "Break-down of 6-carbon glucose into a 3-carbon molecule called pyruvate, occurring in the cytoplasm.",
+      "hint": "Same first step in yeast, muscles, and mitochondria"
+    },
+    {
+      "id": "bio-05-fc-12",
+      "type": "reaction-equation",
+      "topic": "Respiration (Aerobic & Anaerobic)",
+      "front": "State the end products of pyruvate breakdown in:\n(a) Yeast (absence of O₂)\n(b) Human muscle cells (lack of O₂)\n(c) Mitochondria (presence of O₂)",
+      "back": "(a) Yeast: Ethanol + CO₂ + small energy\n(b) Muscle cells: Lactic acid + small energy (causes cramps)\n(c) Mitochondria: CO₂ + H₂O + large amount of energy (ATP)",
+      "hint": "6-carbon glucose → 3-carbon pyruvate → 3 different fates"
+    },
+    {
+      "id": "bio-05-fc-13",
+      "type": "cause-effect",
+      "topic": "Respiration (Aerobic & Anaerobic)",
+      "front": "Why do aquatic organisms (like fishes) breathe much faster than terrestrial organisms?",
+      "back": "The amount of dissolved oxygen in water is fairly low compared to the amount of oxygen in air, so aquatic organisms must breathe faster to meet their oxygen demand.",
+      "hint": "Compare dissolved O₂ in water vs O₂ in air"
+    },
+    {
+      "id": "bio-05-fc-14",
+      "type": "cause-effect",
+      "topic": "Respiration (Aerobic & Anaerobic)",
+      "front": "What prevents the human trachea (windpipe) from collapsing when there is little air in it?",
+      "back": "Rings of cartilage present in the throat ensure that the air-passage does not collapse.",
+      "hint": "C-shaped supportive rings"
+    },
+    {
+      "id": "bio-05-fc-15",
+      "type": "term-definition",
+      "topic": "Respiration (Aerobic & Anaerobic)",
+      "front": "Why is haemoglobin needed in humans instead of relying only on diffusion?",
+      "back": "In large multicellular organisms, diffusion alone is far too slow to deliver oxygen from lungs to distant tissues (e.g., toes). Respiratory pigment haemoglobin in RBCs has high affinity for O₂ and carries it efficiently.",
+      "hint": "CO₂ is more soluble in water, so it mostly travels dissolved in blood"
+    },
+    {
+      "id": "bio-05-fc-16",
+      "type": "term-definition",
+      "topic": "Transportation in Humans & Plants",
+      "front": "Trace the path of oxygenated and deoxygenated blood in human double circulation.",
+      "back": "• Oxygenated: Lungs → Pulmonary vein → Left atrium → Left ventricle → Aorta → Body.\n• Deoxygenated: Body → Vena cava → Right atrium → Right ventricle → Pulmonary artery → Lungs.",
+      "hint": "Blood passes through the heart twice per complete cycle"
+    },
+    {
+      "id": "bio-05-fc-17",
+      "type": "cause-effect",
+      "topic": "Transportation in Humans & Plants",
+      "front": "Why do ventricles have thicker muscular walls than atria, and why do birds/mammals need a 4-chambered heart?",
+      "back": "• Ventricles pump blood to various organs (especially left ventricle to the entire body), requiring thicker walls than atria which only push blood into ventricles.\n• 4 chambers prevent mixing of oxygenated and deoxygenated blood, ensuring high-efficiency O₂ supply needed by warm-blooded birds and mammals to maintain body temperature.",
+      "hint": "Warm-blooded animals have high energy needs"
+    },
+    {
+      "id": "bio-05-fc-18",
+      "type": "term-definition",
+      "topic": "Transportation in Humans & Plants",
+      "front": "Compare Arteries, Veins, and Capillaries (wall thickness, valves, direction).",
+      "back": "• Arteries: Carry blood away from heart under high pressure → thick, elastic walls; no valves.\n• Veins: Collect blood from organs back to heart → thinner walls, contain valves to prevent backflow.\n• Capillaries: One-cell-thick walls for exchange of materials between blood and surrounding cells.",
+      "hint": "Only veins have valves"
+    },
+    {
+      "id": "bio-05-fc-19",
+      "type": "term-definition",
+      "topic": "Transportation in Humans & Plants",
+      "front": "What is normal human systolic and diastolic blood pressure, and which instrument measures it?",
+      "back": "Normal blood pressure: ~120 mmHg (systolic, during ventricular contraction) / 80 mmHg (diastolic, during ventricular relaxation).\nInstrument: Sphygmomanometer.",
+      "hint": "120 / 80 mm of Hg"
+    },
+    {
+      "id": "bio-05-fc-20",
+      "type": "term-definition",
+      "topic": "Transportation in Humans & Plants",
+      "front": "What is Lymph (tissue fluid), and what are its two main functions?",
+      "back": "A colourless fluid formed when some plasma, proteins, and blood cells escape through capillary pores into intercellular spaces (contains less protein than plasma).\nFunctions: Carries digested and absorbed fat from the intestine, and drains excess fluid from extracellular space back into the blood.",
+      "hint": "Transports absorbed fats"
+    },
+    {
+      "id": "bio-05-fc-21",
+      "type": "term-definition",
+      "topic": "Transportation in Humans & Plants",
+      "front": "Differentiate between Xylem transport and Phloem translocation in plants.",
+      "back": "• Xylem: Moves water and minerals upward (unidirectional) driven by root pressure (at night) and transpiration pull (during day); physical process.\n• Phloem: Translocates food (sucrose) and amino acids both upwards and downwards (bidirectional) using energy (ATP) to create osmotic pressure.",
+      "hint": "Transpiration pull vs ATP-driven translocation"
+    },
+    {
+      "id": "bio-05-fc-22",
+      "type": "term-definition",
+      "topic": "Excretion in Humans & Plants",
+      "front": "List the four main organs of the human excretory system in order of urine flow.",
+      "back": "1. A pair of kidneys (filter nitrogenous waste urea from blood)\n2. A pair of ureters (tubes carrying urine)\n3. Urinary bladder (muscular bag storing urine)\n4. Urethra (releases urine out)",
+      "hint": "Kidneys → Ureters → Bladder → Urethra"
+    },
+    {
+      "id": "bio-05-fc-23",
+      "type": "term-definition",
+      "topic": "Excretion in Humans & Plants",
+      "front": "Describe the structure and steps of urine formation in a nephron.",
+      "back": "Structure: Bowman's capsule enclosing a capillary cluster (glomerulus) + long coiled tubule + collecting duct.\nSteps:\n1. Ultrafiltration in glomerulus into Bowman's capsule.\n2. Selective reabsorption of glucose, amino acids, salts, and major water in the tubule (water reabsorbed depends on excess water in body & dissolved waste).",
+      "hint": "About 1 million nephrons per kidney"
+    },
+    {
+      "id": "bio-05-fc-24",
+      "type": "term-definition",
+      "topic": "Excretion in Humans & Plants",
+      "front": "What is haemodialysis (artificial kidney), and how does it differ from a real kidney?",
+      "back": "An artificial kidney uses tubes with semi-permeable linings suspended in dialysing fluid (same osmotic pressure as blood, but without nitrogenous wastes) so wastes diffuse out of the patient's blood. Unlike a real kidney, there is NO reabsorption step.",
+      "hint": "No selective reabsorption in artificial kidney"
+    },
+    {
+      "id": "bio-05-fc-25",
+      "type": "term-definition",
+      "topic": "Excretion in Humans & Plants",
+      "front": "List 4 ways plants get rid of their waste products.",
+      "back": "1. Excess O₂ and CO₂ removed through stomata.\n2. Excess water removed by transpiration.\n3. Wastes stored in cellular vacuoles or leaves that fall off.\n4. Wastes stored as resins and gums (especially in old xylem), or excreted into surrounding soil.",
+      "hint": "No specialised excretory organs like kidneys"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bio-05-q-01",
+      "topic": "Autotrophic & Heterotrophic Nutrition",
+      "questionType": "mcq",
+      "question": "In desert plants, stomata stay closed during the day to prevent water loss. How do they perform photosynthesis?",
+      "options": [
+        "They absorb CO₂ through their roots during the day",
+        "They take up CO₂ at night, form an intermediate, and convert it using light energy during the day",
+        "They do not require CO₂ for photosynthesis",
+        "They perform photosynthesis without chlorophyll"
+      ],
+      "correctIndex": 1,
+      "explanation": "Desert plants open stomata at night to take in CO₂ and form an intermediate compound, which is later processed during the day using solar energy absorbed by chlorophyll."
+    },
+    {
+      "id": "bio-05-q-02",
+      "topic": "Human Digestive System",
+      "questionType": "mcq",
+      "question": "Which statement correctly describes the role of bile juice in human digestion?",
+      "options": [
+        "It contains trypsin to digest proteins in an acidic medium",
+        "It makes acidic chyme alkaline and emulsifies large fat globules",
+        "It converts starch directly into glucose in the stomach",
+        "It digests cellulose in the small intestine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bile contains no digestive enzymes, but makes food coming from the stomach alkaline for pancreatic enzymes and emulsifies large fat globules so lipase can act efficiently."
+    },
+    {
+      "id": "bio-05-q-03",
+      "topic": "Human Digestive System",
+      "questionType": "mcq",
+      "question": "If the inner lining of the stomach stops producing mucus, what is most likely to happen?",
+      "options": [
+        "Salivary amylase will stop working in the mouth",
+        "Hydrochloric acid will corrode and damage the stomach wall",
+        "Fats will not be emulsified in the stomach",
+        "Food will not move down the oesophagus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mucus protects the inner stomach lining from the corrosive action of gastric HCl and pepsin."
+    },
+    {
+      "id": "bio-05-q-04",
+      "topic": "Respiration (Aerobic & Anaerobic)",
+      "questionType": "mcq",
+      "question": "A sprinter develops painful muscle cramps after a sudden 400 m sprint. This is due to the conversion of pyruvate into:",
+      "options": [
+        "Ethanol and carbon dioxide in cytoplasm",
+        "Carbon dioxide and water in mitochondria",
+        "Lactic acid in muscle cells due to lack of oxygen",
+        "Glucose in the liver"
+      ],
+      "correctIndex": 2,
+      "explanation": "When oxygen supply is insufficient in muscle cells during vigorous exercise, pyruvate is converted into 3-carbon lactic acid, causing muscle cramps."
+    },
+    {
+      "id": "bio-05-q-05",
+      "topic": "Respiration (Aerobic & Anaerobic)",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): The rate of breathing in aquatic organisms is much faster than in terrestrial organisms.\nReason (R): The amount of oxygen dissolved in water is very low compared to the amount of oxygen in air.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Because dissolved oxygen in water is much lower than atmospheric oxygen, aquatic animals like fish must pump water past their gills much faster."
+    },
+    {
+      "id": "bio-05-q-06",
+      "topic": "Transportation in Humans & Plants",
+      "questionType": "mcq",
+      "question": "Which blood vessel carries oxygenated blood from the lungs to the left atrium of the human heart?",
+      "options": [
+        "Pulmonary artery",
+        "Vena cava",
+        "Pulmonary vein",
+        "Aorta"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pulmonary veins bring oxygen-rich blood from the lungs into the left atrium. (Pulmonary artery carries deoxygenated blood from the right ventricle to the lungs.)"
+    },
+    {
+      "id": "bio-05-q-07",
+      "topic": "Transportation in Humans & Plants",
+      "questionType": "differentiate",
+      "question": "How does transport of food in phloem differ from transport of water in xylem?",
+      "options": [
+        "Phloem transport is only upward and passive; xylem requires ATP",
+        "Phloem translocation is bidirectional and uses ATP; xylem transport is upward via transpiration pull and root pressure",
+        "Both xylem and phloem transport only water using ATP",
+        "Xylem has valves while phloem uses haemoglobin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Xylem moves water/minerals upward via physical forces (transpiration pull and root pressure), whereas phloem translocates sugars both up and down using ATP."
+    },
+    {
+      "id": "bio-05-q-08",
+      "topic": "Transportation in Humans & Plants",
+      "questionType": "mcq",
+      "question": "Which statement about blood vessels is INCORRECT?",
+      "options": [
+        "Arteries have thick elastic walls because blood flows under high pressure",
+        "Veins have valves to ensure blood flows in one direction only",
+        "Capillaries have one-cell-thick walls for exchange of materials",
+        "Arteries always carry deoxygenated blood"
+      ],
+      "correctIndex": 3,
+      "explanation": "Arteries carry blood away from the heart (mostly oxygenated, except the pulmonary artery which carries deoxygenated blood to the lungs)."
+    },
+    {
+      "id": "bio-05-q-09",
+      "topic": "Excretion in Humans & Plants",
+      "questionType": "mcq",
+      "question": "In a nephron, useful substances like glucose, amino acids, salts, and most water are returned to the blood during:",
+      "options": [
+        "Glomerular filtration in Bowman's capsule",
+        "Selective reabsorption along the renal tubule",
+        "Storage in the urinary bladder",
+        "Haemodialysis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Initial filtrate enters Bowman's capsule, and as it flows along the tubular part of the nephron, glucose, amino acids, salts, and major water are selectively reabsorbed."
+    },
+    {
+      "id": "bio-05-q-10",
+      "topic": "Excretion in Humans & Plants",
+      "questionType": "case-based",
+      "question": "A patient with kidney failure undergoes regular dialysis using an artificial kidney. Which normal kidney step does NOT happen inside the artificial kidney?",
+      "options": [
+        "Diffusion of urea out of blood",
+        "Use of semi-permeable membranes",
+        "Selective reabsorption of useful substances from filtrate",
+        "Flow of patient's blood through tubes"
+      ],
+      "correctIndex": 2,
+      "explanation": "Unlike a healthy kidney's nephrons, an artificial kidney removes nitrogenous wastes by diffusion into dialysing fluid with no reabsorption step."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "bio-heart",
+      "shortTitle": "Human Heart",
+      "title": "Human Heart (Sectional View)",
+      "svgPath": "assets/diagrams/human-heart.svg",
+      "viewBox": "0 0 532.8988 640.78052",
+      "labels": [
+        {
+          "id": "aorta",
+          "text": "Aorta",
+          "x": 285,
+          "y": 85,
+          "description": "Largest artery carrying oxygenated blood from the left ventricle to the entire body."
+        },
+        {
+          "id": "vena-cava-sup",
+          "text": "Superior vena cava",
+          "x": 155,
+          "y": 160,
+          "description": "Brings deoxygenated blood from the upper body into the right atrium."
+        },
+        {
+          "id": "pulmonary-artery",
+          "text": "Pulmonary artery",
+          "x": 290,
+          "y": 195,
+          "description": "Carries deoxygenated blood from the right ventricle to the lungs."
+        },
+        {
+          "id": "right-atrium",
+          "text": "Right atrium",
+          "x": 162,
+          "y": 290,
+          "description": "Upper right chamber receiving deoxygenated blood from the body via vena cava."
+        },
+        {
+          "id": "left-atrium",
+          "text": "Left atrium",
+          "x": 370,
+          "y": 258,
+          "description": "Upper left chamber receiving oxygenated blood from the lungs via pulmonary veins."
+        },
+        {
+          "id": "right-ventricle",
+          "text": "Right ventricle",
+          "x": 225,
+          "y": 425,
+          "description": "Pumps deoxygenated blood to the lungs through the pulmonary artery."
+        },
+        {
+          "id": "left-ventricle",
+          "text": "Left ventricle",
+          "x": 345,
+          "y": 415,
+          "description": "Thickest-walled chamber pumping oxygenated blood to the whole body via aorta."
+        },
+        {
+          "id": "septum",
+          "text": "Septum (dividing wall)",
+          "x": 278,
+          "y": 455,
+          "description": "Muscular wall separating oxygenated (left) and deoxygenated (right) sides of the heart."
+        }
+      ]
+    },
+    {
+      "id": "bio-nephron",
+      "shortTitle": "Nephron",
+      "title": "Structure of a Nephron",
+      "svgPath": "assets/diagrams/nephron.svg",
+      "viewBox": "0 0 119.9334 190.5",
+      "labels": [
+        {
+          "id": "bowman-capsule",
+          "text": "Bowman's capsule & Glomerulus",
+          "x": 37.8,
+          "y": 56.1,
+          "description": "Cup-shaped structure enclosing capillary cluster (glomerulus) where ultrafiltration happens."
+        },
+        {
+          "id": "pct",
+          "text": "Proximal convoluted tubule (PCT)",
+          "x": 23.1,
+          "y": 49.4,
+          "description": "First coiled tubular segment reabsorbing glucose, amino acids, salts, and water."
+        },
+        {
+          "id": "desc-limb",
+          "text": "Descending limb of Loop of Henle",
+          "x": 30.2,
+          "y": 111.0,
+          "description": "Carries filtrate downward into the kidney medulla."
+        },
+        {
+          "id": "loop-henle",
+          "text": "Loop of Henle",
+          "x": 31.9,
+          "y": 131.7,
+          "description": "U-shaped hairpin loop helping concentrate urine by water/salt balance."
+        },
+        {
+          "id": "asc-limb",
+          "text": "Ascending limb of Loop of Henle",
+          "x": 46.1,
+          "y": 127.0,
+          "description": "Carries filtrate upward toward the distal tubule."
+        },
+        {
+          "id": "dct",
+          "text": "Distal convoluted tubule (DCT)",
+          "x": 46.7,
+          "y": 74.0,
+          "description": "Final coiled tubule before urine enters the collecting duct."
+        },
+        {
+          "id": "collecting-duct",
+          "text": "Collecting duct",
+          "x": 64.9,
+          "y": 121.4,
+          "description": "Collects urine from nephrons and carries it toward the ureter."
+        }
+      ]
+    },
+    {
+      "id": "bio-digestive",
+      "shortTitle": "Digestive System",
+      "title": "Human Alimentary Canal (Digestive System)",
+      "svgPath": "assets/diagrams/digestive-system.svg",
+      "viewBox": "0 0 351 821",
+      "labels": [
+        {
+          "id": "salivary-glands",
+          "text": "Salivary glands",
+          "x": 122,
+          "y": 95,
+          "description": "Secrete saliva containing salivary amylase to digest starch into maltose sugar."
+        },
+        {
+          "id": "mouth",
+          "text": "Mouth (Buccal cavity)",
+          "x": 138,
+          "y": 156,
+          "description": "Teeth crush food and tongue mixes it thoroughly with saliva."
+        },
+        {
+          "id": "oesophagus",
+          "text": "Oesophagus (Food pipe)",
+          "x": 176,
+          "y": 304,
+          "description": "Moves food from mouth to stomach via rhythmic peristaltic contractions."
+        },
+        {
+          "id": "liver",
+          "text": "Liver",
+          "x": 123,
+          "y": 460,
+          "description": "Secretes bile juice (stored in gall bladder) to make food alkaline and emulsify fats."
+        },
+        {
+          "id": "gall-bladder",
+          "text": "Gall bladder",
+          "x": 113,
+          "y": 471,
+          "description": "Small green sac beneath the liver that stores bile before releasing it into the small intestine."
+        },
+        {
+          "id": "stomach",
+          "text": "Stomach",
+          "x": 212,
+          "y": 515,
+          "description": "Gastric glands release HCl (kills germs, activates pepsin), pepsin (proteins), and mucus."
+        },
+        {
+          "id": "pancreas",
+          "text": "Pancreas",
+          "x": 175,
+          "y": 555,
+          "description": "Secretes pancreatic juice with trypsin (proteins), lipase (emulsified fats), and pancreatic amylase."
+        },
+        {
+          "id": "small-intestine",
+          "text": "Small intestine",
+          "x": 190,
+          "y": 640,
+          "description": "Longest part of the canal; site of complete digestion and absorption via villi."
+        },
+        {
+          "id": "large-intestine",
+          "text": "Large intestine",
+          "x": 88,
+          "y": 632,
+          "description": "Absorbs excess water from unabsorbed food before egestion."
+        },
+        {
+          "id": "rectum-anus",
+          "text": "Rectum / Anus",
+          "x": 183,
+          "y": 764,
+          "description": "Removes waste matter via the anal sphincter."
+        }
+      ]
+    },
+    {
+      "id": "bio-respiratory",
+      "shortTitle": "Respiratory System",
+      "title": "Human Respiratory System",
+      "svgPath": "assets/diagrams/respiratory-system.svg",
+      "viewBox": "0 0 691.08 933.84",
+      "labels": [
+        {
+          "id": "nasal-cavity",
+          "text": "Nasal passage",
+          "x": 195,
+          "y": 228,
+          "description": "Fine hairs and mucus filter dust particles and warm/moisten incoming air."
+        },
+        {
+          "id": "larynx",
+          "text": "Pharynx / Larynx",
+          "x": 248,
+          "y": 368,
+          "description": "Throat passage and voice box directing inhaled air into the trachea."
+        },
+        {
+          "id": "trachea",
+          "text": "Trachea (with rings of cartilage)",
+          "x": 292,
+          "y": 452,
+          "description": "C-shaped cartilage rings ensure the windpipe does not collapse when air is absent."
+        },
+        {
+          "id": "bronchus",
+          "text": "Bronchus",
+          "x": 262,
+          "y": 502,
+          "description": "Branches from trachea entering each lung and dividing into bronchioles."
+        },
+        {
+          "id": "right-lung",
+          "text": "Right lung",
+          "x": 154,
+          "y": 572,
+          "description": "Spongy elastic organ housing millions of tiny air sacs (alveoli)."
+        },
+        {
+          "id": "left-lung",
+          "text": "Left lung",
+          "x": 377,
+          "y": 563,
+          "description": "Works with rib cage and diaphragm to draw air in and push CO2 out."
+        },
+        {
+          "id": "alveoli",
+          "text": "Alveoli (enlarged inset)",
+          "x": 528,
+          "y": 188,
+          "description": "Balloon-like structures with rich blood capillary network maximising surface area for gas exchange."
+        },
+        {
+          "id": "diaphragm",
+          "text": "Diaphragm",
+          "x": 266,
+          "y": 775,
+          "description": "Muscular dome sheet that flattens during inhalation to enlarge the chest cavity."
+        }
+      ]
+    },
+    {
+      "id": "bio-stomata",
+      "shortTitle": "Stomata",
+      "title": "Opening & Closing of Stomata",
+      "svgPath": "assets/diagrams/stomata.svg",
+      "viewBox": "0 0 1297 769",
+      "labels": [
+        {
+          "id": "guard-cells-open",
+          "text": "Guard cells (swollen / turgid)",
+          "x": 265,
+          "y": 395,
+          "description": "Swell when water flows in, causing the stomatal pore to open."
+        },
+        {
+          "id": "stomatal-pore",
+          "text": "Stomatal pore",
+          "x": 335,
+          "y": 385,
+          "description": "Tiny leaf opening for exchange of CO2/O2 and loss of water vapour (transpiration)."
+        },
+        {
+          "id": "chloroplast",
+          "text": "Chloroplast",
+          "x": 187,
+          "y": 365,
+          "description": "Green plastid inside guard cells carrying out photosynthesis."
+        },
+        {
+          "id": "vacuole",
+          "text": "Vacuole",
+          "x": 240,
+          "y": 494,
+          "description": "Fills with water to create turgor pressure that opens the stoma."
+        },
+        {
+          "id": "nucleus",
+          "text": "Nucleus",
+          "x": 456,
+          "y": 370,
+          "description": "Control centre inside each guard cell."
+        },
+        {
+          "id": "closed-stoma",
+          "text": "Guard cells (shrunken / closed)",
+          "x": 962,
+          "y": 395,
+          "description": "Shrink when water moves out, closing the pore to conserve water."
+        }
+      ]
+    },
+    {
+      "id": "bio-excretory",
+      "shortTitle": "Excretory System",
+      "title": "Human Excretory System",
+      "svgPath": "assets/diagrams/excretory-system.svg",
+      "viewBox": "0 0 510 670",
+      "labels": [
+        {
+          "id": "kidney",
+          "text": "Kidney",
+          "x": 151,
+          "y": 203,
+          "description": "Pair of bean-shaped organs in the abdomen containing nephrons to filter urea from blood."
+        },
+        {
+          "id": "renal-vessels",
+          "text": "Renal artery / vein",
+          "x": 210,
+          "y": 202,
+          "description": "Renal artery brings blood with urea into the kidney; renal vein carries filtered blood out."
+        },
+        {
+          "id": "vena-cava",
+          "text": "Inferior vena cava",
+          "x": 246,
+          "y": 211,
+          "description": "Main vein returning filtered deoxygenated blood upward toward the heart."
+        },
+        {
+          "id": "aorta-abd",
+          "text": "Abdominal aorta",
+          "x": 266,
+          "y": 365,
+          "description": "Major artery supplying oxygenated blood down to kidneys and lower body."
+        },
+        {
+          "id": "ureter",
+          "text": "Ureter",
+          "x": 180,
+          "y": 390,
+          "description": "Long muscular tube connecting each kidney to the urinary bladder."
+        },
+        {
+          "id": "bladder",
+          "text": "Urinary bladder",
+          "x": 241,
+          "y": 592,
+          "description": "Muscular bag under nervous control that stores urine until urge to urinate."
+        },
+        {
+          "id": "urethra",
+          "text": "Urethra",
+          "x": 250,
+          "y": 640,
+          "description": "Short duct releasing urine out of the body."
+        }
+      ]
+    }
+  ],
+  "models3d": [
+    {
+      "id": "human-heart-3d",
+      "title": "Human Heart (3D Anatomy)",
+      "caption": "Rotate to inspect the 4 chambers, aortic arch, vena cava, pulmonary vessels, and coronary arteries.",
+      "src": "assets/models/human-heart.glb",
+      "legend": "Shows external atrial/ventricular walls, great vessels, and coronary supply.",
+      "credits": "BodyParts3D 4.0, © DBCLS (CC BY 4.0 International) via OrganUI heart-3d",
+      "fallbackSvg": "assets/diagrams/human-heart.svg"
+    }
+  ]
+}

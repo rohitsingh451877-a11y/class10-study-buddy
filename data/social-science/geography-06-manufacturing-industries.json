@@ -1,0 +1,581 @@
+{
+  "id": "geo-06",
+  "subject": "social-science",
+  "unit": "Geography (Contemporary India II)",
+  "chapterNumber": 6,
+  "title": "Manufacturing Industries",
+  "flashcards": [
+    {
+      "id": "geo-06-fc-01",
+      "type": "term-definition",
+      "topic": "Importance & Classification of Industries",
+      "front": "What is manufacturing, and why is the manufacturing sector considered the backbone of economic development?",
+      "back": "Production of goods in large quantities after processing raw materials into more valuable products.\nImportance: (1) Helps modernise agriculture and reduces heavy dependence on farm income by creating secondary/tertiary jobs; (2) Eradicates unemployment and poverty; (3) Exports expand trade and bring foreign exchange; (4) Countries transforming raw materials into higher-value finished goods are prosperous.",
+      "hint": "Modernises agriculture + jobs + foreign exchange"
+    },
+    {
+      "id": "geo-06-fc-02",
+      "type": "cause-effect",
+      "topic": "Importance & Classification of Industries",
+      "front": "How do Agriculture and Industry move hand in hand (NOT exclusive of each other)?",
+      "back": "Agro-industries boost agricultural productivity by supplying irrigation pumps, fertilisers, insecticides, pesticides, plastic/PVC pipes, machines, and tools—while agriculture supplies raw materials like cotton, jute, sugarcane, and food to industries.",
+      "hint": "Two-way dependence between farms and factories"
+    },
+    {
+      "id": "geo-06-fc-03",
+      "type": "term-definition",
+      "topic": "Importance & Classification of Industries",
+      "front": "Classify industries on the basis of:\n(a) Capital investment\n(b) Ownership\n(c) Bulk & weight of raw material/finished goods",
+      "back": "• Capital investment: Small-scale (max investment allowed on assets of a unit up to ₹1 crore) vs Large-scale.\n• Ownership: Public sector (BHEL, SAIL), Private sector (TISCO, Bajaj Auto), Joint sector (Oil India Ltd.), Cooperative sector (sugar industry in Maharashtra, coir in Kerala).\n• Bulk & weight: Heavy industries (iron & steel) vs Light industries (electrical goods).",
+      "hint": "Also Basic/Key vs Consumer industries"
+    },
+    {
+      "id": "geo-06-fc-04",
+      "type": "term-definition",
+      "topic": "Importance & Classification of Industries",
+      "front": "Differentiate between Basic (Key) industries and Consumer industries with examples.",
+      "back": "• Basic / Key industries: Supply their products as raw materials to manufacture other goods (e.g., iron and steel, copper smelting, aluminium smelting).\n• Consumer industries: Produce goods for direct use by consumers (e.g., sugar, toothpaste, paper, sewing machines, fans).",
+      "hint": "Raw material for other industries vs direct consumer use"
+    },
+    {
+      "id": "geo-06-fc-05",
+      "type": "cause-effect",
+      "topic": "Agro-Based Industries (Textiles, Sugar)",
+      "front": "Why is the Textile industry unique in the Indian economy?",
+      "back": "It occupies a unique position because it contributes significantly to industrial production, employment generation, and foreign exchange earnings, and is the ONLY industry in India that is self-reliant and complete in the value chain—from raw material to the highest value-added products.",
+      "hint": "Complete value chain from raw fibre to garment"
+    },
+    {
+      "id": "geo-06-fc-06",
+      "type": "date-event",
+      "topic": "Agro-Based Industries (Textiles, Sugar)",
+      "front": "When and where was the first successful cotton textile mill established in India, and why did the industry concentrate in Maharashtra and Gujarat?",
+      "back": "First successful textile mill: Mumbai in 1854.\nConcentrated in Maharashtra & Gujarat due to availability of raw cotton, market, transport including accessible port facilities, labour, and moist climate.",
+      "hint": "Mumbai, 1854"
+    },
+    {
+      "id": "geo-06-fc-07",
+      "type": "term-definition",
+      "topic": "Agro-Based Industries (Textiles, Sugar)",
+      "front": "Name the 5 CBSE map Cotton Textile Industry centres and their states.",
+      "back": "1. Mumbai (Maharashtra)\n2. Indore (Madhya Pradesh)\n3. Surat (Gujarat)\n4. Kanpur (Uttar Pradesh)\n5. Coimbatore (Tamil Nadu)",
+      "hint": "M-I-S-K-C"
+    },
+    {
+      "id": "geo-06-fc-08",
+      "type": "date-event",
+      "topic": "Agro-Based Industries (Textiles, Sugar)",
+      "front": "Where was India's first jute mill set up (1855), and why are most jute mills located along the Hugli river in West Bengal?",
+      "back": "First jute mill: Rishra (near Kolkata) in 1855.\nHugli basin factors: Proximity to jute-producing areas, inexpensive water transport, good network of railways/roadways/waterways, abundant water for processing raw jute, cheap labour from WB & adjoining states (Bihar, Odisha, UP), and Kolkata port/banking/insurance facilities.",
+      "hint": "India is the largest producer of raw jute & jute goods"
+    },
+    {
+      "id": "geo-06-fc-09",
+      "type": "cause-effect",
+      "topic": "Agro-Based Industries (Textiles, Sugar)",
+      "front": "Why is there a tendency for Sugar mills to shift and concentrate in southern and western states, especially Maharashtra?",
+      "back": "1. Cane produced here has a higher sucrose content.\n2. Cooler climate ensures a longer crushing season.\n3. Cooperatives are more successful in these states.",
+      "hint": "Higher sucrose + longer crushing season + cooperatives"
+    },
+    {
+      "id": "geo-06-fc-10",
+      "type": "term-definition",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "front": "Why is Iron and Steel called a 'basic' and 'heavy' industry? State the ratio of its three main raw materials.",
+      "back": "• Basic: All other industries (heavy, medium, light) depend on it for machinery.\n• Heavy: Both raw materials and finished goods are heavy and bulky, entailing heavy transportation costs.\n• Ratio: Iron ore : Coking coal : Limestone = approximately 4 : 2 : 1 (plus manganese to harden steel).",
+      "hint": "4 : 2 : 1"
+    },
+    {
+      "id": "geo-06-fc-11",
+      "type": "cause-effect",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "front": "Why does the Chotanagpur plateau region have the maximum concentration of iron and steel industries in India?",
+      "back": "Low cost of iron ore, high-grade raw materials in proximity, cheap labour, and vast growth potential in the home market.",
+      "hint": "Iron ore + coal + cheap labour nearby"
+    },
+    {
+      "id": "geo-06-fc-12",
+      "type": "term-definition",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "front": "List the 6 Iron and Steel Plants in the CBSE Class 10 map syllabus and their states.",
+      "back": "1. Durgapur (West Bengal)\n2. Bokaro (Jharkhand)\n3. Jamshedpur (Jharkhand)\n4. Bhilai (Chhattisgarh)\n5. Vijayanagar (Karnataka)\n6. Salem (Tamil Nadu)",
+      "hint": "D-B-J-B-V-S"
+    },
+    {
+      "id": "geo-06-fc-13",
+      "type": "term-definition",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "front": "Why is Aluminium Smelting the second most important metallurgical industry in India, and what two prime factors decide plant location?",
+      "back": "Aluminium is light, resistant to corrosion, a good conductor of heat, malleable, and becomes strong when mixed with other metals—used in aircraft, utensils, and wires (substitute for steel, copper, zinc, lead).\nTwo prime location factors: (1) Regular supply of electricity, and (2) Assured source of raw material (bauxite) at minimum cost.",
+      "hint": "4–6 tonnes bauxite → 2 tonnes alumina → 1 tonne aluminium"
+    },
+    {
+      "id": "geo-06-fc-14",
+      "type": "term-definition",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "front": "Differentiate between Inorganic and Organic chemical industries in India with examples.",
+      "back": "• Inorganic chemicals: Sulphuric acid (fertilisers, synthetic fibres, plastics, adhesives, paints, dyes), nitric acid, alkalies, soda ash (glass, soaps, detergents, paper), caustic soda — widely spread across the country.\n• Organic chemicals: Petrochemicals (synthetic fibres, synthetic rubber, plastics, dyestuffs, drugs/pharmaceuticals) — located near oil refineries or petrochemical plants.",
+      "hint": "Notice: chemical industry is its own largest consumer!"
+    },
+    {
+      "id": "geo-06-fc-15",
+      "type": "term-definition",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "front": "What are the main nutrients in the Fertiliser industry, and which single nutrient does India import entirely?",
+      "back": "Focuses on nitrogenous fertilisers (mainly urea), phosphatic fertilisers, ammonium phosphate (DAP), and complex fertilisers (N-P-K).\nIndia has NO reserves of commercially usable potash/potassium compounds in any form, so Potash (K) is entirely imported.",
+      "hint": "N-P-K: K (Potash) is 100% imported"
+    },
+    {
+      "id": "geo-06-fc-16",
+      "type": "date-event",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "front": "When and where was India's first Cement plant set up, and what bulky raw materials does cement require?",
+      "back": "First cement plant: Chennai in 1904.\nRequires bulky and heavy raw materials like limestone, silica, and gypsum (plus coal, electric power, and rail transport).",
+      "hint": "Chennai, 1904"
+    },
+    {
+      "id": "geo-06-fc-17",
+      "type": "term-definition",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "front": "Name the 8 Software Technology Parks in the CBSE Class 10 map syllabus and their states.",
+      "back": "Noida (UP), Gandhinagar (Gujarat), Mumbai (Maharashtra), Pune (Maharashtra), Hyderabad (Telangana), Bengaluru (Karnataka — electronic capital of India), Chennai (Tamil Nadu), and Thiruvananthapuram (Kerala).",
+      "hint": "Major IT & electronics centres"
+    },
+    {
+      "id": "geo-06-fc-18",
+      "type": "term-definition",
+      "topic": "Industrial Pollution & Environmental Control",
+      "front": "Name the four types of pollution caused by industries with one cause/effect each.",
+      "back": "1. Air pollution: High proportion of undesirable gases (SO₂, CO) and particulate matter (dust, sprays, mist, smoke) from chemical/paper factories, brick kilns, refineries, smelting plants.\n2. Water pollution: Organic & inorganic industrial wastes/effluents (dyes, detergents, acids, heavy metals like lead/mercury, plastics) discharged into rivers by paper, pulp, chemical, textile, dyeing, tanneries.\n3. Thermal pollution: Hot water from factories and thermal plants drained into rivers/ponds before cooling, harming aquatic life.\n4. Noise pollution: Industrial/construction machinery, generators, saws, pneumatic drills causing hearing impairment, increased heart rate, and blood pressure.",
+      "hint": "Air, Water, Thermal, Noise"
+    },
+    {
+      "id": "geo-06-fc-19",
+      "type": "term-definition",
+      "topic": "Industrial Pollution & Environmental Control",
+      "front": "List the three phases of treating industrial effluents before releasing them into rivers.",
+      "back": "1. Primary treatment (mechanical means): Screening, grinding, flocculation, and sedimentation.\n2. Secondary treatment: Biological process.\n3. Tertiary treatment: Biological, chemical, and physical processes (involves recycling of wastewater).",
+      "hint": "Mechanical → Biological → Combined/recycling"
+    },
+    {
+      "id": "geo-06-fc-20",
+      "type": "term-definition",
+      "topic": "Industrial Pollution & Environmental Control",
+      "front": "How can industrial air and noise pollution be reduced?",
+      "back": "• Air pollution: Fitting smoke stacks with electrostatic precipitators, fabric filters, scrubbers, and inertial separators; using oil or gas instead of coal in factories.\n• Noise pollution: Fitting generators with silencers, redesigning machinery for energy efficiency and quieter operation, using noise-absorbing materials and earplugs.",
+      "hint": "Electrostatic precipitators + oil/gas + silencers"
+    },
+    {
+      "id": "geo-06-fc-21",
+      "type": "term-definition",
+      "topic": "Industrial Pollution & Environmental Control",
+      "front": "How has NTPC (ISO 14001 certified for EMS) demonstrated proactive environmental conservation?",
+      "back": "1. Optimum utilisation of equipment adopting latest techniques and upgrading existing equipment.\n2. Minimising waste generation by maximising ash utilisation.\n3. Providing green belts for ecological balance.\n4. Ash pond management, ash water recycling system, and liquid waste management.\n5. Ecological monitoring, reviews, and online database management for all power stations.",
+      "hint": "NTPC = National Thermal Power Corporation (ISO 14001)"
+    },
+    {
+      "id": "geo-06-fc-22",
+      "type": "cause-effect",
+      "topic": "Importance & Classification of Industries",
+      "front": "Define 'Agglomeration Economies'.",
+      "back": "Many industries tend to come together to make use of the advantages offered by urban centres—such as banking, insurance, transport, labour, consultants, and financial advice—creating strong urban-industrial clusters.",
+      "hint": "Why industries cluster around cities"
+    },
+    {
+      "id": "geo-06-fc-23",
+      "type": "cause-effect",
+      "topic": "Agro-Based Industries (Textiles, Sugar)",
+      "front": "In the cotton textile industry, why is weaving decentralised while spinning is centralised in Maharashtra, Gujarat, and Tamil Nadu?",
+      "back": "Spinning produces yarn centrally in big mills, whereas weaving is highly decentralised (handloom, powerloom, mills) to incorporate traditional skills and designs of weaving in cotton, silk, zari, and embroidery across India.",
+      "hint": "Traditional local skills & designs"
+    },
+    {
+      "id": "geo-06-fc-24",
+      "type": "term-definition",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "front": "Where are the major Aluminium smelting plants located in India?",
+      "back": "8 aluminium smelting plants located in Odisha (NALCO), West Bengal, Kerala, Uttar Pradesh, Chhattisgarh, Maharashtra, and Tamil Nadu.",
+      "hint": "Odisha, WB, Kerala, UP, Chhattisgarh, Maharashtra, TN"
+    },
+    {
+      "id": "geo-06-fc-25",
+      "type": "cause-effect",
+      "topic": "Industrial Pollution & Environmental Control",
+      "front": "How much freshwater can be polluted by every litre of untreated wastewater discharged by industry (per NCERT)?",
+      "back": "Every litre of waste water discharged by our industry pollutes eight times the quantity of freshwater.",
+      "hint": "1 : 8 ratio"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "geo-06-q-01",
+      "topic": "Importance & Classification of Industries",
+      "questionType": "mcq",
+      "question": "Which type of industry is owned and operated by the producers or suppliers of raw materials, workers, or both (such as the sugar industry in Maharashtra and coir industry in Kerala)?",
+      "options": [
+        "Public sector industry",
+        "Joint sector industry",
+        "Cooperative sector industry",
+        "Private sector industry"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cooperative sector industries are owned and operated by raw-material producers/suppliers, workers, or both, pooling resources and sharing profits/losses proportionately."
+    },
+    {
+      "id": "geo-06-q-02",
+      "topic": "Agro-Based Industries (Textiles, Sugar)",
+      "questionType": "mcq",
+      "question": "Which Indian industry is the ONLY one that is self-reliant and complete in the value chain, from raw material to the highest value-added products?",
+      "options": [
+        "Aluminium smelting",
+        "Textile industry",
+        "Fertiliser industry",
+        "Cement industry"
+      ],
+      "correctIndex": 1,
+      "explanation": "The textile industry is complete in the value chain: fibre production → spinning → weaving/knitting → dyeing/finishing → garments."
+    },
+    {
+      "id": "geo-06-q-03",
+      "topic": "Agro-Based Industries (Textiles, Sugar)",
+      "questionType": "cause-effect",
+      "question": "Why are sugar mills increasingly shifting toward southern and western states like Maharashtra?",
+      "options": [
+        "Sugarcane there has higher sucrose content, cooler climate gives a longer crushing season, and cooperatives are more successful",
+        "Northern states banned sugarcane farming",
+        "Maharashtra has zero electricity costs",
+        "Southern sugar mills do not require water"
+      ],
+      "correctIndex": 0,
+      "explanation": "Higher sucrose content in cane, a cooler climate enabling a longer crushing season, and well-run cooperatives explain the shift toward Maharashtra and southern states."
+    },
+    {
+      "id": "geo-06-q-04",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "questionType": "mcq",
+      "question": "In steel manufacturing, iron ore, coking coal, and limestone are required approximately in the ratio of:",
+      "options": [
+        "2 : 4 : 1",
+        "4 : 2 : 1",
+        "1 : 2 : 4",
+        "3 : 2 : 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Iron ore, coking coal, and limestone are required roughly in the ratio of 4 : 2 : 1 (with some manganese added to harden steel)."
+    },
+    {
+      "id": "geo-06-q-05",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "questionType": "map-based",
+      "question": "Which pair correctly matches a CBSE map Iron & Steel plant with its state?",
+      "options": [
+        "Bhilai – Jharkhand",
+        "Salem – Tamil Nadu",
+        "Durgapur – Odisha",
+        "Vijayanagar – Chhattisgarh"
+      ],
+      "correctIndex": 1,
+      "explanation": "Salem is in Tamil Nadu. (Bhilai = Chhattisgarh, Durgapur = West Bengal, Vijayanagar = Karnataka, Bokaro & Jamshedpur = Jharkhand.)"
+    },
+    {
+      "id": "geo-06-q-06",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "questionType": "mcq",
+      "question": "India has to import 100% of which fertiliser nutrient because the country lacks any reserves of commercially usable compounds of it?",
+      "options": [
+        "Nitrogen",
+        "Phosphate",
+        "Potash",
+        "Sulphur"
+      ],
+      "correctIndex": 2,
+      "explanation": "India does not have any reserves of commercially usable potash or potassium compounds in any form, so potash is entirely imported."
+    },
+    {
+      "id": "geo-06-q-07",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "questionType": "map-based",
+      "question": "Which city is known as the 'electronic capital of India' and is included in the CBSE Software Technology Parks map list?",
+      "options": [
+        "Gandhinagar",
+        "Noida",
+        "Bengaluru",
+        "Indore"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bengaluru (Karnataka) has emerged as the electronic capital of India and is one of the 8 CBSE Software Technology Parks."
+    },
+    {
+      "id": "geo-06-q-08",
+      "topic": "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+      "questionType": "map-based",
+      "question": "Which group contains ONLY CBSE map centres for the Cotton Textile Industry?",
+      "options": [
+        "Mumbai, Indore, Surat, Kanpur, Coimbatore",
+        "Jamshedpur, Bokaro, Bhilai, Salem",
+        "Noida, Pune, Hyderabad, Chennai",
+        "Raniganj, Talcher, Neyveli, Singrauli"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mumbai, Indore, Surat, Kanpur, and Coimbatore are the five Cotton Textile Industry map items."
+    },
+    {
+      "id": "geo-06-q-09",
+      "topic": "Industrial Pollution & Environmental Control",
+      "questionType": "mcq",
+      "question": "During treatment of industrial effluents, what does 'primary treatment' involve?",
+      "options": [
+        "Biological decomposition by microbes",
+        "Mechanical processes such as screening, grinding, flocculation, and sedimentation",
+        "Recycling wastewater chemically",
+        "Adding hot water from cooling towers"
+      ],
+      "correctIndex": 1,
+      "explanation": "Primary treatment uses mechanical means (screening, grinding, flocculation, sedimentation); secondary is biological; tertiary combines biological, chemical, and physical recycling."
+    },
+    {
+      "id": "geo-06-q-10",
+      "topic": "Industrial Pollution & Environmental Control",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Particulate matter in factory smoke can be reduced by fitting smoke stacks with electrostatic precipitators, fabric filters, and scrubbers.\nReason (R): These devices trap dust and fine solid/liquid particles before emissions escape into the air.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Electrostatic precipitators, fabric filters, scrubbers, and inertial separators capture airborne particulate matter in factory smoke stacks."
+    }
+  ],
+  "mapPoints": [
+    {
+      "id": "geo-06-map-ct-mumbai",
+      "name": "Mumbai",
+      "category": "cotton",
+      "categoryLabel": "Cotton Textile",
+      "x": 167.5,
+      "y": 630.5,
+      "radius": 32,
+      "state": "Maharashtra",
+      "prompt": "Tap Mumbai (Cotton Textile hub on the western coast).",
+      "explanation": "Mumbai, Maharashtra — Site of India's first successful cotton textile mill (1854)."
+    },
+    {
+      "id": "geo-06-map-ct-indore",
+      "name": "Indore",
+      "category": "cotton",
+      "categoryLabel": "Cotton Textile",
+      "x": 221.9,
+      "y": 535.9,
+      "radius": 32,
+      "state": "Madhya Pradesh",
+      "prompt": "Tap Indore (Cotton Textile centre in Madhya Pradesh).",
+      "explanation": "Indore, Madhya Pradesh — Major cotton textile centre."
+    },
+    {
+      "id": "geo-06-map-ct-surat",
+      "name": "Surat",
+      "category": "cotton",
+      "categoryLabel": "Cotton Textile",
+      "x": 161.7,
+      "y": 575.1,
+      "radius": 32,
+      "state": "Gujarat",
+      "prompt": "Tap Surat (Cotton Textile centre in Gujarat).",
+      "explanation": "Surat, Gujarat — Major textile hub."
+    },
+    {
+      "id": "geo-06-map-ct-kanpur",
+      "name": "Kanpur",
+      "category": "cotton",
+      "categoryLabel": "Cotton Textile",
+      "x": 315.4,
+      "y": 440.4,
+      "radius": 32,
+      "state": "Uttar Pradesh",
+      "prompt": "Tap Kanpur (Cotton Textile centre in Uttar Pradesh).",
+      "explanation": "Kanpur, Uttar Pradesh — Major northern cotton textile hub."
+    },
+    {
+      "id": "geo-06-map-ct-coimbatore",
+      "name": "Coimbatore",
+      "category": "cotton",
+      "categoryLabel": "Cotton Textile",
+      "x": 258.3,
+      "y": 840.6,
+      "radius": 32,
+      "state": "Tamil Nadu",
+      "prompt": "Tap Coimbatore (Cotton Textile centre in Tamil Nadu).",
+      "explanation": "Coimbatore, Tamil Nadu — Major southern cotton textile centre."
+    },
+    {
+      "id": "geo-06-map-is-durgapur",
+      "name": "Durgapur",
+      "category": "steel",
+      "categoryLabel": "Iron & Steel Plant",
+      "x": 465.6,
+      "y": 509.8,
+      "radius": 32,
+      "state": "West Bengal",
+      "prompt": "Tap the Durgapur Iron & Steel Plant in West Bengal.",
+      "explanation": "Durgapur Steel Plant, West Bengal."
+    },
+    {
+      "id": "geo-06-map-is-bokaro",
+      "name": "Bokaro",
+      "category": "steel",
+      "categoryLabel": "Iron & Steel Plant",
+      "x": 440.9,
+      "y": 507.6,
+      "radius": 32,
+      "state": "Jharkhand",
+      "prompt": "Tap the Bokaro Iron & Steel Plant in Jharkhand.",
+      "explanation": "Bokaro Steel Plant, Jharkhand."
+    },
+    {
+      "id": "geo-06-map-is-jamshedpur",
+      "name": "Jamshedpur",
+      "category": "steel",
+      "categoryLabel": "Iron & Steel Plant",
+      "x": 440.7,
+      "y": 529.2,
+      "radius": 32,
+      "state": "Jharkhand",
+      "prompt": "Tap the Jamshedpur (TISCO) Iron & Steel Plant in Jharkhand.",
+      "explanation": "Jamshedpur, Jharkhand — India's pioneering integrated steel city."
+    },
+    {
+      "id": "geo-06-map-is-bhilai",
+      "name": "Bhilai",
+      "category": "steel",
+      "categoryLabel": "Iron & Steel Plant",
+      "x": 338.2,
+      "y": 574.0,
+      "radius": 32,
+      "state": "Chhattisgarh",
+      "prompt": "Tap the Bhilai Iron & Steel Plant in Chhattisgarh.",
+      "explanation": "Bhilai Steel Plant, Chhattisgarh."
+    },
+    {
+      "id": "geo-06-map-is-vijayanagar",
+      "name": "Vijayanagar",
+      "category": "steel",
+      "categoryLabel": "Iron & Steel Plant",
+      "x": 248.1,
+      "y": 732.3,
+      "radius": 32,
+      "state": "Karnataka",
+      "prompt": "Tap the Vijayanagar Iron & Steel Plant in Karnataka.",
+      "explanation": "Vijayanagar (Toranagallu, Ballari), Karnataka."
+    },
+    {
+      "id": "geo-06-map-is-salem",
+      "name": "Salem",
+      "category": "steel",
+      "categoryLabel": "Iron & Steel Plant",
+      "x": 279.0,
+      "y": 822.5,
+      "radius": 32,
+      "state": "Tamil Nadu",
+      "prompt": "Tap the Salem Iron & Steel Plant in Tamil Nadu.",
+      "explanation": "Salem Steel Plant, Tamil Nadu."
+    },
+    {
+      "id": "geo-06-map-it-noida",
+      "name": "Noida",
+      "category": "it-park",
+      "categoryLabel": "Software Tech Park",
+      "x": 248.2,
+      "y": 385.1,
+      "radius": 32,
+      "state": "Uttar Pradesh",
+      "prompt": "Tap Noida Software Technology Park near Delhi.",
+      "explanation": "Noida (NCR), Uttar Pradesh."
+    },
+    {
+      "id": "geo-06-map-it-gandhinagar",
+      "name": "Gandhinagar",
+      "category": "it-park",
+      "categoryLabel": "Software Tech Park",
+      "x": 153.0,
+      "y": 520.6,
+      "radius": 32,
+      "state": "Gujarat",
+      "prompt": "Tap Gandhinagar Software Technology Park in Gujarat.",
+      "explanation": "Gandhinagar, Gujarat."
+    },
+    {
+      "id": "geo-06-map-it-mumbai",
+      "name": "Mumbai (IT Park)",
+      "category": "it-park",
+      "categoryLabel": "Software Tech Park",
+      "x": 167.5,
+      "y": 630.5,
+      "radius": 32,
+      "state": "Maharashtra",
+      "prompt": "Tap Mumbai Software Technology Park.",
+      "explanation": "Mumbai, Maharashtra."
+    },
+    {
+      "id": "geo-06-map-it-pune",
+      "name": "Pune",
+      "category": "it-park",
+      "categoryLabel": "Software Tech Park",
+      "x": 188.2,
+      "y": 645.6,
+      "radius": 32,
+      "state": "Maharashtra",
+      "prompt": "Tap Pune Software Technology Park southeast of Mumbai.",
+      "explanation": "Pune, Maharashtra."
+    },
+    {
+      "id": "geo-06-map-it-hyderabad",
+      "name": "Hyderabad",
+      "category": "it-park",
+      "categoryLabel": "Software Tech Park",
+      "x": 281.1,
+      "y": 674.0,
+      "radius": 32,
+      "state": "Telangana",
+      "prompt": "Tap Hyderabad Software Technology Park in Telangana.",
+      "explanation": "Hyderabad, Telangana."
+    },
+    {
+      "id": "geo-06-map-it-bengaluru",
+      "name": "Bengaluru",
+      "category": "it-park",
+      "categoryLabel": "Software Tech Park",
+      "x": 267.7,
+      "y": 789.3,
+      "radius": 32,
+      "state": "Karnataka",
+      "prompt": "Tap Bengaluru ('electronic capital of India') in Karnataka.",
+      "explanation": "Bengaluru, Karnataka — Electronic capital of India."
+    },
+    {
+      "id": "geo-06-map-it-chennai",
+      "name": "Chennai",
+      "category": "it-park",
+      "categoryLabel": "Software Tech Park",
+      "x": 317.0,
+      "y": 783.1,
+      "radius": 32,
+      "state": "Tamil Nadu",
+      "prompt": "Tap Chennai Software Technology Park on the Tamil Nadu coast.",
+      "explanation": "Chennai, Tamil Nadu."
+    },
+    {
+      "id": "geo-06-map-it-trivandrum",
+      "name": "Thiruvananthapuram",
+      "category": "it-park",
+      "categoryLabel": "Software Tech Park",
+      "x": 260.8,
+      "y": 905.7,
+      "radius": 32,
+      "state": "Kerala",
+      "prompt": "Tap Thiruvananthapuram Software Technology Park near the southern tip in Kerala.",
+      "explanation": "Thiruvananthapuram, Kerala."
+    }
+  ]
+}

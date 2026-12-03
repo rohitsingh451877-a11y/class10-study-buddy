@@ -1,0 +1,351 @@
+{
+  "id": "chem-03",
+  "subject": "chemistry",
+  "unit": "Unit I: Chemical Substances - Nature and Behaviour",
+  "chapterNumber": 3,
+  "title": "Metals and Non-metals",
+  "flashcards": [
+    {
+      "id": "chem-03-fc-01",
+      "type": "term-definition",
+      "topic": "Physical Properties of Metals & Non-metals",
+      "front": "Name the metal and non-metal that are liquid at room temperature.",
+      "back": "Liquid metal: Mercury (Hg)\nLiquid non-metal: Bromine (Br)",
+      "hint": "One is used in thermometers"
+    },
+    {
+      "id": "chem-03-fc-02",
+      "type": "term-definition",
+      "topic": "Physical Properties of Metals & Non-metals",
+      "front": "Which two metals have melting points so low that they melt if kept on your palm?",
+      "back": "Gallium (Ga) and Caesium (Cs).",
+      "hint": "Exceptions to metals having high melting points"
+    },
+    {
+      "id": "chem-03-fc-03",
+      "type": "term-definition",
+      "topic": "Physical Properties of Metals & Non-metals",
+      "front": "Give NCERT exceptions for non-metals showing:\n(a) Lustre\n(b) Electrical conductivity\n(c) Extreme hardness",
+      "back": "(a) Lustre: Iodine\n(b) Electrical conductivity: Graphite (allotrope of carbon)\n(c) Hardest natural substance: Diamond (allotrope of carbon)",
+      "hint": "Two of them are carbon allotropes"
+    },
+    {
+      "id": "chem-03-fc-04",
+      "type": "term-definition",
+      "topic": "Physical Properties of Metals & Non-metals",
+      "front": "Which three alkali metals are so soft that they can be cut with a knife?",
+      "back": "Lithium (Li), Sodium (Na), and Potassium (K). They also have low densities and low melting points.",
+      "hint": "Group 1 alkali metals"
+    },
+    {
+      "id": "chem-03-fc-05",
+      "type": "term-definition",
+      "topic": "Physical Properties of Metals & Non-metals",
+      "front": "Define malleability and ductility. Which metal is the most malleable and ductile?",
+      "back": "Malleability: Ability of metals to be beaten into thin sheets.\nDuctility: Ability of metals to be drawn into thin wires.\nGold (Au) is the most malleable and ductile metal (1 g can be drawn into a ~2 km wire).",
+      "hint": "Used for foil and thin wires"
+    },
+    {
+      "id": "chem-03-fc-06",
+      "type": "term-definition",
+      "topic": "Chemical Properties & Reactivity Series",
+      "front": "What are amphoteric oxides? Give two examples with equations for Al₂O₃.",
+      "back": "Metal oxides that react with BOTH acids and bases to produce salts and water (e.g., Al₂O₃ and ZnO).\n• Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O\n• Al₂O₃ + 2NaOH → 2NaAlO₂ (Sodium aluminate) + H₂O",
+      "hint": "Ampho = both"
+    },
+    {
+      "id": "chem-03-fc-07",
+      "type": "cause-effect",
+      "topic": "Chemical Properties & Reactivity Series",
+      "front": "Why are sodium and potassium kept immersed in kerosene oil?",
+      "back": "They react so vigorously with oxygen and moisture in air that they catch fire if kept in the open. Kerosene prevents contact with air and water.",
+      "hint": "Extremely reactive metals"
+    },
+    {
+      "id": "chem-03-fc-08",
+      "type": "reaction-equation",
+      "topic": "Chemical Properties & Reactivity Series",
+      "front": "Compare how Na/K, Ca, Mg, and Fe react with water.",
+      "back": "• Na / K: React violently with cold water; evolved H₂ immediately catches fire.\n• Ca: Reacts less violently with cold water; bubbles of H₂ stick to Ca so it starts floating.\n• Mg: Does not react with cold water; reacts with hot water and floats.\n• Al, Fe, Zn: React only with steam to form metal oxide + H₂.",
+      "hint": "Cold water → hot water → steam"
+    },
+    {
+      "id": "chem-03-fc-09",
+      "type": "cause-effect",
+      "topic": "Chemical Properties & Reactivity Series",
+      "front": "Why is hydrogen gas generally NOT evolved when metals react with nitric acid (HNO₃)? Which two metals are exceptions?",
+      "back": "HNO₃ is a strong oxidising agent: it oxidises the H₂ produced to water and itself gets reduced to nitrogen oxides (N₂O, NO, NO₂).\nExceptions: Magnesium (Mg) and Manganese (Mn) react with very dilute HNO₃ to evolve H₂ gas.",
+      "hint": "Look for the two 'M' metals"
+    },
+    {
+      "id": "chem-03-fc-10",
+      "type": "term-definition",
+      "topic": "Chemical Properties & Reactivity Series",
+      "front": "What is Aqua Regia? What is its composition and special property?",
+      "back": "A freshly prepared mixture of concentrated hydrochloric acid (HCl) and concentrated nitric acid (HNO₃) in the ratio 3 : 1.\nIt is highly corrosive and can dissolve noble metals like gold and platinum.",
+      "hint": "Royal water — 3 parts HCl to 1 part HNO₃"
+    },
+    {
+      "id": "chem-03-fc-11",
+      "type": "term-definition",
+      "topic": "Chemical Properties & Reactivity Series",
+      "front": "Recall the NCERT Reactivity Series from most reactive to least reactive.",
+      "back": "K > Na > Ca > Mg > Al > Zn > Fe > Pb > [H] > Cu > Hg > Ag > Au",
+      "hint": "Potassium at top, Gold at bottom"
+    },
+    {
+      "id": "chem-03-fc-12",
+      "type": "term-definition",
+      "topic": "Ionic Bond Formation & Properties",
+      "front": "How is an ionic (electrovalent) compound like NaCl or MgCl₂ formed?",
+      "back": "By complete transfer of valence electrons from a metal atom (forming a positive cation, e.g., Na⁺, Mg²⁺) to a non-metal atom (forming a negative anion, e.g., Cl⁻), held together by strong electrostatic attraction.",
+      "hint": "Metal loses electrons, non-metal gains electrons"
+    },
+    {
+      "id": "chem-03-fc-13",
+      "type": "cause-effect",
+      "topic": "Ionic Bond Formation & Properties",
+      "front": "Why do ionic compounds have high melting and boiling points?",
+      "back": "A large amount of energy is required to overcome the strong inter-ionic electrostatic forces of attraction between oppositely charged ions.",
+      "hint": "Strong attraction between + and − ions"
+    },
+    {
+      "id": "chem-03-fc-14",
+      "type": "cause-effect",
+      "topic": "Ionic Bond Formation & Properties",
+      "front": "Why do ionic compounds conduct electricity in molten state or aqueous solution, but NOT in the solid state?",
+      "back": "In the solid state, ions are locked in a rigid crystal structure and cannot move. In molten state or water, heat/water overcomes the electrostatic forces, freeing the ions to move and conduct current.",
+      "hint": "Free-moving ions are required for conduction"
+    },
+    {
+      "id": "chem-03-fc-15",
+      "type": "term-definition",
+      "topic": "Extraction of Metals (Metallurgy)",
+      "front": "Differentiate between Minerals, Ores, and Gangue.",
+      "back": "• Minerals: Elements or compounds occurring naturally in the Earth's crust.\n• Ores: Minerals from which a metal can be profitably extracted.\n• Gangue: Impurities (soil, sand, etc.) mined along with an ore.",
+      "hint": "All ores are minerals, but not all minerals are ores"
+    },
+    {
+      "id": "chem-03-fc-16",
+      "type": "term-definition",
+      "topic": "Extraction of Metals (Metallurgy)",
+      "front": "Differentiate between Roasting and Calcination with equations for zinc ores.",
+      "back": "• Roasting: Heating sulphide ores strongly in excess air:\n2ZnS(s) + 3O₂(g) —(Heat)→ 2ZnO(s) + 2SO₂(g)\n• Calcination: Heating carbonate ores strongly in limited/absence of air:\nZnCO₃(s) —(Heat)→ ZnO(s) + CO₂(g)",
+      "hint": "S = Sulphide = Roasting; C = Carbonate = Calcination"
+    },
+    {
+      "id": "chem-03-fc-17",
+      "type": "reaction-equation",
+      "topic": "Extraction of Metals (Metallurgy)",
+      "front": "How is mercury extracted from its sulphide ore, cinnabar (HgS)?",
+      "back": "1. Roasting: 2HgS(s) + 3O₂(g) —(Heat)→ 2HgO(s) + 2SO₂(g)\n2. Thermal reduction: 2HgO(s) —(Heat)→ 2Hg(l) + O₂(g)\nLow-reactivity metals can be reduced from oxides by heating alone.",
+      "hint": "Cinnabar is HgS"
+    },
+    {
+      "id": "chem-03-fc-18",
+      "type": "reaction-equation",
+      "topic": "Extraction of Metals (Metallurgy)",
+      "front": "What is the Thermit reaction? Write its equation and one major use.",
+      "back": "Fe₂O₃(s) + 2Al(s) → 2Fe(l) + Al₂O₃(s) + Heat\nAluminium reduces iron(III) oxide in a highly exothermic reaction producing molten iron. Used to join railway tracks or cracked machine parts.",
+      "hint": "Uses Al powder and Fe₂O₃"
+    },
+    {
+      "id": "chem-03-fc-19",
+      "type": "cause-effect",
+      "topic": "Extraction of Metals (Metallurgy)",
+      "front": "Why cannot sodium, magnesium, calcium, or aluminium be obtained by reducing their oxides with carbon?",
+      "back": "These highly reactive metals have a greater affinity for oxygen than carbon does, so carbon cannot remove oxygen from their oxides. They are extracted by electrolytic reduction of their molten salts/oxides.",
+      "hint": "Oxygen prefers Na/Mg/Al over carbon"
+    },
+    {
+      "id": "chem-03-fc-20",
+      "type": "term-definition",
+      "topic": "Extraction of Metals (Metallurgy)",
+      "front": "In the electrolytic refining of copper, what are the anode, cathode, electrolyte, and anode mud?",
+      "back": "• Anode: Impure copper block\n• Cathode: Thin strip of pure copper\n• Electrolyte: Acidified copper sulphate solution (CuSO₄)\n• Anode mud: Insoluble impurities that settle below the anode.",
+      "hint": "Pure copper deposits on the cathode"
+    },
+    {
+      "id": "chem-03-fc-21",
+      "type": "cause-effect",
+      "topic": "Corrosion & Prevention",
+      "front": "What is the chemical composition of:\n(a) Black coating on silver\n(b) Green coating on copper",
+      "back": "(a) Silver sulphide (Ag₂S) — formed by reaction with sulphur/H₂S in air.\n(b) Basic copper carbonate [CuCO₃·Cu(OH)₂] — formed by reaction with moist CO₂ in air.",
+      "hint": "Both are examples of corrosion"
+    },
+    {
+      "id": "chem-03-fc-22",
+      "type": "cause-effect",
+      "topic": "Corrosion & Prevention",
+      "front": "What two conditions are strictly necessary for the rusting of iron? How does the NCERT 3-test-tube activity prove this?",
+      "back": "Both air (oxygen) AND water (moisture) are necessary.\n• Tube A (air + water): Nail rusts\n• Tube B (boiled water + oil layer, no air): No rust\n• Tube C (anhydrous CaCl₂ + dry air, no moisture): No rust",
+      "hint": "Anhydrous CaCl₂ absorbs moisture"
+    },
+    {
+      "id": "chem-03-fc-23",
+      "type": "term-definition",
+      "topic": "Corrosion & Prevention",
+      "front": "What is galvanisation, and why does it protect iron even if the zinc coating gets scratched?",
+      "back": "Coating steel and iron with a thin layer of zinc. Even if scratched, zinc is more reactive than iron and corrodes first, protecting the iron.",
+      "hint": "Zinc coating on iron"
+    },
+    {
+      "id": "chem-03-fc-24",
+      "type": "term-definition",
+      "topic": "Corrosion & Prevention",
+      "front": "What is an alloy? Give the composition of Brass, Bronze, Solder, and Amalgam.",
+      "back": "An alloy is a homogeneous mixture of two or more metals, or a metal and a non-metal.\n• Brass: Copper + Zinc (Cu + Zn)\n• Bronze: Copper + Tin (Cu + Sn)\n• Solder: Lead + Tin (Pb + Sn)\n• Amalgam: An alloy containing Mercury (Hg)",
+      "hint": "Solder has a low melting point for welding electrical wires"
+    },
+    {
+      "id": "chem-03-fc-25",
+      "type": "cause-effect",
+      "topic": "Corrosion & Prevention",
+      "front": "Why is pure (24 carat) gold NOT used for making jewellery in India? What is used instead?",
+      "back": "24 carat gold is very soft and bends easily. It is alloyed with silver or copper to make it harder—typically 22 carat gold (22 parts pure gold + 2 parts Cu or Ag).",
+      "hint": "22 parts gold + 2 parts Cu/Ag"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "chem-03-q-01",
+      "topic": "Physical Properties of Metals & Non-metals",
+      "questionType": "mcq",
+      "question": "Which pair correctly matches a lustrous non-metal and a metal that melts on the palm of your hand?",
+      "options": [
+        "Bromine and Sodium",
+        "Iodine and Gallium",
+        "Carbon and Mercury",
+        "Sulphur and Caesium"
+      ],
+      "correctIndex": 1,
+      "explanation": "Iodine is a lustrous non-metal, and Gallium (along with Caesium) has a very low melting point (~30 °C) and melts on the palm."
+    },
+    {
+      "id": "chem-03-q-02",
+      "topic": "Chemical Properties & Reactivity Series",
+      "questionType": "mcq",
+      "question": "Which pair of oxides is amphoteric (reacts with both acids and bases to form salt and water)?",
+      "options": [
+        "Na₂O and K₂O",
+        "CuO and Fe₂O₃",
+        "Al₂O₃ and ZnO",
+        "CO₂ and SO₂"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aluminium oxide (Al₂O₃) and Zinc oxide (ZnO) are amphoteric oxides showing both acidic and basic behaviour."
+    },
+    {
+      "id": "chem-03-q-03",
+      "topic": "Chemical Properties & Reactivity Series",
+      "questionType": "mcq",
+      "question": "When calcium metal is dropped into cold water, it starts floating after some time because:",
+      "options": [
+        "Calcium is lighter than water",
+        "Bubbles of hydrogen gas formed stick to the surface of calcium",
+        "Calcium reacts with oxygen in water to form a floating oxide film",
+        "The reaction is endothermic and freezes water around it"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ca(s) + 2H₂O(l) → Ca(OH)₂(aq) + H₂(g). The reaction is less violent than Na/K, and H₂ bubbles stick to the metal surface, making it float."
+    },
+    {
+      "id": "chem-03-q-04",
+      "topic": "Chemical Properties & Reactivity Series",
+      "questionType": "mcq",
+      "question": "Generally, metals do not liberate hydrogen gas with dilute HNO₃. Which two metals DO evolve hydrogen gas with very dilute HNO₃?",
+      "options": [
+        "Copper and Silver",
+        "Iron and Zinc",
+        "Magnesium and Manganese",
+        "Sodium and Potassium"
+      ],
+      "correctIndex": 2,
+      "explanation": "Magnesium (Mg) and Manganese (Mn) react with very dilute HNO₃ to evolve H₂ gas; with other metals, HNO₃ oxidises H₂ to water."
+    },
+    {
+      "id": "chem-03-q-05",
+      "topic": "Ionic Bond Formation & Properties",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Solid sodium chloride does not conduct electricity.\nReason (R): In the solid state, Na⁺ and Cl⁻ ions are held in fixed positions by strong electrostatic forces and cannot move freely.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Conduction requires mobile charge carriers. In solid NaCl, ions cannot move; in molten or aqueous form, ions move freely and conduct electricity."
+    },
+    {
+      "id": "chem-03-q-06",
+      "topic": "Extraction of Metals (Metallurgy)",
+      "questionType": "differentiate",
+      "question": "To convert zinc carbonate (ZnCO₃) ore into zinc oxide (ZnO), which process and condition is used?",
+      "options": [
+        "Roasting in excess air",
+        "Calcination in limited or absence of air",
+        "Electrolytic reduction in aqueous solution",
+        "Heating with aluminium powder"
+      ],
+      "correctIndex": 1,
+      "explanation": "Carbonate ores like ZnCO₃ are heated strongly in limited air (calcination) to decompose into metal oxide and CO₂."
+    },
+    {
+      "id": "chem-03-q-07",
+      "topic": "Extraction of Metals (Metallurgy)",
+      "questionType": "mcq",
+      "question": "Which reaction is known as the Thermit reaction and is used to join railway tracks?",
+      "options": [
+        "Fe₂O₃(s) + 3C(s) → 2Fe(s) + 3CO(g)",
+        "Fe₂O₃(s) + 2Al(s) → 2Fe(l) + Al₂O₃(s) + Heat",
+        "ZnO(s) + C(s) → Zn(s) + CO(g)",
+        "2HgO(s) → 2Hg(l) + O₂(g)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Displacement of iron from Fe₂O₃ by aluminium powder is highly exothermic, producing molten iron to weld railway tracks."
+    },
+    {
+      "id": "chem-03-q-08",
+      "topic": "Extraction of Metals (Metallurgy)",
+      "questionType": "mcq",
+      "question": "During electrolytic refining of copper, pure copper gets deposited at the:",
+      "options": [
+        "Anode",
+        "Cathode",
+        "Bottom of the tank as anode mud",
+        "Surface of the electrolyte"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pure copper from the electrolyte is deposited on the thin pure copper cathode, while soluble impurities go into solution and insoluble impurities settle as anode mud."
+    },
+    {
+      "id": "chem-03-q-09",
+      "topic": "Corrosion & Prevention",
+      "questionType": "case-based",
+      "question": "An iron nail is placed in a dry test tube containing anhydrous calcium chloride (CaCl₂) and sealed with a rubber cork. After a week, the nail does not rust because:",
+      "options": [
+        "Anhydrous CaCl₂ coats the nail with zinc",
+        "Anhydrous CaCl₂ absorbs moisture, so water is absent",
+        "Air is completely removed by CaCl₂",
+        "Iron reacts with CaCl₂ to become stainless steel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Anhydrous CaCl₂ acts as a drying agent and absorbs all moisture. Without water, iron does not rust even in the presence of air."
+    },
+    {
+      "id": "chem-03-q-10",
+      "topic": "Corrosion & Prevention",
+      "questionType": "mcq",
+      "question": "Solder is an alloy used for welding electrical wires together because of its low melting point. It is an alloy of:",
+      "options": [
+        "Copper and Zinc",
+        "Copper and Tin",
+        "Lead and Tin",
+        "Iron, Nickel, and Chromium"
+      ],
+      "correctIndex": 2,
+      "explanation": "Solder is an alloy of Lead (Pb) and Tin (Sn) with a low melting point. (Brass = Cu+Zn; Bronze = Cu+Sn; Stainless steel = Fe+Ni+Cr)."
+    }
+  ]
+}

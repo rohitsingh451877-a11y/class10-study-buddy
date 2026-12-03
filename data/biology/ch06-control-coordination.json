@@ -1,0 +1,608 @@
+{
+  "id": "bio-06",
+  "subject": "biology",
+  "unit": "Unit II: World of Living",
+  "chapterNumber": 6,
+  "title": "Control and Coordination",
+  "flashcards": [
+    {
+      "id": "bio-06-fc-01",
+      "type": "term-definition",
+      "topic": "Neuron & Reflex Action",
+      "front": "Name the three main parts of a neuron and trace the direction of an electrical impulse through it.",
+      "back": "Parts: Dendrite, Cell body (cyton), and Axon (ending in nerve endings).\nPath: Dendrite (receives stimulus) → Cell body → Axon → Nerve endings (releases chemicals at synapse).",
+      "hint": "Starts at the branched tip"
+    },
+    {
+      "id": "bio-06-fc-02",
+      "type": "term-definition",
+      "topic": "Neuron & Reflex Action",
+      "front": "What is a synapse, and how does an impulse cross it?",
+      "back": "A synapse is the microscopic gap between the axon terminal (nerve ending) of one neuron and the dendrite of the next neuron.\nAt the axon terminal, the electrical impulse triggers the release of chemicals (neurotransmitters) that cross the gap and start a similar electrical impulse in the next neuron.",
+      "hint": "Electrical → Chemical → Electrical"
+    },
+    {
+      "id": "bio-06-fc-03",
+      "type": "term-definition",
+      "topic": "Neuron & Reflex Action",
+      "front": "Name the receptors for:\n(a) Taste\n(b) Smell\n(c) Light\n(d) Sound",
+      "back": "(a) Taste → Gustatory receptors (tongue)\n(b) Smell → Olfactory receptors (nose)\n(c) Light → Photoreceptors (eyes)\n(d) Sound → Phonoreceptors (inner ear)",
+      "hint": "Gustatory = taste; Olfactory = smell"
+    },
+    {
+      "id": "bio-06-fc-04",
+      "type": "term-definition",
+      "topic": "Neuron & Reflex Action",
+      "front": "What is a reflex arc? Write the sequence of components when you touch a hot plate.",
+      "back": "A reflex arc is the fast neural pathway for a sudden, involuntary reflex action.\nSequence: Receptor (skin) → Sensory neuron → Spinal cord (relay neuron) → Motor neuron → Effector (arm muscle pulls hand away).",
+      "hint": "Formed in the spinal cord for speed; brain is notified afterwards"
+    },
+    {
+      "id": "bio-06-fc-05",
+      "type": "cause-effect",
+      "topic": "Neuron & Reflex Action",
+      "front": "Why are reflex arcs formed in the spinal cord rather than waiting for the thinking brain?",
+      "back": "Thinking involves complex neuron networks and takes more time. Routing reflexes through the spinal cord gives an almost instant response to protect the body from injury (though the brain still receives information).",
+      "hint": "Speed prevents burns or injury"
+    },
+    {
+      "id": "bio-06-fc-06",
+      "type": "term-definition",
+      "topic": "Human Brain & Nervous System",
+      "front": "What makes up the Central Nervous System (CNS) and Peripheral Nervous System (PNS)?",
+      "back": "• CNS: Brain and Spinal cord.\n• PNS: Cranial nerves (from the brain) and Spinal nerves (from the spinal cord), linking CNS to the rest of the body.",
+      "hint": "Central = Brain + Spinal cord"
+    },
+    {
+      "id": "bio-06-fc-07",
+      "type": "term-definition",
+      "topic": "Human Brain & Nervous System",
+      "front": "What are the main functions of the Forebrain?",
+      "back": "1. Main thinking part of the brain.\n2. Has separate areas for hearing, smell, sight, etc., and association areas combining sensory info with memory.\n3. Controls voluntary muscle actions and sensation of feeling full (hunger centre).",
+      "hint": "Thinking, senses, memory, voluntary actions"
+    },
+    {
+      "id": "bio-06-fc-08",
+      "type": "term-definition",
+      "topic": "Human Brain & Nervous System",
+      "front": "List the three parts of the Hindbrain and the main role of each.",
+      "back": "• Cerebellum: Precision of voluntary actions, posture, and balance (e.g., walking in a straight line, riding a bicycle).\n• Medulla: Involuntary actions like blood pressure, salivation, and vomiting.\n• Pons: Relays signals and helps regulate respiration.",
+      "hint": "Cerebellum = balance; Medulla = involuntary vitals"
+    },
+    {
+      "id": "bio-06-fc-09",
+      "type": "cause-effect",
+      "topic": "Human Brain & Nervous System",
+      "front": "How are the brain and spinal cord protected against mechanical shocks?",
+      "back": "• Brain: Sits inside a bony skull (cranium) and inside a fluid-filled balloon (cerebrospinal fluid) that absorbs shocks.\n• Spinal cord: Protected by the vertebral column (backbone).",
+      "hint": "Bone + fluid cushion"
+    },
+    {
+      "id": "bio-06-fc-10",
+      "type": "cause-effect",
+      "topic": "Human Brain & Nervous System",
+      "front": "How does a muscle cell change its shape to produce movement when a nerve impulse arrives?",
+      "back": "Muscle cells have special proteins that change both their shape and arrangement in the cell in response to nervous electrical impulses, making the muscle fibres shorter (contract).",
+      "hint": "Special contractile proteins"
+    },
+    {
+      "id": "bio-06-fc-11",
+      "type": "cause-effect",
+      "topic": "Coordination & Tropic Movements in Plants",
+      "front": "How does the 'touch-me-not' plant (Mimosa pudica) fold its leaves rapidly without muscles or nerves?",
+      "back": "Plant cells change shape by changing the amount of water in them (swelling or shrinking) via electrochemical signals moving from cell to cell, causing rapid drooping (a growth-independent nastic movement).",
+      "hint": "Changes in cell water content (turgor)"
+    },
+    {
+      "id": "bio-06-fc-12",
+      "type": "term-definition",
+      "topic": "Coordination & Tropic Movements in Plants",
+      "front": "Differentiate between Tropic movements and Nastic movements in plants.",
+      "back": "• Tropic movements: Directional, growth-dependent movements toward or away from a stimulus (e.g., phototropism, geotropism).\n• Nastic movements: Non-directional, growth-independent rapid movements (e.g., folding of Mimosa leaves on touch).",
+      "hint": "Directional growth vs non-directional rapid response"
+    },
+    {
+      "id": "bio-06-fc-13",
+      "type": "term-definition",
+      "topic": "Coordination & Tropic Movements in Plants",
+      "front": "Define Phototropism and Geotropism for shoots vs roots.",
+      "back": "• Phototropism (response to light): Shoots are positively phototropic (bend towards light); roots are negatively phototropic.\n• Geotropism (response to gravity): Roots grow downward (positively geotropic); shoots grow upward (negatively geotropic).",
+      "hint": "Shoots seek light; roots seek gravity/soil"
+    },
+    {
+      "id": "bio-06-fc-14",
+      "type": "term-definition",
+      "topic": "Coordination & Tropic Movements in Plants",
+      "front": "What are Hydrotropism and Chemotropism? Give one NCERT example of chemotropism.",
+      "back": "• Hydrotropism: Growth movement in response to water (roots grow towards water).\n• Chemotropism: Growth movement in response to chemicals.\nNCERT example: Growth of the pollen tube towards the ovule inside the pistil.",
+      "hint": "Pollen tube + ovule"
+    },
+    {
+      "id": "bio-06-fc-15",
+      "type": "cause-effect",
+      "topic": "Coordination & Tropic Movements in Plants",
+      "front": "How do tendrils climb around a support?",
+      "back": "When a tendril touches a support, the side in contact grows slowly while the side away from the support grows faster (due to auxin). This uneven growth makes the tendril circle around and cling to the support.",
+      "hint": "Unequal growth rates on two sides"
+    },
+    {
+      "id": "bio-06-fc-16",
+      "type": "cause-effect",
+      "topic": "Plant Hormones",
+      "front": "Explain how Auxin makes a plant shoot bend toward sunlight.",
+      "back": "Auxin is synthesised at the shoot tip. When light comes from one side, auxin diffuses toward the shady side of the shoot, stimulating cells on the shady side to grow longer than those on the lit side—bending the stem towards light.",
+      "hint": "Auxin moves away from light to the shaded side"
+    },
+    {
+      "id": "bio-06-fc-17",
+      "type": "term-definition",
+      "topic": "Plant Hormones",
+      "front": "State the main roles of Gibberellins and Cytokinins in plants.",
+      "back": "• Gibberellins: Help in the growth of the stem (along with auxins).\n• Cytokinins: Promote cell division; found in high concentration in areas of rapid cell division such as fruits and seeds.",
+      "hint": "Stem elongation vs cell division"
+    },
+    {
+      "id": "bio-06-fc-18",
+      "type": "term-definition",
+      "topic": "Plant Hormones",
+      "front": "Which plant hormone inhibits growth, and what are its visible effects?",
+      "back": "Abscisic acid (ABA) is a growth-inhibiting hormone. Its effects include wilting of leaves and dormancy.",
+      "hint": "Unlike auxin, gibberellin, and cytokinin, it stops growth"
+    },
+    {
+      "id": "bio-06-fc-19",
+      "type": "cause-effect",
+      "topic": "Endocrine Glands & Animal Hormones",
+      "front": "Why do animals use chemical coordination (hormones) in addition to electrical nerve impulses?",
+      "back": "1. Electrical impulses only reach cells connected by nervous tissue, not every cell.\n2. Nerve cells cannot continually generate and transmit impulses without resetting.\nHormones travel via blood to reach all target cells steadily and persistently.",
+      "hint": "Electrical = fast & wired; Chemical = slower, steady & widespread"
+    },
+    {
+      "id": "bio-06-fc-20",
+      "type": "cause-effect",
+      "topic": "Endocrine Glands & Animal Hormones",
+      "front": "Describe how Adrenaline prepares the body during an emergency ('fight or flight').",
+      "back": "Secreted by the adrenal glands directly into blood:\n• Heart beats faster → more oxygen to muscles\n• Blood flow to digestive system and skin reduces (arterioles constrict) and diverts to skeletal muscles\n• Breathing rate increases (diaphragm & rib muscles contract faster).",
+      "hint": "Targets heart, muscles, and breathing"
+    },
+    {
+      "id": "bio-06-fc-21",
+      "type": "cause-effect",
+      "topic": "Endocrine Glands & Animal Hormones",
+      "front": "Why is iodised salt important in our diet? Name the gland, hormone, and deficiency disease.",
+      "back": "• Gland: Thyroid gland\n• Hormone: Thyroxine (regulates carbohydrate, protein, and fat metabolism for best growth balance)\n• Iodine is essential to synthesise thyroxine. Iodine deficiency causes Goitre (swollen neck).",
+      "hint": "Swollen neck = goitre"
+    },
+    {
+      "id": "bio-06-fc-22",
+      "type": "term-definition",
+      "topic": "Endocrine Glands & Animal Hormones",
+      "front": "Which gland secretes Growth Hormone, and what happens if there is a deficiency or excess in childhood?",
+      "back": "Pituitary gland secretes Growth Hormone (regulates growth and development).\n• Deficiency in childhood → Dwarfism\n• Excess in childhood → Gigantism",
+      "hint": "Located at the base of the brain"
+    },
+    {
+      "id": "bio-06-fc-23",
+      "type": "term-definition",
+      "topic": "Endocrine Glands & Animal Hormones",
+      "front": "Which hormone lowers blood sugar levels, and which gland secretes it? What disease results from its deficiency?",
+      "back": "• Hormone: Insulin\n• Gland: Pancreas\n• Deficiency causes Diabetes (high blood sugar), sometimes treated by insulin injections.",
+      "hint": "Pancreas cells detect rising blood sugar"
+    },
+    {
+      "id": "bio-06-fc-24",
+      "type": "term-definition",
+      "topic": "Endocrine Glands & Animal Hormones",
+      "front": "Name the male and female sex hormones, their glands, and their functions at puberty.",
+      "back": "• Males: Testosterone (from testes) — facial hair, voice deepening, sperm production.\n• Females: Oestrogen (from ovaries) — breast development, menstrual cycle, secondary sexual changes.",
+      "hint": "Secreted sharply during puberty"
+    },
+    {
+      "id": "bio-06-fc-25",
+      "type": "term-definition",
+      "topic": "Endocrine Glands & Animal Hormones",
+      "front": "What is a feedback mechanism in hormone secretion? Explain with Insulin.",
+      "back": "A self-regulating control that decides the timing and amount of hormone released.\nExample: When blood sugar rises, pancreas cells detect it and secrete more insulin; as blood sugar falls back to normal, insulin secretion is automatically reduced.",
+      "hint": "Prevents over- or under-secretion"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bio-06-q-01",
+      "topic": "Neuron & Reflex Action",
+      "questionType": "mcq",
+      "question": "What is the correct sequence of electrical/chemical signal transmission across a single neuron and synapse?",
+      "options": [
+        "Axon → Cell body → Dendrite → Synapse",
+        "Dendrite → Cell body → Axon → Nerve ending (synapse)",
+        "Cell body → Dendrite → Synapse → Axon",
+        "Nerve ending → Axon → Cell body → Dendrite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Information is acquired at the dendritic tip, travels as an electrical impulse through the cell body and along the axon to the nerve ending, where chemicals cross the synapse."
+    },
+    {
+      "id": "bio-06-q-02",
+      "topic": "Neuron & Reflex Action",
+      "questionType": "mcq",
+      "question": "In a reflex arc, which order of components accurately traces the signal from stimulus to response?",
+      "options": [
+        "Effector → Motor neuron → Brain → Sensory neuron → Receptor",
+        "Receptor → Motor neuron → Spinal cord → Sensory neuron → Effector",
+        "Receptor → Sensory neuron → Spinal cord → Motor neuron → Effector",
+        "Spinal cord → Receptor → Sensory neuron → Effector → Motor neuron"
+      ],
+      "correctIndex": 2,
+      "explanation": "Receptors detect the stimulus, sensory neurons carry it to the spinal cord (relay neuron), and motor neurons trigger the effector muscle."
+    },
+    {
+      "id": "bio-06-q-03",
+      "topic": "Human Brain & Nervous System",
+      "questionType": "mcq",
+      "question": "Which part of the human brain is responsible for maintaining posture, balance, and precision of voluntary actions like picking up a pencil?",
+      "options": [
+        "Medulla",
+        "Cerebellum",
+        "Forebrain (olfactory lobe)",
+        "Midbrain"
+      ],
+      "correctIndex": 1,
+      "explanation": "The cerebellum (part of the hindbrain) coordinates precision of voluntary movements and maintains body posture and balance."
+    },
+    {
+      "id": "bio-06-q-04",
+      "topic": "Human Brain & Nervous System",
+      "questionType": "mcq",
+      "question": "Involuntary actions such as blood pressure, salivation, and vomiting are controlled by the:",
+      "options": [
+        "Cerebrum in the forebrain",
+        "Cerebellum in the hindbrain",
+        "Medulla in the hindbrain",
+        "Spinal nerves"
+      ],
+      "correctIndex": 2,
+      "explanation": "The medulla in the hindbrain controls involuntary vital functions like blood pressure, salivation, and vomiting."
+    },
+    {
+      "id": "bio-06-q-05",
+      "topic": "Coordination & Tropic Movements in Plants",
+      "questionType": "mcq",
+      "question": "The growth of a pollen tube towards the ovule inside the carpel is an example of:",
+      "options": [
+        "Phototropism",
+        "Geotropism",
+        "Hydrotropism",
+        "Chemotropism"
+      ],
+      "correctIndex": 3,
+      "explanation": "Growth of a pollen tube in response to chemical signals from the ovule is chemotropism."
+    },
+    {
+      "id": "bio-06-q-06",
+      "topic": "Coordination & Tropic Movements in Plants",
+      "questionType": "differentiate",
+      "question": "How does the folding of Mimosa pudica (touch-me-not) leaves differ from a shoot bending towards light?",
+      "options": [
+        "Mimosa folding is growth-dependent; phototropism is growth-independent",
+        "Mimosa folding is rapid, non-directional, and caused by water changes; phototropism is directional growth driven by auxin",
+        "Both depend on auxin redistribution",
+        "Mimosa folding uses animal-like muscle proteins"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mimosa leaf folding is an immediate, growth-independent nastic movement due to changes in cell water content, whereas phototropism is directional growth caused by auxin."
+    },
+    {
+      "id": "bio-06-q-07",
+      "topic": "Plant Hormones",
+      "questionType": "mcq",
+      "question": "Which plant hormone is responsible for wilting of leaves and inhibition of plant growth?",
+      "options": [
+        "Auxin",
+        "Gibberellin",
+        "Cytokinin",
+        "Abscisic acid"
+      ],
+      "correctIndex": 3,
+      "explanation": "Abscisic acid (ABA) inhibits plant growth and causes wilting of leaves, whereas auxin, gibberellins, and cytokinins promote growth."
+    },
+    {
+      "id": "bio-06-q-08",
+      "topic": "Endocrine Glands & Animal Hormones",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Doctors advise using iodised salt in our daily diet.\nReason (R): Iodine is necessary for the thyroid gland to make thyroxine hormone, whose deficiency causes goitre.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Thyroid gland needs iodine to synthesise thyroxine (which regulates metabolism). Lack of iodine leads to goitre (enlarged thyroid / swollen neck)."
+    },
+    {
+      "id": "bio-06-q-09",
+      "topic": "Endocrine Glands & Animal Hormones",
+      "questionType": "case-based",
+      "question": "A squirrel faces a predator and immediately gets a burst of energy: its heartbeat rises, breathing quickens, and blood rushes to skeletal muscles while digestion slows down. Which hormone triggers these changes?",
+      "options": [
+        "Insulin from pancreas",
+        "Thyroxine from thyroid",
+        "Adrenaline from adrenal gland",
+        "Growth hormone from pituitary"
+      ],
+      "correctIndex": 2,
+      "explanation": "Adrenaline secreted by the adrenal glands prepares the body for fight-or-flight emergencies by boosting heart rate, breathing rate, and blood flow to skeletal muscles."
+    },
+    {
+      "id": "bio-06-q-10",
+      "topic": "Endocrine Glands & Animal Hormones",
+      "questionType": "mcq",
+      "question": "A patient has abnormally high blood glucose levels because their pancreas is not producing enough of a regulating hormone. Which hormone and mechanism are involved?",
+      "options": [
+        "Adrenaline; reflex mechanism",
+        "Insulin; feedback mechanism",
+        "Oestrogen; tropic mechanism",
+        "Thyroxine; neural impulse"
+      ],
+      "correctIndex": 1,
+      "explanation": "Insulin from the pancreas lowers blood glucose levels, and its timing and quantity are controlled by a feedback mechanism."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "bio-neuron",
+      "shortTitle": "Neuron",
+      "title": "Structure of a Neuron (Nerve Cell)",
+      "svgPath": "assets/diagrams/neuron.svg",
+      "viewBox": "0 0 399.821 214.98",
+      "labels": [
+        {
+          "id": "dendrite",
+          "text": "Dendrites",
+          "x": 45,
+          "y": 70,
+          "description": "Branched extensions that receive information/stimuli from receptors or previous neurons."
+        },
+        {
+          "id": "cell-body",
+          "text": "Cell body (Cyton)",
+          "x": 85,
+          "y": 115,
+          "description": "Contains cytoplasm and nucleus; generates the electrical impulse from received signals."
+        },
+        {
+          "id": "nucleus",
+          "text": "Nucleus",
+          "x": 85,
+          "y": 88,
+          "description": "Control centre located inside the cell body."
+        },
+        {
+          "id": "axon",
+          "text": "Axon (with myelin sheath)",
+          "x": 185,
+          "y": 138,
+          "description": "Long fibre conducting the electrical impulse away from the cell body."
+        },
+        {
+          "id": "nerve-ending",
+          "text": "Nerve endings (Axon terminals)",
+          "x": 328,
+          "y": 75,
+          "description": "Release neurotransmitter chemicals across the synapse to the next neuron or muscle."
+        }
+      ]
+    },
+    {
+      "id": "bio-brain",
+      "shortTitle": "Human Brain",
+      "title": "Human Brain (Sagittal Section)",
+      "svgPath": "assets/diagrams/human-brain.svg",
+      "viewBox": "0 0 295.248 326.109",
+      "labels": [
+        {
+          "id": "cerebrum",
+          "text": "Cerebrum (Forebrain)",
+          "x": 145,
+          "y": 58,
+          "description": "Main thinking part; controls voluntary actions, memory, sight, hearing, smell, and learning."
+        },
+        {
+          "id": "midbrain",
+          "text": "Midbrain",
+          "x": 138,
+          "y": 130,
+          "description": "Connects forebrain and hindbrain; controls certain visual/auditory reflex movements."
+        },
+        {
+          "id": "pituitary",
+          "text": "Pituitary gland region",
+          "x": 105,
+          "y": 152,
+          "description": "Endocrine master gland below the hypothalamus secreting growth hormone."
+        },
+        {
+          "id": "pons",
+          "text": "Pons",
+          "x": 145,
+          "y": 192,
+          "description": "Hindbrain bridge relaying signals and helping regulate respiration."
+        },
+        {
+          "id": "cerebellum",
+          "text": "Cerebellum",
+          "x": 222,
+          "y": 168,
+          "description": "Hindbrain part controlling posture, balance, and precision of voluntary movements."
+        },
+        {
+          "id": "medulla",
+          "text": "Medulla oblongata",
+          "x": 156,
+          "y": 240,
+          "description": "Hindbrain part controlling involuntary actions like blood pressure, salivation, and vomiting."
+        },
+        {
+          "id": "spinal-cord",
+          "text": "Spinal cord",
+          "x": 156,
+          "y": 296,
+          "description": "Protected by the vertebral column; routes reflex arcs and carries signals to/from the brain."
+        }
+      ]
+    },
+    {
+      "id": "bio-eye",
+      "shortTitle": "Human Eye",
+      "title": "Human Eye (Cross-Section)",
+      "svgPath": "assets/diagrams/human-eye.svg",
+      "viewBox": "0 0 484.39332 458.80166",
+      "labels": [
+        {
+          "id": "cornea",
+          "text": "Cornea",
+          "x": 246,
+          "y": 52,
+          "description": "Transparent front bulge where most refraction of light entering the eye takes place."
+        },
+        {
+          "id": "pupil",
+          "text": "Pupil",
+          "x": 246,
+          "y": 82,
+          "description": "Central opening regulating and controlling the amount of light entering the eye."
+        },
+        {
+          "id": "iris",
+          "text": "Iris",
+          "x": 152,
+          "y": 95,
+          "description": "Dark muscular diaphragm that controls the size of the pupil."
+        },
+        {
+          "id": "lens",
+          "text": "Crystalline lens",
+          "x": 246,
+          "y": 108,
+          "description": "Flexible convex lens providing finer focal-length adjustment (accommodation) onto the retina."
+        },
+        {
+          "id": "ciliary",
+          "text": "Ciliary muscles",
+          "x": 114,
+          "y": 118,
+          "description": "Modify curvature and focal length of the eye lens to focus near and distant objects."
+        },
+        {
+          "id": "retina",
+          "text": "Retina",
+          "x": 372,
+          "y": 245,
+          "description": "Delicate light-sensitive membrane where a real, inverted image is formed."
+        },
+        {
+          "id": "optic-nerve",
+          "text": "Optic nerve",
+          "x": 232,
+          "y": 415,
+          "description": "Transmits electrical signals generated by light-sensitive cells to the brain."
+        }
+      ]
+    },
+    {
+      "id": "bio-reflex-arc",
+      "shortTitle": "Reflex Arc",
+      "title": "Reflex Arc Pathway",
+      "svgPath": "assets/diagrams/reflex-arc.svg",
+      "viewBox": "0 0 2312.64 1247.84",
+      "labels": [
+        {
+          "id": "stimulus",
+          "text": "Stimulus (heat / pin)",
+          "x": 2080,
+          "y": 870,
+          "description": "External trigger detected immediately without waiting for conscious brain thought."
+        },
+        {
+          "id": "receptor",
+          "text": "Receptor in skin",
+          "x": 1955,
+          "y": 765,
+          "description": "Sensory nerve endings in skin detecting heat or pain and generating an electrical impulse."
+        },
+        {
+          "id": "sensory-neuron",
+          "text": "Sensory neuron",
+          "x": 1480,
+          "y": 690,
+          "description": "Carries impulse from the skin receptor rapidly toward the spinal cord."
+        },
+        {
+          "id": "relay-synapse",
+          "text": "Spinal cord relay / synapse",
+          "x": 1245,
+          "y": 690,
+          "description": "Spinal cord interneuron connects sensory input quickly to motor output; also sends info to brain."
+        },
+        {
+          "id": "motor-neuron",
+          "text": "Motor neuron",
+          "x": 950,
+          "y": 685,
+          "description": "Carries rapid command impulse outward from spinal cord to the effector muscle."
+        },
+        {
+          "id": "effector",
+          "text": "Effector (Muscle)",
+          "x": 370,
+          "y": 575,
+          "description": "Arm muscle contracts immediately to pull the hand away from danger."
+        }
+      ]
+    },
+    {
+      "id": "bio-endocrine",
+      "shortTitle": "Endocrine Glands",
+      "title": "Human Endocrine Glands",
+      "svgPath": "assets/diagrams/endocrine-system.svg",
+      "viewBox": "0 0 1200 1650",
+      "labels": [
+        {
+          "id": "pituitary-gland",
+          "text": "Pituitary gland",
+          "x": 604,
+          "y": 205,
+          "description": "Located below the brain; secretes growth hormone regulating growth and development."
+        },
+        {
+          "id": "thyroid-gland",
+          "text": "Thyroid gland",
+          "x": 605,
+          "y": 360,
+          "description": "Located in the neck; uses iodine to secrete thyroxine (regulates carbohydrate, protein & fat metabolism)."
+        },
+        {
+          "id": "pancreas-gland",
+          "text": "Pancreas",
+          "x": 630,
+          "y": 662,
+          "description": "Secretes insulin directly into blood to lower high blood sugar levels via feedback."
+        },
+        {
+          "id": "adrenal-gland",
+          "text": "Adrenal gland",
+          "x": 682,
+          "y": 702,
+          "description": "Located above kidneys; secretes adrenaline for rapid fight-or-flight emergency response."
+        },
+        {
+          "id": "ovary-gland",
+          "text": "Ovary (Endocrine)",
+          "x": 548,
+          "y": 870,
+          "description": "Produces eggs and secretes oestrogen controlling female puberty changes."
+        }
+      ]
+    }
+  ]
+}

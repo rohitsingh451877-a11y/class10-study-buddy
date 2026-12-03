@@ -1,0 +1,351 @@
+{
+  "id": "eco-02",
+  "subject": "social-science",
+  "unit": "Economics (Understanding Economic Development)",
+  "chapterNumber": 2,
+  "title": "Sectors of the Indian Economy",
+  "flashcards": [
+    {
+      "id": "eco-02-fc-01",
+      "type": "term-definition",
+      "topic": "Primary, Secondary & Tertiary Sectors",
+      "front": "Define the Primary Sector and state why it is also called the 'agriculture and related sector'.",
+      "back": "Activities that produce a good by directly exploiting natural resources (soil, rainfall, sunshine, minerals).\nSince most natural products we get come from agriculture, dairy, fishing, and forestry (alongside mining), it is also called the agriculture and related sector.",
+      "hint": "Directly uses natural resources"
+    },
+    {
+      "id": "eco-02-fc-02",
+      "type": "term-definition",
+      "topic": "Primary, Secondary & Tertiary Sectors",
+      "front": "Define the Secondary Sector and state its alternate name.",
+      "back": "Activities in which natural products are changed into other forms through ways of manufacturing (in a factory, workshop, or at home)—e.g., spinning cotton into yarn/cloth, making sugar/gur from sugarcane, baking bricks from earth.\nAlso called the industrial sector.",
+      "hint": "Manufacturing & processing"
+    },
+    {
+      "id": "eco-02-fc-03",
+      "type": "term-definition",
+      "topic": "Primary, Secondary & Tertiary Sectors",
+      "front": "Define the Tertiary Sector (Service Sector) and give examples that do NOT directly produce goods.",
+      "back": "Activities that help in the development of the primary and secondary sectors by generating services rather than physical goods.\nExamples: Transport, storage, communication, banking, trade, plus essential services like teachers, doctors, washermen, barbers, lawyers, and IT/ATM/internet services.",
+      "hint": "Generates services, not goods"
+    },
+    {
+      "id": "eco-02-fc-04",
+      "type": "cause-effect",
+      "topic": "Primary, Secondary & Tertiary Sectors",
+      "front": "Give an example showing how Primary, Secondary, and Tertiary sectors are interdependent.",
+      "back": "If farmers refuse to sell sugarcane to a sugar mill (Secondary), the mill must shut down. If textile mills buy imported cotton instead of Indian cotton, cotton farmers (Primary) suffer. Meanwhile, farmers and mills rely on trucks, cold storage, and bank loans (Tertiary) to sell goods.",
+      "hint": "All three sectors depend on each other"
+    },
+    {
+      "id": "eco-02-fc-05",
+      "type": "term-definition",
+      "topic": "GDP Calculation & Rising Importance of Tertiary Sector",
+      "front": "Differentiate between Final Goods and Intermediate Goods. Why do we count ONLY final goods and services in GDP?",
+      "back": "• Intermediate goods: Used up in producing final goods/services (e.g., wheat and flour used to make biscuits).\n• Final goods: Reach the consumers (e.g., the ₹80 packet of biscuits).\nWe count ONLY final goods because the value of final goods already includes the value of all intermediate goods—counting intermediate goods separately would cause double-counting.",
+      "hint": "Avoids counting wheat/flour/sugar multiple times"
+    },
+    {
+      "id": "eco-02-fc-06",
+      "type": "term-definition",
+      "topic": "GDP Calculation & Rising Importance of Tertiary Sector",
+      "front": "Define Gross Domestic Product (GDP) and state who measures it in India.",
+      "back": "The value of all final goods and services produced within a country during a particular year (sum of production in Primary, Secondary, and Tertiary sectors).\nIn India, this mammoth task is undertaken by a central government ministry with the help of various government departments of all states and union territories.",
+      "hint": "Total value of final goods & services in 1 year"
+    },
+    {
+      "id": "eco-02-fc-07",
+      "type": "term-definition",
+      "topic": "GDP Calculation & Rising Importance of Tertiary Sector",
+      "front": "What historical shift normally happens across the three sectors as a country develops?",
+      "back": "In most developed countries, the primary sector was initially the most important, then manufacturing (secondary) became dominant in production and employment, and over the past 100 years, the service (tertiary) sector became most important in both total production and employment.",
+      "hint": "Primary → Secondary → Tertiary"
+    },
+    {
+      "id": "eco-02-fc-08",
+      "type": "cause-effect",
+      "topic": "GDP Calculation & Rising Importance of Tertiary Sector",
+      "front": "List the 4 reasons why the Tertiary Sector has become India's largest producing sector.",
+      "back": "1. Basic services: Developing countries must provide hospitals, schools, post/telegraph, police, courts, banks, defence, and transport.\n2. Growth of agriculture and industry increases demand for transport, trade, and storage.\n3. Rising income levels lead people to demand more services like eating out, tourism, shopping, private hospitals/schools, and training.\n4. Rapid rise of new Information & Communication Technology (ICT) services.",
+      "hint": "Basic services + Farm/Industry support + Higher incomes + ICT"
+    },
+    {
+      "id": "eco-02-fc-09",
+      "type": "cause-effect",
+      "topic": "GDP Calculation & Rising Importance of Tertiary Sector",
+      "front": "What mismatch exists in India between sector shares in GDP vs Employment?",
+      "back": "While the Tertiary sector has become the largest contributor to India's GDP/GVA, a similar shift out of agriculture has NOT occurred in employment: the Primary sector continues to be the largest employer in India because not enough jobs were created in the secondary and tertiary sectors.",
+      "hint": "GDP shifted to Services, but jobs stayed heavily in Primary"
+    },
+    {
+      "id": "eco-02-fc-10",
+      "type": "cause-effect",
+      "topic": "GDP Calculation & Rising Importance of Tertiary Sector",
+      "front": "Not all of the service sector in India is growing equally well. Explain the two very different sides of India's service sector.",
+      "back": "• High-end services: Employ limited numbers of highly skilled and educated workers (IT, banking, corporate services).\n• Low-end services: Huge numbers work as small shopkeepers, repair persons, transport persons, etc., who barely manage to earn a living yet have no alternative work.",
+      "hint": "High-skill growth vs low-income survival jobs"
+    },
+    {
+      "id": "eco-02-fc-11",
+      "type": "term-definition",
+      "topic": "Disguised Unemployment & MGNREGA 2005",
+      "front": "What is Underemployment (Disguised Unemployment)? Explain with Laxmi's farm example from NCERT.",
+      "back": "A situation where more people are employed on a task than actually needed, so everyone appears to work yet each person's labour effort gets divided and nobody works at full potential.\nExample: All 5 members of Laxmi's family work on a 2-hectare plot; even if 2 members move out to work elsewhere, farm output does not fall.",
+      "hint": "Hidden unemployment — removing extra workers doesn't cut output"
+    },
+    {
+      "id": "eco-02-fc-12",
+      "type": "term-definition",
+      "topic": "Disguised Unemployment & MGNREGA 2005",
+      "front": "Does disguised unemployment occur ONLY in rural agriculture?",
+      "back": "No! It also occurs in urban areas among thousands of casual workers in the service sector (painters, plumbers, repair persons, street cart pushers) who search for daily employment and may spend the whole day earning very little.",
+      "hint": "Both rural farms and urban casual service work"
+    },
+    {
+      "id": "eco-02-fc-13",
+      "type": "term-definition",
+      "topic": "Disguised Unemployment & MGNREGA 2005",
+      "front": "List 4 ways to create more employment in rural areas (NCERT).",
+      "back": "1. Building irrigation infrastructure (dams, canals, wells) so farmers can grow a second crop.\n2. Investing in rural roads, transport, and storage so farmers can sell surplus crops.\n3. Providing cheap agricultural credit from local banks for seeds, fertilisers, and pumpsets.\n4. Promoting agro-based industries and services in semi-rural areas (dal mills, cold storage, honey collection centres, vegetable/fruit processing, schools, rural health).",
+      "hint": "Irrigation + transport/storage + cheap credit + semi-rural industries"
+    },
+    {
+      "id": "eco-02-fc-14",
+      "type": "date-event",
+      "topic": "Disguised Unemployment & MGNREGA 2005",
+      "front": "Explain the key features of MGNREGA 2005 (Mahatma Gandhi National Rural Employment Guarantee Act, 2005).",
+      "back": "• Implements the 'Right to Work' in ~625 districts of India.\n• Guarantees 100 days of wage employment in a year by the government to all those who are able to, and are in need of, work in rural areas.\n• If the government fails to provide employment, it will give unemployment allowances to the people.\n• Priority goes to work that will help increase production from land in future.",
+      "hint": "100 days guaranteed work or unemployment allowance"
+    },
+    {
+      "id": "eco-02-fc-15",
+      "type": "term-definition",
+      "topic": "Organised vs Unorganised & Public vs Private Sectors",
+      "front": "Compare the Organised Sector and Unorganised Sector (registration, job security, benefits).",
+      "back": "• Organised Sector: Registered by the government; follows laws (Factories Act, Minimum Wages Act, Payment of Gratuity Act); formal appointment letters, job security, fixed hours, overtime pay, paid leave, provident fund (PF), medical benefits, pensions.\n• Unorganised Sector: Small, scattered units largely outside government control; rules exist on paper but aren't followed; low-paid, irregular jobs, no overtime, no paid/sick leave, and workers can be asked to leave anytime.",
+      "hint": "Kanta (office, organised) vs Kamal (grocery shop, unorganised)"
+    },
+    {
+      "id": "eco-02-fc-16",
+      "type": "cause-effect",
+      "topic": "Organised vs Unorganised & Public vs Private Sectors",
+      "front": "Why do many workers end up in the unorganised sector even though conditions are poor?",
+      "back": "Organised sector jobs are the most sought after, yet employment opportunities there have been expanding very slowly—and some organised sector enterprises even move into the unorganised sector to evade taxes and refuse to follow labour laws.",
+      "hint": "Slow formal job growth + tax/law evasion"
+    },
+    {
+      "id": "eco-02-fc-17",
+      "type": "term-definition",
+      "topic": "Organised vs Unorganised & Public vs Private Sectors",
+      "front": "Which groups of workers in rural and urban areas urgently need protection in the unorganised sector?",
+      "back": "• Rural: Landless agricultural labourers, small and marginal farmers (nearly 80% of rural households in India), sharecroppers, and artisans (weavers, blacksmiths, carpenters, goldsmiths).\n• Urban: Workers in small-scale industry, casual workers in construction, trade and transport, street vendors, head-load workers, garment makers, ragpickers.\n(Majority of workers from SCs, STs, and backward communities are in the unorganised sector and also face social discrimination.)",
+      "hint": "Nearly 80% of rural Indian households are small/marginal farmers"
+    },
+    {
+      "id": "eco-02-fc-18",
+      "type": "term-definition",
+      "topic": "Organised vs Unorganised & Public vs Private Sectors",
+      "front": "Differentiate between the Public Sector and the Private Sector based on ownership and motive.",
+      "back": "• Public Sector: Government owns most of the assets and provides all the services (e.g., Railways, Post Office). Guided by public welfare, NOT just earning profits.\n• Private Sector: Ownership of assets and delivery of services is in the hands of private individuals or companies (e.g., TISCO, Reliance Industries Ltd.). Guided by the motive to earn profits.",
+      "hint": "Public welfare vs Profit motive"
+    },
+    {
+      "id": "eco-02-fc-19",
+      "type": "cause-effect",
+      "topic": "Organised vs Unorganised & Public vs Private Sectors",
+      "front": "Give 3 reasons why governments take responsibility for Public Sector activities instead of leaving everything to private companies.",
+      "back": "1. Heavy infrastructure (roads, bridges, railways, harbours, electricity, dams) needs huge spending beyond private capacity—and collecting money from thousands of users at high fees would make services unaffordable.\n2. Activities needing continuous support (e.g., supplying affordable electricity to small industries; buying wheat/rice at fair price from farmers and selling cheaply at ration shops via PDS).\n3. Core constitutional/human-development duties (health, elementary education, safe drinking water, housing for the poor, nutrition).",
+      "hint": "Huge cost + affordability + farmer/consumer support + basic health/education"
+    },
+    {
+      "id": "eco-02-fc-20",
+      "type": "cause-effect",
+      "topic": "Disguised Unemployment & MGNREGA 2005",
+      "front": "According to the Planning Commission (now NITI Aayog) study cited in NCERT, how many jobs can be created in the education sector alone and in tourism?",
+      "back": "• Education sector alone: Nearly 20 lakh jobs can be created if all children (~52% in age group 5–29 attend institutions) are brought into school, needing more buildings, teachers, and staff.\n• Tourism sector: If improved, every year we can give additional employment to more than 35 lakh people.",
+      "hint": "20 lakh in education; 35 lakh in tourism"
+    },
+    {
+      "id": "eco-02-fc-21",
+      "type": "term-definition",
+      "topic": "Primary, Secondary & Tertiary Sectors",
+      "front": "Classify these activities into Primary, Secondary, or Tertiary:\n(a) Bee-keeper\n(b) Flower cultivator\n(c) Tailor\n(d) Courier\n(e) Potter",
+      "back": "• Primary: Bee-keeper, Flower cultivator\n• Secondary: Tailor, Potter\n• Tertiary: Courier",
+      "hint": "NCERT Exercise Table 2.1"
+    },
+    {
+      "id": "eco-02-fc-22",
+      "type": "cause-effect",
+      "topic": "Organised vs Unorganised & Public vs Private Sectors",
+      "front": "How can small and marginal farmers (80% of rural households) be supported?",
+      "back": "They need timely delivery of seeds, agricultural inputs, credit, storage facilities, and marketing outlets.",
+      "hint": "Inputs + credit + storage + marketing"
+    },
+    {
+      "id": "eco-02-fc-23",
+      "type": "term-definition",
+      "topic": "Primary, Secondary & Tertiary Sectors",
+      "front": "Classify these activities into Primary, Secondary, or Tertiary:\n(a) Call centre employee\n(b) Match factory worker\n(c) Astronaut / Space scientist\n(d) Fishermen",
+      "back": "• Primary: Fishermen\n• Secondary: Match factory worker\n• Tertiary: Call centre employee, Astronaut",
+      "hint": "Catching fish = natural resource; factory = manufacturing; call centre = service"
+    },
+    {
+      "id": "eco-02-fc-24",
+      "type": "cause-effect",
+      "topic": "GDP Calculation & Rising Importance of Tertiary Sector",
+      "front": "Why does comparing sectors require using the VALUE of goods and services rather than adding up physical quantities?",
+      "back": "Because you cannot meaningfully add 10,000 kg of wheat to 5,000 coconuts or 1,000 cars; expressing each in monetary value (₹) allows all goods and services to be added into GDP.",
+      "hint": "Values in rupees can be summed; physical units cannot"
+    },
+    {
+      "id": "eco-02-fc-25",
+      "type": "cause-effect",
+      "topic": "Organised vs Unorganised & Public vs Private Sectors",
+      "front": "Why does India still have one of the highest Infant Mortality Rates in states like Odisha and Madhya Pradesh despite private hospitals existing?",
+      "back": "Private healthcare is expensive and concentrated in cities; nearly half of India's children are malnourished and a quarter critically ill—showing why the government must expand affordable public health, safe drinking water, and nutrition programmes.",
+      "hint": "Public responsibility for basic human development"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "eco-02-q-01",
+      "topic": "Primary, Secondary & Tertiary Sectors",
+      "questionType": "mcq",
+      "question": "Which group of activities belongs ENTIRELY to the Primary Sector?",
+      "options": [
+        "Dairy, Fishing, Forestry, Mining",
+        "Banking, Transport, Teaching, Trade",
+        "Sugar milling, Cotton spinning, Brick making",
+        "Tailoring, Pot making, Courier service"
+      ],
+      "correctIndex": 0,
+      "explanation": "Primary sector activities produce goods directly by exploiting natural resources—agriculture, dairy, fishing, forestry, and mining."
+    },
+    {
+      "id": "eco-02-q-02",
+      "topic": "GDP Calculation & Rising Importance of Tertiary Sector",
+      "questionType": "mcq",
+      "question": "A farmer sells wheat to a flour mill for ₹20/kg. The mill grinds it and sells flour to a biscuit company for ₹25/kg. The biscuit company sells final biscuit packets to consumers for ₹80. Which value is added to GDP?",
+      "options": [
+        "₹20 + ₹25 + ₹80 = ₹125",
+        "₹80 (value of final goods only)",
+        "₹20 + ₹25 = ₹45",
+        "₹25 + ₹80 = ₹105"
+      ],
+      "correctIndex": 1,
+      "explanation": "Only final goods and services (₹80) are counted in GDP because the final price already includes the value of all intermediate goods (wheat and flour)."
+    },
+    {
+      "id": "eco-02-q-03",
+      "topic": "GDP Calculation & Rising Importance of Tertiary Sector",
+      "questionType": "mcq",
+      "question": "Which statement accurately describes the mismatch in India's economic sectors?",
+      "options": [
+        "Primary sector produces the highest share of GDP while Tertiary employs the most workers",
+        "Tertiary sector is the largest producer in GDP, while the Primary sector continues to be the largest employer",
+        "Secondary sector employs 90% of India's workforce",
+        "All three sectors have identical shares in both GDP and employment"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Tertiary (service) sector became India's largest contributor to GDP, but enough jobs were not created in industry/services, leaving the Primary sector as the largest employer."
+    },
+    {
+      "id": "eco-02-q-04",
+      "topic": "Disguised Unemployment & MGNREGA 2005",
+      "questionType": "case-based",
+      "question": "Five members of a rural family work together on a 2-hectare farm. When two of them leave for factory work in a nearby town, the total crop output of the farm stays exactly the same. What type of unemployment existed on the farm?",
+      "options": [
+        "Seasonal unemployment only",
+        "Disguised unemployment (underemployment)",
+        "Organised unemployment",
+        "Educated unemployment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Disguised unemployment (underemployment) occurs when more people are working than needed, so removing extra workers does not reduce total output."
+    },
+    {
+      "id": "eco-02-q-05",
+      "topic": "Disguised Unemployment & MGNREGA 2005",
+      "questionType": "mcq",
+      "question": "Under MGNREGA 2005, how many days of wage employment per year are guaranteed by the government to rural households in need of work (with unemployment allowance if it fails)?",
+      "options": [
+        "50 days",
+        "100 days",
+        "150 days",
+        "200 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "MGNREGA 2005 guarantees 100 days of employment in a year in rural areas; if the government fails to provide it, it pays unemployment allowances."
+    },
+    {
+      "id": "eco-02-q-06",
+      "topic": "Organised vs Unorganised & Public vs Private Sectors",
+      "questionType": "differentiate",
+      "question": "Kanta gets a fixed monthly salary, paid Sunday holidays, provident fund, and medical allowance; Kamal works as a daily-wage helper in a grocery shop with no paid leave or job security. Kanta and Kamal work respectively in:",
+      "options": [
+        "Unorganised sector and Organised sector",
+        "Organised sector and Unorganised sector",
+        "Primary sector and Secondary sector",
+        "Private sector and Public sector only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kanta enjoys registered employment terms, paid leave, PF, and job security (Organised sector), while Kamal works without formal protections or benefits (Unorganised sector)."
+    },
+    {
+      "id": "eco-02-q-07",
+      "topic": "Organised vs Unorganised & Public vs Private Sectors",
+      "questionType": "mcq",
+      "question": "In rural India, small and marginal farmers (needing credit, seeds, storage, and marketing support) form roughly what share of all rural households?",
+      "options": [
+        "Nearly 20%",
+        "Nearly 40%",
+        "Nearly 60%",
+        "Nearly 80%"
+      ],
+      "correctIndex": 3,
+      "explanation": "In rural areas, the unorganised sector mostly comprises landless agricultural labourers, small and marginal farmers (nearly 80% of rural households in India), sharecroppers, and artisans."
+    },
+    {
+      "id": "eco-02-q-08",
+      "topic": "Organised vs Unorganised & Public vs Private Sectors",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Major infrastructure projects like railways, harbours, dams, and public schools are mostly undertaken by the Public Sector.\nReason (R): These projects require huge sums of money beyond private capacity, and private companies would charge prices too high for ordinary citizens to afford.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "The Public Sector focuses on public welfare and provides high-capital, essential services at reasonable cost that private firms either cannot fund or would price too high."
+    },
+    {
+      "id": "eco-02-q-09",
+      "topic": "GDP Calculation & Rising Importance of Tertiary Sector",
+      "questionType": "mcq",
+      "question": "Which of the following explains the rising demand for services like tourism, eating out, shopping, and private hospitals in India?",
+      "options": [
+        "Decline in rural population to zero",
+        "Rising income levels of certain sections of people",
+        "Closure of all manufacturing factories",
+        "Abolition of banks and transport"
+      ],
+      "correctIndex": 1,
+      "explanation": "As income levels rise, certain sections of people demand more services like eating out, tourism, shopping, private schools/hospitals, and professional training."
+    },
+    {
+      "id": "eco-02-q-10",
+      "topic": "Organised vs Unorganised & Public vs Private Sectors",
+      "questionType": "mcq",
+      "question": "Which pair consists ONLY of Public Sector enterprises?",
+      "options": [
+        "Indian Railways and Post Office",
+        "TISCO and Reliance Industries",
+        "Indian Railways and TISCO",
+        "Post Office and Bajaj Auto"
+      ],
+      "correctIndex": 0,
+      "explanation": "Indian Railways and Post Office are owned and operated by the government (Public Sector), whereas TISCO and Reliance Industries are Private Sector."
+    }
+  ]
+}

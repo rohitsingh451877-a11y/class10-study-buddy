@@ -1,0 +1,351 @@
+{
+  "id": "chem-01",
+  "subject": "chemistry",
+  "unit": "Unit I: Chemical Substances - Nature and Behaviour",
+  "chapterNumber": 1,
+  "title": "Chemical Reactions and Equations",
+  "flashcards": [
+    {
+      "id": "chem-01-fc-01",
+      "type": "term-definition",
+      "topic": "Chemical Equations & Balancing",
+      "front": "What 4 observations help us tell that a chemical reaction has taken place?",
+      "back": "1. Change in state\n2. Change in colour\n3. Evolution of a gas\n4. Change in temperature",
+      "hint": "Think of the magnesium, zinc+acid, and lead nitrate activities"
+    },
+    {
+      "id": "chem-01-fc-02",
+      "type": "cause-effect",
+      "topic": "Chemical Equations & Balancing",
+      "front": "Why should a magnesium ribbon be cleaned with sandpaper before burning in air?",
+      "back": "To remove the protective layer of basic magnesium carbonate / magnesium oxide formed on its surface by reacting with air, so it burns easily with a dazzling white flame.",
+      "hint": "A surface coating slows down burning"
+    },
+    {
+      "id": "chem-01-fc-03",
+      "type": "reaction-equation",
+      "topic": "Chemical Equations & Balancing",
+      "front": "Write the balanced equation for burning magnesium ribbon in air.",
+      "back": "2Mg(s) + O₂(g) → 2MgO(s)\nObservation: Burns with a dazzling white flame and forms a white powder (magnesium oxide).",
+      "hint": "Product is a white powder"
+    },
+    {
+      "id": "chem-01-fc-04",
+      "type": "term-definition",
+      "topic": "Chemical Equations & Balancing",
+      "front": "Which fundamental law requires us to balance every chemical equation?",
+      "back": "Law of Conservation of Mass: Mass can neither be created nor destroyed in a chemical reaction, so the total number of atoms of each element must be equal on both sides.",
+      "hint": "Applies to total mass of reactants vs products"
+    },
+    {
+      "id": "chem-01-fc-05",
+      "type": "reaction-equation",
+      "topic": "Chemical Equations & Balancing",
+      "front": "Balance the reaction of red-hot iron with steam:\nFe(s) + H₂O(g) → Fe₃O₄(s) + H₂(g)",
+      "back": "3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g)\nNote: H₂O is in gaseous state (steam) here.",
+      "hint": "Start by balancing the 4 oxygen atoms in Fe₃O₄"
+    },
+    {
+      "id": "chem-01-fc-06",
+      "type": "reaction-equation",
+      "topic": "Chemical Equations & Balancing",
+      "front": "What conditions are written above/below the arrow in:\n6CO₂(aq) + 12H₂O(l) → C₆H₁₂O₆(aq) + 6O₂(aq) + 6H₂O(l)?",
+      "back": "Sunlight (above arrow) and Chlorophyll (below arrow) — the reaction is photosynthesis.",
+      "hint": "Occurs in green leaves during daytime"
+    },
+    {
+      "id": "chem-01-fc-07",
+      "type": "reaction-equation",
+      "topic": "Combination & Decomposition Reactions",
+      "front": "Write the balanced equation for slaking of lime (quicklime + water). Is it exothermic or endothermic?",
+      "back": "CaO(s) + H₂O(l) → Ca(OH)₂(aq) + Heat\nIt is an exothermic combination reaction (the beaker becomes hot).",
+      "hint": "CaO is quicklime; Ca(OH)₂ is slaked lime"
+    },
+    {
+      "id": "chem-01-fc-08",
+      "type": "cause-effect",
+      "topic": "Combination & Decomposition Reactions",
+      "front": "Why do whitewashed walls develop a shiny white finish after two to three days?",
+      "back": "Slaked lime [Ca(OH)₂] applied on walls reacts slowly with CO₂ in air to form a thin, shiny layer of calcium carbonate (CaCO₃):\nCa(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)",
+      "hint": "A gas in the air reacts with slaked lime"
+    },
+    {
+      "id": "chem-01-fc-09",
+      "type": "term-definition",
+      "topic": "Combination & Decomposition Reactions",
+      "front": "Differentiate between exothermic and endothermic reactions with one NCERT example each.",
+      "back": "Exothermic: Releases heat along with products (e.g., Respiration: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + Energy, or burning natural gas).\nEndothermic: Absorbs energy (heat/light/electricity) to occur (e.g., thermal decomposition of CaCO₃ → CaO + CO₂).",
+      "hint": "Exo = exit of heat; Endo = enters"
+    },
+    {
+      "id": "chem-01-fc-10",
+      "type": "reaction-equation",
+      "topic": "Combination & Decomposition Reactions",
+      "front": "What happens when ferrous sulphate crystals (FeSO₄·7H₂O) are heated strongly in a dry boiling tube?",
+      "back": "2FeSO₄(s) —(Heat)→ Fe₂O₃(s) + SO₂(g) + SO₃(g)\nGreen crystals first lose water (turn white) and then decompose into reddish-brown ferric oxide with the smell of burning sulphur.",
+      "hint": "One solid breaks into one reddish-brown solid and two gases"
+    },
+    {
+      "id": "chem-01-fc-11",
+      "type": "reaction-equation",
+      "topic": "Combination & Decomposition Reactions",
+      "front": "What is observed when lead nitrate [Pb(NO₃)₂] powder is heated? Write the balanced equation.",
+      "back": "2Pb(NO₃)₂(s) —(Heat)→ 2PbO(s) + 4NO₂(g) + O₂(g)\nBrown fumes of nitrogen dioxide (NO₂) gas are emitted, leaving yellow lead(II) oxide (PbO) residue.",
+      "hint": "Look for the characteristic brown fumes"
+    },
+    {
+      "id": "chem-01-fc-12",
+      "type": "cause-effect",
+      "topic": "Combination & Decomposition Reactions",
+      "front": "In the electrolysis of water, why is the volume of gas collected at one electrode double that at the other? Name both gases.",
+      "back": "2H₂O(l) —(Electricity)→ 2H₂(g) + O₂(g)\nWater contains H and O in a 2:1 molar/volume ratio. Hydrogen (H₂) is collected at the cathode (double volume) and Oxygen (O₂) at the anode.",
+      "hint": "Check the formula H₂O"
+    },
+    {
+      "id": "chem-01-fc-13",
+      "type": "reaction-equation",
+      "topic": "Combination & Decomposition Reactions",
+      "front": "Why do white silver chloride (AgCl) and pale yellow silver bromide (AgBr) turn grey in sunlight? Where is this used?",
+      "back": "Photolytic decomposition:\n2AgCl(s) —(Sunlight)→ 2Ag(s) + Cl₂(g)\n2AgBr(s) —(Sunlight)→ 2Ag(s) + Br₂(g)\nGrey metallic silver is formed. Used in black-and-white photography.",
+      "hint": "Energy comes from sunlight"
+    },
+    {
+      "id": "chem-01-fc-14",
+      "type": "reaction-equation",
+      "topic": "Displacement & Double Displacement",
+      "front": "What happens when an iron nail is dipped in blue copper sulphate (CuSO₄) solution for 20 minutes?",
+      "back": "Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s)\nIron displaces copper: the blue solution fades to light green (FeSO₄), and a brownish coating of copper forms on the iron nail.",
+      "hint": "Iron is more reactive than copper"
+    },
+    {
+      "id": "chem-01-fc-15",
+      "type": "term-definition",
+      "topic": "Displacement & Double Displacement",
+      "front": "How is a displacement reaction different from a double displacement reaction?",
+      "back": "Displacement: A more reactive element displaces a less reactive element from its compound (e.g., Zn + CuSO₄ → ZnSO₄ + Cu).\nDouble displacement: Two compounds exchange ions to form two new compounds, often giving an insoluble precipitate (e.g., Na₂SO₄ + BaCl₂ → BaSO₄↓ + 2NaCl).",
+      "hint": "One involves an element + compound; the other involves ion exchange between two compounds"
+    },
+    {
+      "id": "chem-01-fc-16",
+      "type": "reaction-equation",
+      "topic": "Displacement & Double Displacement",
+      "front": "Write the balanced equation and observation when sodium sulphate solution is mixed with barium chloride solution.",
+      "back": "Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ + 2NaCl(aq)\nA white insoluble precipitate of barium sulphate (BaSO₄) forms immediately.",
+      "hint": "This is both a double displacement and a precipitation reaction"
+    },
+    {
+      "id": "chem-01-fc-17",
+      "type": "reaction-equation",
+      "topic": "Displacement & Double Displacement",
+      "front": "What happens when aqueous potassium iodide (KI) is added to aqueous lead(II) nitrate [Pb(NO₃)₂]?",
+      "back": "Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s)↓ + 2KNO₃(aq)\nA bright yellow precipitate of lead(II) iodide (PbI₂) is formed (double displacement / precipitation).",
+      "hint": "Think of the colour of lead iodide"
+    },
+    {
+      "id": "chem-01-fc-18",
+      "type": "term-definition",
+      "topic": "Oxidation, Reduction & Redox",
+      "front": "Define oxidation and reduction in terms of oxygen and hydrogen.",
+      "back": "Oxidation: Gain of oxygen OR loss of hydrogen by a substance.\nReduction: Loss of oxygen OR gain of hydrogen by a substance.\nWhen both happen together, it is a redox reaction.",
+      "hint": "OIL RIG works for electrons; Class 10 NCERT defines via O and H"
+    },
+    {
+      "id": "chem-01-fc-19",
+      "type": "reaction-equation",
+      "topic": "Oxidation, Reduction & Redox",
+      "front": "Why does brown copper powder turn black on heating in air, and how can the brown colour be restored?",
+      "back": "1. Heating in air (oxidation): 2Cu(s) + O₂(g) —(Heat)→ 2CuO(s) [black copper(II) oxide].\n2. Passing H₂ gas over hot CuO (redox): CuO(s) + H₂(g) —(Heat)→ Cu(s) + H₂O(g) [brown copper returns].",
+      "hint": "Copper(II) oxide is black"
+    },
+    {
+      "id": "chem-01-fc-20",
+      "type": "reaction-equation",
+      "topic": "Oxidation, Reduction & Redox",
+      "front": "In the reaction MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂, identify:\n(a) substance oxidised\n(b) substance reduced",
+      "back": "(a) HCl is oxidised to Cl₂ (loses hydrogen).\n(b) MnO₂ is reduced to MnCl₂ (loses oxygen).",
+      "hint": "Track which species loses H and which loses O"
+    },
+    {
+      "id": "chem-01-fc-21",
+      "type": "term-definition",
+      "topic": "Oxidation, Reduction & Redox",
+      "front": "In ZnO + C → Zn + CO, which is the oxidising agent and which is the reducing agent?",
+      "back": "Oxidising agent: ZnO (it gives oxygen to C and itself gets reduced to Zn).\nReducing agent: C (it removes oxygen from ZnO and itself gets oxidised to CO).",
+      "hint": "The substance reduced acts as the oxidising agent"
+    },
+    {
+      "id": "chem-01-fc-22",
+      "type": "term-definition",
+      "topic": "Corrosion & Rancidity",
+      "front": "What is corrosion? Give three everyday metal examples from NCERT Chapter 1.",
+      "back": "Corrosion is the slow eating away of a metal when attacked by substances around it such as moisture, acids, etc.\nExamples:\n1. Reddish-brown coating on iron (rusting)\n2. Black coating on silver\n3. Green coating on copper",
+      "hint": "Iron, silver, and copper each show a distinct colour"
+    },
+    {
+      "id": "chem-01-fc-23",
+      "type": "cause-effect",
+      "topic": "Corrosion & Rancidity",
+      "front": "Why is corrosion of iron (rusting) considered a serious problem, and how is it commonly prevented?",
+      "back": "Rusting weakens iron structures like car bodies, bridges, iron railings, and ships, causing huge replacement costs.\nPrevention: Painting, oiling, greasing, galvanising (zinc coating), chrome plating, or making alloys.",
+      "hint": "Think bridges, ships, and barriers against air/moisture"
+    },
+    {
+      "id": "chem-01-fc-24",
+      "type": "term-definition",
+      "topic": "Corrosion & Rancidity",
+      "front": "What is rancidity, and why does it happen?",
+      "back": "Rancidity is the spoilage of fats and oils when they are oxidised on exposure to air, causing an unpleasant smell and taste.",
+      "hint": "Happens to oily snacks left open"
+    },
+    {
+      "id": "chem-01-fc-25",
+      "type": "cause-effect",
+      "topic": "Corrosion & Rancidity",
+      "front": "Why do chips manufacturers flush bags of chips with nitrogen gas instead of air?",
+      "back": "Nitrogen (N₂) is an unreactive gas that displaces oxygen from the packet, preventing the oxidation of fats and oils (rancidity) so chips stay fresh and crisp.",
+      "hint": "Removes oxygen to stop oxidation"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "chem-01-q-01",
+      "topic": "Chemical Equations & Balancing",
+      "questionType": "mcq",
+      "question": "To balance the chemical equation: a Fe(s) + b H₂O(g) → c Fe₃O₄(s) + d H₂(g), the values of a, b, c, and d are respectively:",
+      "options": [
+        "3, 4, 1, 4",
+        "2, 3, 1, 3",
+        "3, 2, 1, 2",
+        "1, 4, 1, 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "In Fe₃O₄, there are 3 Fe atoms and 4 O atoms. Putting 3 before Fe and 4 before H₂O balances Fe and O, giving 8 H atoms on the left, which requires 4 H₂ on the right: 3Fe + 4H₂O → Fe₃O₄ + 4H₂."
+    },
+    {
+      "id": "chem-01-q-02",
+      "topic": "Chemical Equations & Balancing",
+      "questionType": "mcq",
+      "question": "Before burning a magnesium ribbon in air, a student rubs it with sandpaper. What is the main reason for doing this?",
+      "options": [
+        "To make the ribbon thinner so it heats faster",
+        "To remove the layer of magnesium oxide / carbonate formed on its surface",
+        "To add carbon particles that act as a catalyst",
+        "To prevent magnesium from reacting with nitrogen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Magnesium reacts slowly with moist air to form a protective coating on its surface. Rubbing with sandpaper removes this layer so pure magnesium reacts readily with oxygen."
+    },
+    {
+      "id": "chem-01-q-03",
+      "topic": "Combination & Decomposition Reactions",
+      "questionType": "mcq",
+      "question": "A student adds water to quicklime (CaO) in a beaker and touches the outside of the beaker. What will she observe?",
+      "options": [
+        "The beaker feels cold because the reaction is endothermic",
+        "A brown gas evolves with no temperature change",
+        "The beaker feels hot because slaking of lime is an exothermic combination reaction",
+        "A white precipitate of calcium carbonate settles immediately"
+      ],
+      "correctIndex": 2,
+      "explanation": "CaO(s) + H₂O(l) → Ca(OH)₂(aq) + Heat. Quicklime reacts vigorously with water to form slaked lime, releasing a large amount of heat (exothermic combination reaction)."
+    },
+    {
+      "id": "chem-01-q-04",
+      "topic": "Combination & Decomposition Reactions",
+      "questionType": "mcq",
+      "question": "On heating solid lead(II) nitrate in a dry test tube, brown fumes are observed along with a yellow residue. The brown fumes are of:",
+      "options": [
+        "Oxygen (O₂)",
+        "Nitrogen monoxide (NO)",
+        "Sulphur dioxide (SO₂)",
+        "Nitrogen dioxide (NO₂)"
+      ],
+      "correctIndex": 3,
+      "explanation": "2Pb(NO₃)₂(s) —(Heat)→ 2PbO(s) + 4NO₂(g) + O₂(g). Nitrogen dioxide (NO₂) appears as brown fumes, and PbO is the yellow residue."
+    },
+    {
+      "id": "chem-01-q-05",
+      "topic": "Combination & Decomposition Reactions",
+      "questionType": "mcq",
+      "question": "During the electrolysis of water, the volume of gas collected at the cathode is double the volume of gas collected at the anode. Which gas is collected at the cathode?",
+      "options": [
+        "Hydrogen (H₂)",
+        "Oxygen (O₂)",
+        "Water vapour (H₂O)",
+        "Chlorine (Cl₂)"
+      ],
+      "correctIndex": 0,
+      "explanation": "2H₂O(l) → 2H₂(g) + O₂(g). Hydrogen gas is produced at the cathode (negative electrode) in twice the volume of oxygen gas at the anode."
+    },
+    {
+      "id": "chem-01-q-06",
+      "topic": "Displacement & Double Displacement",
+      "questionType": "mcq",
+      "question": "An iron nail is kept immersed in an aqueous solution of copper sulphate. After 30 minutes, what change is seen?",
+      "options": [
+        "Blue solution turns colourless and a silver coating forms on the nail",
+        "Blue solution turns light green and a reddish-brown layer deposits on the nail",
+        "Solution remains blue and bubbles of hydrogen gas appear",
+        "A white precipitate of iron sulphate settles at the bottom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Iron is more reactive than copper and displaces it: Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s). Ferrous sulphate makes the solution light green while copper coats the nail brown."
+    },
+    {
+      "id": "chem-01-q-07",
+      "topic": "Displacement & Double Displacement",
+      "questionType": "differentiate",
+      "question": "Mixing aqueous solutions of sodium sulphate (Na₂SO₄) and barium chloride (BaCl₂) gives an immediate white precipitate. This reaction is an example of:",
+      "options": [
+        "Combination and redox reaction",
+        "Thermal decomposition reaction",
+        "Double displacement and precipitation reaction",
+        "Single displacement reaction"
+      ],
+      "correctIndex": 2,
+      "explanation": "Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ + 2NaCl(aq). Ions are exchanged between two reactants (double displacement) to form an insoluble white solid BaSO₄ (precipitation)."
+    },
+    {
+      "id": "chem-01-q-08",
+      "topic": "Oxidation, Reduction & Redox",
+      "questionType": "mcq",
+      "question": "Identify the substance oxidised and the oxidising agent in the reaction:\nCuO(s) + H₂(g) —(Heat)→ Cu(s) + H₂O(g)",
+      "options": [
+        "Substance oxidised: CuO; Oxidising agent: H₂",
+        "Substance oxidised: H₂; Oxidising agent: CuO",
+        "Substance oxidised: Cu; Oxidising agent: H₂O",
+        "Substance oxidised: H₂O; Oxidising agent: Cu"
+      ],
+      "correctIndex": 1,
+      "explanation": "H₂ gains oxygen to form H₂O, so H₂ is oxidised. CuO supplies oxygen and gets reduced to Cu, so CuO is the oxidising agent."
+    },
+    {
+      "id": "chem-01-q-09",
+      "topic": "Combination & Decomposition Reactions",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Silver chloride (AgCl) is stored in dark-coloured bottles.\nReason (R): Silver chloride decomposes in sunlight to form grey silver and chlorine gas.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "White silver chloride undergoes photolytic decomposition in sunlight (2AgCl → 2Ag + Cl₂), so dark bottles block sunlight to prevent it from spoiling."
+    },
+    {
+      "id": "chem-01-q-10",
+      "topic": "Corrosion & Rancidity",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Packets of potato chips are flushed with nitrogen gas.\nReason (R): Nitrogen is an antioxidant that speeds up the oxidation of oils and fats.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "Assertion is true, but Reason is false: nitrogen is an unreactive gas that prevents (not speeds up) oxidation of fats and oils, stopping rancidity."
+    }
+  ]
+}

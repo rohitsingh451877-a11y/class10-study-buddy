@@ -1,0 +1,449 @@
+{
+  "id": "geo-04",
+  "subject": "social-science",
+  "unit": "Geography (Contemporary India II)",
+  "chapterNumber": 4,
+  "title": "Agriculture",
+  "flashcards": [
+    {
+      "id": "geo-04-fc-01",
+      "type": "term-definition",
+      "topic": "Types of Farming",
+      "front": "What is Primitive Subsistence Farming (Slash and Burn), and what is it called in North-East India?",
+      "back": "Practised on small patches of land with primitive tools (hoe, dao, digging sticks) and family/community labour, depending on monsoon and natural soil fertility. Farmers clear a patch, grow crops, and shift when soil fertility decreases.\nKnown as 'Jhumming' in North-Eastern states (Assam, Meghalaya, Mizoram, Nagaland).",
+      "hint": "Also called Milpa (Mexico), Roca (Brazil), Bewar (MP), Podu (AP)"
+    },
+    {
+      "id": "geo-04-fc-02",
+      "type": "term-definition",
+      "topic": "Types of Farming",
+      "front": "Differentiate between Intensive Subsistence Farming and Commercial Farming.",
+      "back": "• Intensive Subsistence: Practised in areas of high population pressure on land; labour-intensive, using high doses of biochemical inputs and irrigation for higher output from small holdings (shrinking due to 'right of inheritance').\n• Commercial Farming: Uses higher doses of modern inputs (HYV seeds, chemical fertilisers, pesticides) to obtain higher productivity for market sale (e.g., rice is commercial in Haryana/Punjab, subsistence in Odisha).",
+      "hint": "Small family holdings vs market-oriented high inputs"
+    },
+    {
+      "id": "geo-04-fc-03",
+      "type": "term-definition",
+      "topic": "Types of Farming",
+      "front": "What is Plantation Agriculture? Give 4 major plantation crops in India.",
+      "back": "A type of commercial farming where a single crop is grown on a large area, acting as an interface of agriculture and industry—using capital-intensive inputs and migrant labourers, with all produce used as raw material in industries.\nExamples: Tea (Assam & North Bengal), Coffee (Karnataka), Rubber (Kerala), Sugarcane, Banana.",
+      "hint": "Single crop on large estate + transport/processing link"
+    },
+    {
+      "id": "geo-04-fc-04",
+      "type": "term-definition",
+      "topic": "Cropping Pattern (Rabi, Kharif, Zaid)",
+      "front": "Describe the Rabi cropping season (sowing, harvesting, and 4 major crops).",
+      "back": "• Sown: Winter (October to December)\n• Harvested: Summer (April to June)\n• Major crops: Wheat, barley, peas, gram, and mustard.\n• Major states: Punjab, Haryana, Himachal Pradesh, J&K, Uttarakhand, Uttar Pradesh (aided by western temperate cyclones & Green Revolution).",
+      "hint": "Winter sown, summer harvested"
+    },
+    {
+      "id": "geo-04-fc-05",
+      "type": "term-definition",
+      "topic": "Cropping Pattern (Rabi, Kharif, Zaid)",
+      "front": "Describe the Kharif cropping season (sowing, harvesting, and 4 major crops). What are Aus, Aman, and Boro?",
+      "back": "• Sown: Onset of monsoon (June–July)\n• Harvested: September–October\n• Major crops: Paddy (rice), maize, jowar, bajra, tur (arhar), moong, urad, cotton, jute, groundnut, soyabean.\n• Aus, Aman, and Boro: Three crops of paddy grown in a single year in Assam, West Bengal, and Odisha.",
+      "hint": "Monsoon crops"
+    },
+    {
+      "id": "geo-04-fc-06",
+      "type": "term-definition",
+      "topic": "Cropping Pattern (Rabi, Kharif, Zaid)",
+      "front": "What is the Zaid season, and which crops are grown during it?",
+      "back": "A short summer cropping season between the Rabi and Kharif seasons (roughly March–June).\nCrops: Watermelon, muskmelon, cucumber, vegetables, and fodder crops.",
+      "hint": "Short summer season between Rabi and Kharif"
+    },
+    {
+      "id": "geo-04-fc-07",
+      "type": "term-definition",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "State the temperature, rainfall, and major producing regions for Rice (India's #1 staple food crop).",
+      "back": "• Season: Kharif crop\n• Temperature: High (> 25 °C)\n• Rainfall: High humidity, annual rainfall above 100 cm (grown with canal/tubewell irrigation in Punjab, Haryana, western UP, parts of Rajasthan).\n• Major areas: Plains of north and north-eastern India, coastal areas, and deltaic regions.",
+      "hint": "India is the 2nd largest producer after China"
+    },
+    {
+      "id": "geo-04-fc-08",
+      "type": "term-definition",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "State the climate, rainfall, and two major growing zones for Wheat.",
+      "back": "• Season: Rabi crop (2nd most important cereal crop)\n• Climate: Cool growing season and bright sunshine at ripening.\n• Rainfall: 50 to 75 cm evenly distributed over growing season.\n• Two zones: (1) Ganga–Satluj plains in the north-west; (2) Black soil region of the Deccan (Punjab, Haryana, UP, MP, Bihar, Rajasthan).",
+      "hint": "50–75 cm rainfall"
+    },
+    {
+      "id": "geo-04-fc-09",
+      "type": "term-definition",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "Name the three major Millets (coarse grains) of India and state which one is rich in iron and calcium.",
+      "back": "Jowar, Bajra, and Ragi.\n• Ragi: Very rich in iron, calcium, other micro-nutrients, and roughage (grows well on red, black, sandy, loamy, shallow black soils in Karnataka, TN, HP, etc.).\n• Jowar: 3rd most important food crop by area/production; rain-fed.\n• Bajra: Grows well on sandy soils and shallow black soil (Rajasthan, UP, Maharashtra, Gujarat, Haryana).",
+      "hint": "Jowar, Bajra, Ragi"
+    },
+    {
+      "id": "geo-04-fc-10",
+      "type": "term-definition",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "What are the climate/soil needs of Maize, and in which state is it also grown as a Rabi crop?",
+      "back": "Used as both food and fodder; Kharif crop requiring 21 °C–27 °C and growing well in old alluvial soil. In states like Bihar, maize is grown in the Rabi season as well.",
+      "hint": "Food + fodder; 21–27 °C"
+    },
+    {
+      "id": "geo-04-fc-11",
+      "type": "cause-effect",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "Why are pulses grown in rotation with other crops, and which single pulse is an exception?",
+      "back": "India is the largest producer and consumer of pulses (major protein source in vegetarian diets). Being leguminous crops, all pulses EXCEPT Arhar (Tur) help restore soil fertility by fixing nitrogen from the air.",
+      "hint": "Remember the exception: Arhar (Tur)"
+    },
+    {
+      "id": "geo-04-fc-12",
+      "type": "term-definition",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "State the temperature, rainfall, and main products of Sugarcane.",
+      "back": "Tropical and subtropical crop; grows well in hot and humid climate with temperature 21 °C–27 °C and annual rainfall 75–100 cm. Main source of sugar, gur (jaggery), khandsari, and molasses (UP is a major producer along with Maharashtra, Karnataka, TN, AP, Bihar, Punjab, Haryana).",
+      "hint": "21–27 °C, 75–100 cm rainfall"
+    },
+    {
+      "id": "geo-04-fc-13",
+      "type": "term-definition",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "Classify India's oilseeds into Kharif, Rabi, or Both (Groundnut, Mustard, Linseed, Sesamum, Castor).",
+      "back": "• Groundnut: Kharif crop (accounts for ~half of major oilseeds produced in India; Gujarat is largest producer).\n• Linseed & Mustard: Rabi crops.\n• Sesamum: Kharif in north India, Rabi in south India.\n• Castor seed: Grown as both Rabi and Kharif crop.",
+      "hint": "Sesamum switches season between North & South"
+    },
+    {
+      "id": "geo-04-fc-14",
+      "type": "term-definition",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "State the climatic/soil needs of Tea and Coffee in India.",
+      "back": "• Tea: Tropical/subtropical; deep, fertile, well-drained soil rich in humus; warm, moist, frost-free climate all year with frequent evenly distributed showers (Assam, Darjeeling/Jalpaiguri in WB, TN, Kerala).\n• Coffee: Arabica variety initially brought from Yemen; cultivation introduced on the Baba Budan Hills and confined to Nilgiri in Karnataka, Kerala, and Tamil Nadu.",
+      "hint": "Arabica from Yemen → Baba Budan Hills"
+    },
+    {
+      "id": "geo-04-fc-15",
+      "type": "term-definition",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "State the temperature, rainfall, and leading state for Rubber in India.",
+      "back": "Equatorial crop (also grown in tropical/subtropical areas); requires moist and humid climate with rainfall > 200 cm and temperature > 25 °C.\nMainly grown in Kerala, Tamil Nadu, Karnataka, Andaman & Nicobar Islands, and Garo hills of Meghalaya.",
+      "hint": "More than 200 cm rain and > 25 °C"
+    },
+    {
+      "id": "geo-04-fc-16",
+      "type": "term-definition",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "List the four major fibre crops of India and define 'Sericulture'.",
+      "back": "Four major fibre crops: Cotton, Jute, Hemp, and Natural Silk (first three are derived from soil crops; silk comes from cocoons of silkworms fed on green mulberry leaves).\n• Sericulture: Rearing of silkworms for the production of silk fibre.",
+      "hint": "3 plant fibres + 1 animal fibre"
+    },
+    {
+      "id": "geo-04-fc-17",
+      "type": "term-definition",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "State the climatic, soil, and frost requirements for Cotton.",
+      "back": "Kharif crop (takes 6–8 months to mature); grows well in drier parts of black cotton soil of the Deccan plateau. Requires high temperature, light rainfall/irrigation, 210 frost-free days, and bright sunshine for growth.",
+      "hint": "210 frost-free days + black soil"
+    },
+    {
+      "id": "geo-04-fc-18",
+      "type": "term-definition",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "Why is Jute called the 'golden fibre', where does it grow best, and why is it losing market share?",
+      "back": "Grows well on well-drained fertile soils in flood plains where soils are renewed every year (West Bengal, Bihar, Assam, Odisha, Meghalaya); requires high temperature during growth. Used for gunny bags, mats, ropes, yarn, carpets.\nLosing market due to high cost against synthetic fibres and packing materials, particularly nylon.",
+      "hint": "Floodplains + competition from nylon"
+    },
+    {
+      "id": "geo-04-fc-19",
+      "type": "date-event",
+      "topic": "Technological & Institutional Reforms",
+      "front": "What institutional land reforms were prioritised right after Independence (First Five Year Plan)?",
+      "back": "Collectivisation, consolidation of land holdings, cooperation, and abolition of zamindari (land reform was the main focus of the First Five Year Plan, though implementation was weak).",
+      "hint": "Consolidation + abolition of zamindari"
+    },
+    {
+      "id": "geo-04-fc-20",
+      "type": "date-event",
+      "topic": "Technological & Institutional Reforms",
+      "front": "What agricultural reforms took place in India in the 1960s–1970s vs the 1980s–1990s?",
+      "back": "• 1960s–1970s: Green Revolution (package technology, HYV seeds, fertilisers, irrigation) and White Revolution (Operation Flood for milk), though benefits stayed concentrated in select areas.\n• 1980s–1990s: Comprehensive land development programme combining institutional and technical reforms.",
+      "hint": "Green + White Revolution → Comprehensive reforms"
+    },
+    {
+      "id": "geo-04-fc-21",
+      "type": "term-definition",
+      "topic": "Technological & Institutional Reforms",
+      "front": "List 4 specific farmer welfare schemes/measures introduced in India.",
+      "back": "1. Crop insurance against drought, flood, cyclone, fire, and disease.\n2. Establishment of Grameen banks, cooperative societies, and banks for providing loans at lower interest rates.\n3. Kisan Credit Card (KCC) and Personal Accident Insurance Scheme (PAIS).\n4. Special weather bulletins & agricultural programmes on radio/TV, plus Minimum Support Price (MSP) and procurement prices to protect farmers from middlemen.",
+      "hint": "KCC, PAIS, MSP, Crop insurance"
+    },
+    {
+      "id": "geo-04-fc-22",
+      "type": "date-event",
+      "topic": "Technological & Institutional Reforms",
+      "front": "What was the 'Bhoodan–Gramdan' movement (Blood-less Revolution), and who initiated it?",
+      "back": "Initiated by Vinoba Bhave (Gandhi's spiritual heir). At Pochampalli (Andhra Pradesh), Shri Ram Chandra Reddy stood up and offered 80 acres of land to 80 landless villagers (Bhoodan). Later zamindars offered entire villages (Gramdan). Also known as the Blood-less Revolution.",
+      "hint": "Vinoba Bhave at Pochampalli"
+    },
+    {
+      "id": "geo-04-fc-23",
+      "type": "cause-effect",
+      "topic": "Types of Farming",
+      "front": "How has the 'right of inheritance' made Indian farming uneconomical in intensive subsistence areas?",
+      "back": "Dividing land equally among successive generations has made land-holding sizes smaller and uneconomical, forcing farmers to squeeze maximum output from limited land and creating enormous pressure on agricultural land.",
+      "hint": "Land fragmentation across generations"
+    },
+    {
+      "id": "geo-04-fc-24",
+      "type": "term-definition",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "Name the leading producing states (for Geography map identification) of Rice and Wheat.",
+      "back": "• Major Rice states: West Bengal, Uttar Pradesh, Punjab, Odisha, Andhra Pradesh, Tamil Nadu, Bihar, Assam.\n• Major Wheat states: Punjab, Haryana, Uttar Pradesh, Madhya Pradesh, Bihar, Rajasthan.",
+      "hint": "Eastern/coastal plains for Rice; NW/Ganga-Satluj plains for Wheat"
+    },
+    {
+      "id": "geo-04-fc-25",
+      "type": "term-definition",
+      "topic": "Major Food & Non-Food Crops",
+      "front": "Name the major producing states of Sugarcane, Tea, Coffee, Rubber, Cotton, and Jute.",
+      "back": "• Sugarcane: Uttar Pradesh (largest), Maharashtra, Karnataka, Tamil Nadu.\n• Tea: Assam, West Bengal (Darjeeling/Jalpaiguri), Tamil Nadu, Kerala.\n• Coffee: Karnataka (largest), Kerala, Tamil Nadu.\n• Rubber: Kerala (largest), Tamil Nadu, Karnataka.\n• Cotton: Maharashtra, Gujarat, Madhya Pradesh, Telangana.\n• Jute: West Bengal (largest), Bihar, Assam, Odisha.",
+      "hint": "Key state-crop pairs for map work"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "geo-04-q-01",
+      "topic": "Types of Farming",
+      "questionType": "mcq",
+      "question": "In North-Eastern states like Assam, Meghalaya, Mizoram, and Nagaland, 'slash and burn' primitive subsistence agriculture is locally known as:",
+      "options": [
+        "Podu",
+        "Bewar",
+        "Jhumming",
+        "Kumari"
+      ],
+      "correctIndex": 2,
+      "explanation": "Slash-and-burn agriculture is known as Jhumming in Assam, Meghalaya, Mizoram, and Nagaland. (Podu = AP, Bewar = MP, Kumari = Western Ghats.)"
+    },
+    {
+      "id": "geo-04-q-02",
+      "topic": "Cropping Pattern (Rabi, Kharif, Zaid)",
+      "questionType": "mcq",
+      "question": "Which group consists ONLY of Rabi crops?",
+      "options": [
+        "Paddy, Maize, Jowar, Cotton",
+        "Wheat, Barley, Peas, Gram, Mustard",
+        "Watermelon, Muskmelon, Cucumber",
+        "Jute, Groundnut, Soyabean, Tur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rabi crops are sown in winter (Oct–Dec) and harvested in summer (Apr–Jun): wheat, barley, peas, gram, and mustard."
+    },
+    {
+      "id": "geo-04-q-03",
+      "topic": "Cropping Pattern (Rabi, Kharif, Zaid)",
+      "questionType": "mcq",
+      "question": "In states like Assam, West Bengal, and Odisha, three crops of paddy are grown in a year. What are they called?",
+      "options": [
+        "Rabi, Kharif, and Zaid",
+        "Aus, Aman, and Boro",
+        "Jowar, Bajra, and Ragi",
+        "Khadar, Bangar, and Regur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aus, Aman, and Boro are the three seasonal paddy crops grown annually in Assam, West Bengal, and Odisha."
+    },
+    {
+      "id": "geo-04-q-04",
+      "topic": "Major Food & Non-Food Crops",
+      "questionType": "mcq",
+      "question": "Which pulse crop does NOT restore soil fertility by fixing atmospheric nitrogen?",
+      "options": [
+        "Gram",
+        "Moong",
+        "Urad",
+        "Arhar (Tur)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Being leguminous crops, all pulses except Arhar (Tur) help restore soil fertility by fixing nitrogen from the air."
+    },
+    {
+      "id": "geo-04-q-05",
+      "topic": "Major Food & Non-Food Crops",
+      "questionType": "case-based",
+      "question": "A crop requires high temperature, light rainfall, 210 frost-free days, bright sunshine, and grows best in the black soil of the Deccan plateau (taking 6 to 8 months to mature). Identify the crop:",
+      "options": [
+        "Jute",
+        "Rubber",
+        "Cotton",
+        "Wheat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cotton requires high temperature, light rainfall/irrigation, 210 frost-free days, bright sunshine, and grows well in black cotton soil."
+    },
+    {
+      "id": "geo-04-q-06",
+      "topic": "Major Food & Non-Food Crops",
+      "questionType": "mcq",
+      "question": "Which crop requires a moist and humid climate with rainfall of MORE than 200 cm and temperature above 25 °C, and is mainly grown in Kerala?",
+      "options": [
+        "Wheat",
+        "Rubber",
+        "Jowar",
+        "Mustard"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rubber is an equatorial crop requiring moist/humid climate, rainfall > 200 cm, and temperature > 25 °C; Kerala is its leading producer."
+    },
+    {
+      "id": "geo-04-q-07",
+      "topic": "Major Food & Non-Food Crops",
+      "questionType": "mcq",
+      "question": "Which variety of coffee, initially brought from Yemen, is produced in India on the Baba Budan Hills and Nilgiris?",
+      "options": [
+        "Robusta",
+        "Arabica",
+        "Liberica",
+        "Assamica"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Arabica variety of coffee, initially brought from Yemen, is grown in India (famous for high global demand)."
+    },
+    {
+      "id": "geo-04-q-08",
+      "topic": "Major Food & Non-Food Crops",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Jute is losing its market to synthetic fibres and packing materials, particularly nylon.\nReason (R): Jute products are relatively high-cost compared to cheap synthetic substitutes.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Known as the golden fibre, jute is losing markets due to its high cost compared to synthetic fibres like nylon."
+    },
+    {
+      "id": "geo-04-q-09",
+      "topic": "Technological & Institutional Reforms",
+      "questionType": "mcq",
+      "question": "Who initiated the 'Bhoodan–Gramdan' movement (also known as the Blood-less Revolution) starting at Pochampalli in Andhra Pradesh?",
+      "options": [
+        "Mahatma Gandhi",
+        "Vinoba Bhave",
+        "Jawaharlal Nehru",
+        "M.S. Swaminathan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vinoba Bhave initiated the Bhoodan–Gramdan movement when Shri Ram Chandra Reddy offered 80 acres of land at Pochampalli for 80 landless villagers."
+    },
+    {
+      "id": "geo-04-q-10",
+      "topic": "Technological & Institutional Reforms",
+      "questionType": "differentiate",
+      "question": "Which two schemes were introduced by the Government of India specifically to give farmers institutional credit access and accident insurance protection?",
+      "options": [
+        "Agenda 21 and Atal Jal",
+        "Kisan Credit Card (KCC) and Personal Accident Insurance Scheme (PAIS)",
+        "Operation Flood and Project Tiger",
+        "Zollverein and Joint Forest Management"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kisan Credit Card (KCC) and Personal Accident Insurance Scheme (PAIS) are key institutional farmer schemes alongside crop insurance and MSP."
+    }
+  ],
+  "mapPoints": [
+    {
+      "id": "geo-04-map-rice",
+      "name": "Major Rice Belt",
+      "category": "crop",
+      "categoryLabel": "Major Crop Area",
+      "x": 475.5,
+      "y": 517.1,
+      "radius": 45,
+      "state": "West Bengal (Leading Rice Belt)",
+      "prompt": "Tap a major Rice-producing eastern deltaic/plain state (West Bengal).",
+      "explanation": "Rice is heavily grown in West Bengal, UP, Punjab, Odisha, and eastern coastal deltas."
+    },
+    {
+      "id": "geo-04-map-wheat",
+      "name": "Major Wheat Belt",
+      "category": "crop",
+      "categoryLabel": "Major Crop Area",
+      "x": 201.7,
+      "y": 321.5,
+      "radius": 42,
+      "state": "Punjab (Major Wheat Belt)",
+      "prompt": "Tap the major North-Western Wheat-producing state (Punjab).",
+      "explanation": "Wheat thrives in the Ganga–Satluj plains of Punjab, Haryana, and western UP."
+    },
+    {
+      "id": "geo-04-map-sugarcane",
+      "name": "Sugarcane (Largest Producer)",
+      "category": "crop",
+      "categoryLabel": "Major Crop Area",
+      "x": 296.5,
+      "y": 413.2,
+      "radius": 48,
+      "state": "Uttar Pradesh",
+      "prompt": "Tap the largest Sugarcane-producing state in India (Uttar Pradesh).",
+      "explanation": "Uttar Pradesh is a major producer of sugarcane alongside Maharashtra and Karnataka."
+    },
+    {
+      "id": "geo-04-map-tea",
+      "name": "Tea (Major Producer)",
+      "category": "crop",
+      "categoryLabel": "Major Crop Area",
+      "x": 603.2,
+      "y": 422.4,
+      "radius": 42,
+      "state": "Assam",
+      "prompt": "Tap the major North-Eastern Tea-producing state (Assam).",
+      "explanation": "Assam (Brahmaputra valley) and Darjeeling/Jalpaiguri in WB are leading tea regions."
+    },
+    {
+      "id": "geo-04-map-coffee",
+      "name": "Coffee (Largest Producer)",
+      "category": "crop",
+      "categoryLabel": "Major Crop Area",
+      "x": 234.3,
+      "y": 782.3,
+      "radius": 42,
+      "state": "Karnataka",
+      "prompt": "Tap the largest Coffee-producing state in India (Baba Budan Hills, Karnataka).",
+      "explanation": "Karnataka produces the largest share of India's Arabica coffee (also Kerala & TN)."
+    },
+    {
+      "id": "geo-04-map-rubber",
+      "name": "Rubber (Leading Producer)",
+      "category": "crop",
+      "categoryLabel": "Major Crop Area",
+      "x": 253.6,
+      "y": 878.1,
+      "radius": 38,
+      "state": "Kerala",
+      "prompt": "Tap the leading Rubber-producing state in India (Kerala).",
+      "explanation": "Kerala leads India's natural rubber production (>200 cm rainfall, >25 °C)."
+    },
+    {
+      "id": "geo-04-map-cotton",
+      "name": "Cotton (Major Producer)",
+      "category": "crop",
+      "categoryLabel": "Major Crop Area",
+      "x": 227.5,
+      "y": 586.1,
+      "radius": 48,
+      "state": "Maharashtra / Gujarat",
+      "prompt": "Tap the black-soil Deccan state famous for Cotton cultivation (Maharashtra).",
+      "explanation": "Maharashtra and Gujarat are leading cotton producers on Deccan black soil."
+    },
+    {
+      "id": "geo-04-map-jute",
+      "name": "Jute (Largest Producer)",
+      "category": "crop",
+      "categoryLabel": "Major Crop Area",
+      "x": 490.0,
+      "y": 496.4,
+      "radius": 42,
+      "state": "West Bengal",
+      "prompt": "Tap the largest Jute-producing state in the Ganga–Brahmaputra floodplain (West Bengal).",
+      "explanation": "West Bengal is the largest producer of raw jute ('golden fibre')."
+    }
+  ]
+}

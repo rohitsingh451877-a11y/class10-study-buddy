@@ -1,0 +1,351 @@
+{
+  "id": "bio-08",
+  "subject": "biology",
+  "unit": "Unit II: World of Living",
+  "chapterNumber": 8,
+  "title": "Heredity",
+  "flashcards": [
+    {
+      "id": "bio-08-fc-01",
+      "type": "term-definition",
+      "topic": "Accumulation of Variations",
+      "front": "Define Heredity and Variations.",
+      "back": "• Heredity: The transmission of traits (characters) from parents to offspring across generations.\n• Variations: Differences among individuals of the same species arising due to inaccuracies in DNA copying and sexual reproduction.",
+      "hint": "Basis of genetics"
+    },
+    {
+      "id": "bio-08-fc-02",
+      "type": "cause-effect",
+      "topic": "Accumulation of Variations",
+      "front": "Why do organisms reproducing sexually show far greater variations than organisms reproducing asexually (like sugarcane or bacteria)?",
+      "back": "Asexual reproduction involves a single parent with minor DNA copying errors only. Sexual reproduction combines DNA from two different parents during gamete fusion, generating much greater diversity.",
+      "hint": "One parent vs two parents"
+    },
+    {
+      "id": "bio-08-fc-03",
+      "type": "cause-effect",
+      "topic": "Accumulation of Variations",
+      "front": "Do all variations in a species have an equal chance of surviving in the environment?",
+      "back": "No. Depending on the nature of the variation, different individuals have different advantages (e.g., heat-resistant bacteria survive a heatwave better than others).",
+      "hint": "Environmental selection favours useful variations"
+    },
+    {
+      "id": "bio-08-fc-04",
+      "type": "term-definition",
+      "topic": "Accumulation of Variations",
+      "front": "What are inherited traits? Give two human examples from NCERT.",
+      "back": "Traits passed from parents to offspring through genes/DNA.\nNCERT example: Free earlobes vs attached earlobes (variants found in human populations).",
+      "hint": "Controlled by genes"
+    },
+    {
+      "id": "bio-08-fc-05",
+      "type": "term-definition",
+      "topic": "Mendel's Monohybrid Cross",
+      "front": "Why did Gregor Mendel choose garden pea (Pisum sativum) plants for his experiments?",
+      "back": "1. Short life cycle (quick results over generations).\n2. Clear contrasting visible traits (tall/short, round/wrinkled seeds, etc.).\n3. Naturally self-pollinating, yet easy to cross-pollinate artificially.\n4. Produces many seeds per generation.",
+      "hint": "Pisum sativum"
+    },
+    {
+      "id": "bio-08-fc-06",
+      "type": "term-definition",
+      "topic": "Mendel's Monohybrid Cross",
+      "front": "Differentiate between Dominant and Recessive traits with an example from Mendel's pea plants.",
+      "back": "• Dominant trait: Expresses itself even when only one copy of its allele is present (e.g., Tallness 'T' in Tt).\n• Recessive trait: Expresses itself only when BOTH copies are recessive (e.g., Dwarfness 't' only in tt).",
+      "hint": "Capital letter = dominant; small letter = recessive"
+    },
+    {
+      "id": "bio-08-fc-07",
+      "type": "term-definition",
+      "topic": "Mendel's Monohybrid Cross",
+      "front": "Differentiate between Genotype and Phenotype.",
+      "back": "• Genotype: The genetic makeup (allele combination) of an organism (e.g., TT, Tt, tt).\n• Phenotype: The observable physical appearance (e.g., Tall or Short).",
+      "hint": "Geno = genes; Pheno = physical"
+    },
+    {
+      "id": "bio-08-fc-08",
+      "type": "term-definition",
+      "topic": "Mendel's Monohybrid Cross",
+      "front": "In Mendel's monohybrid cross between pure tall (TT) and pure short (tt) pea plants, what is observed in F₁ and F₂?",
+      "back": "• F₁ generation: All plants are Tall (Tt) — no medium-height plants.\n• F₂ generation (selfing Tt × Tt): Both tall and short reappear in a 3 : 1 phenotypic ratio (1 TT : 2 Tt : 1 tt genotypic ratio).",
+      "hint": "F₁ = 100% tall; F₂ = 3:1"
+    },
+    {
+      "id": "bio-08-fc-09",
+      "type": "cause-effect",
+      "topic": "Mendel's Monohybrid Cross",
+      "front": "In Mendel's monohybrid cross, why were no 'medium-height' plants produced in the F₁ generation?",
+      "back": "Because traits do not blend. One allele (T for tallness) is dominant over the other (t for shortness), so a single copy of 'T' is enough to make the F₁ plant tall.",
+      "hint": "Law of Dominance"
+    },
+    {
+      "id": "bio-08-fc-10",
+      "type": "term-definition",
+      "topic": "Mendel's Monohybrid Cross",
+      "front": "What does Mendel's Law of Segregation state?",
+      "back": "Each individual has two copies (alleles) of a gene for every trait, and these two copies separate (segregate) during gamete formation so each gamete receives only one allele.",
+      "hint": "Explains why recessive traits reappear in F₂"
+    },
+    {
+      "id": "bio-08-fc-11",
+      "type": "term-definition",
+      "topic": "Mendel's Dihybrid Cross & Independent Assortment",
+      "front": "In Mendel's dihybrid cross (Round-Yellow RRYY × Wrinkled-Green rryy), what are the F₁ plants?",
+      "back": "All F₁ plants have Round, Yellow seeds (genotype RrYy), because Round (R) is dominant over wrinkled (r) and Yellow (Y) is dominant over green (y).",
+      "hint": "Both dominant traits appear in F₁"
+    },
+    {
+      "id": "bio-08-fc-12",
+      "type": "term-definition",
+      "topic": "Mendel's Dihybrid Cross & Independent Assortment",
+      "front": "State the F₂ phenotypic ratio of Mendel's dihybrid cross (RrYy × RrYy) and list the 4 phenotypes.",
+      "back": "Ratio: 9 : 3 : 3 : 1\n• 9 Round, Yellow\n• 3 Round, Green (new combination)\n• 3 Wrinkled, Yellow (new combination)\n• 1 Wrinkled, Green",
+      "hint": "Two new recombinant phenotypes appear!"
+    },
+    {
+      "id": "bio-08-fc-13",
+      "type": "cause-effect",
+      "topic": "Mendel's Dihybrid Cross & Independent Assortment",
+      "front": "What did the appearance of new combinations (round-green and wrinkled-yellow) in the F₂ dihybrid cross prove?",
+      "back": "It proved the Law of Independent Assortment: seed shape (round/wrinkled) and seed colour (yellow/green) are inherited independently of each other.",
+      "hint": "Traits do not stay linked together"
+    },
+    {
+      "id": "bio-08-fc-14",
+      "type": "term-definition",
+      "topic": "Mendel's Dihybrid Cross & Independent Assortment",
+      "front": "If 1600 pea plants are obtained in the F₂ generation of a dihybrid cross (RRYY × rryy), how many will have:\n(a) Round green seeds?\n(b) Wrinkled green seeds?",
+      "back": "Out of 16 parts (9:3:3:1), each part = 1600 / 16 = 100.\n(a) Round green (3/16) = 300 plants\n(b) Wrinkled green (1/16) = 100 plants",
+      "hint": "Multiply total by 3/16 and 1/16"
+    },
+    {
+      "id": "bio-08-fc-15",
+      "type": "term-definition",
+      "topic": "How Traits Get Expressed",
+      "front": "Define a Gene and a Chromosome.",
+      "back": "• Gene: A specific segment of DNA that provides the information (code) for making one protein.\n• Chromosome: Thread-like structure made of DNA and protein inside the nucleus that carries genes.",
+      "hint": "Genes are functional sections of DNA on chromosomes"
+    },
+    {
+      "id": "bio-08-fc-16",
+      "type": "cause-effect",
+      "topic": "How Traits Get Expressed",
+      "front": "Explain how cellular DNA controls a physical trait like tallness in a pea plant.",
+      "back": "A gene on DNA codes for an enzyme that synthesises a growth hormone. If the enzyme works efficiently, plenty of growth hormone is made → plant is tall. If the gene is altered so the enzyme is less efficient → less hormone → plant stays short.",
+      "hint": "DNA → Enzyme → Hormone → Trait"
+    },
+    {
+      "id": "bio-08-fc-17",
+      "type": "cause-effect",
+      "topic": "How Traits Get Expressed",
+      "front": "Why do both parents contribute equally to the DNA of the child?",
+      "back": "Each parent produces germ cells (gametes) containing one chromosome from each pair (23 chromosomes). During fertilisation, the paternal and maternal chromosomes restore the full 23 pairs (46 chromosomes) in the offspring.",
+      "hint": "Equal genetic contribution via gametes"
+    },
+    {
+      "id": "bio-08-fc-18",
+      "type": "cause-effect",
+      "topic": "How Traits Get Expressed",
+      "front": "Why must each germ cell receive ONE chromosome from each pair rather than one random set of 23 chromosomes?",
+      "back": "If a germ cell lacked a chromosome from a pair and got two of another, the resulting zygote would miss essential genes and gain duplicates, disrupting normal stability of DNA.",
+      "hint": "Each chromosome pair carries unique genes"
+    },
+    {
+      "id": "bio-08-fc-19",
+      "type": "term-definition",
+      "topic": "Sex Determination in Humans",
+      "front": "Give examples of animals where sex is NOT genetically determined, and explain how their sex is decided.",
+      "back": "• Some reptiles (e.g., turtles, crocodiles): Temperature at which fertilised eggs are incubated determines whether the offspring is male or female.\n• Snails: Individuals can change sex during their lifetime.",
+      "hint": "Environmental cue instead of sex chromosomes"
+    },
+    {
+      "id": "bio-08-fc-20",
+      "type": "term-definition",
+      "topic": "Sex Determination in Humans",
+      "front": "How many pairs of chromosomes do humans have, and what are the sex chromosomes in females and males?",
+      "back": "Humans have 23 pairs (46 chromosomes): 22 pairs of autosomes + 1 pair of sex chromosomes.\n• Females: Perfect pair XX\n• Males: Mismatched pair XY (Y is shorter)",
+      "hint": "XX vs XY"
+    },
+    {
+      "id": "bio-08-fc-21",
+      "type": "term-definition",
+      "topic": "Sex Determination in Humans",
+      "front": "What types of gametes do human females and human males produce with respect to sex chromosomes?",
+      "back": "• Females (XX): All eggs contain one X chromosome.\n• Males (XY): Half the sperms carry an X chromosome, and half carry a Y chromosome.",
+      "hint": "50% X-sperm, 50% Y-sperm"
+    },
+    {
+      "id": "bio-08-fc-22",
+      "type": "cause-effect",
+      "topic": "Sex Determination in Humans",
+      "front": "Why is the sex of a human child determined by the father and NOT the mother?",
+      "back": "A child always inherits an X chromosome from the mother. If the egg is fertilised by a sperm carrying X → girl (XX); if fertilised by a sperm carrying Y → boy (XY). Thus there is a 50% probability of either sex.",
+      "hint": "Mother can only donate X"
+    },
+    {
+      "id": "bio-08-fc-23",
+      "type": "term-definition",
+      "topic": "Mendel's Monohybrid Cross",
+      "front": "In a cross between a heterozygous tall pea plant (Tt) and a dwarf pea plant (tt), what percentage of offspring will be dwarf?",
+      "back": "50% Tall (Tt) and 50% Dwarf (tt).\n(Gametes from Tt are T and t; from tt are all t → 1 Tt : 1 tt).",
+      "hint": "Draw a 2×1 Punnett square"
+    },
+    {
+      "id": "bio-08-fc-24",
+      "type": "term-definition",
+      "topic": "Mendel's Monohybrid Cross",
+      "front": "If a pure round-seeded pea plant (RR) is crossed with a wrinkled-seeded plant (rr), what is the ratio of RR : Rr : rr in F₂?",
+      "back": "1 RR : 2 Rr : 1 rr (Genotypic ratio); Phenotypic ratio is 3 Round : 1 Wrinkled.",
+      "hint": "Standard F₂ monohybrid genotypic ratio"
+    },
+    {
+      "id": "bio-08-fc-25",
+      "type": "cause-effect",
+      "topic": "How Traits Get Expressed",
+      "front": "A man with blood group A marries a woman with blood group O, and their daughter has blood group O. Can you tell which trait (A or O) is dominant from this info alone?",
+      "back": "No, not with certainty from this info alone (NCERT Intext question!). To know whether A or O is dominant, we'd need to know the blood groups of more individuals/generations, though biologically Iᴬ is dominant over i (O), meaning the father would be Iᴬi.",
+      "hint": "Classic NCERT Intext reasoning question"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bio-08-q-01",
+      "topic": "Accumulation of Variations",
+      "questionType": "mcq",
+      "question": "Why do variations accumulate much faster in sexually reproducing organisms than in asexually reproducing sugarcane plants?",
+      "options": [
+        "Asexual plants do not have DNA",
+        "Sexual reproduction combines DNA from two different individuals in each generation",
+        "Asexual reproduction uses meiosis",
+        "Sexual organisms never experience DNA copying errors"
+      ],
+      "correctIndex": 1,
+      "explanation": "In asexual reproduction, only minor DNA-copying variations occur. Sexual reproduction mixes genetic material from two parents, creating far more variation."
+    },
+    {
+      "id": "bio-08-q-02",
+      "topic": "Mendel's Monohybrid Cross",
+      "questionType": "mcq",
+      "question": "Mendel crossed a pure tall pea plant (TT) with a pure dwarf pea plant (tt) and self-pollinated the F₁ generation. What is the genotypic ratio in F₂?",
+      "options": [
+        "3 : 1",
+        "1 : 2 : 1",
+        "9 : 3 : 3 : 1",
+        "2 : 1 : 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "In F₂ of a monohybrid cross (Tt × Tt), the phenotypic ratio is 3 tall : 1 dwarf, while the genotypic ratio is 1 TT : 2 Tt : 1 tt."
+    },
+    {
+      "id": "bio-08-q-03",
+      "topic": "Mendel's Monohybrid Cross",
+      "questionType": "mcq",
+      "question": "A heterozygous tall pea plant (Tt) is crossed with a pure dwarf pea plant (tt). Out of 100 offspring seeds grown, how many are expected to be dwarf?",
+      "options": [
+        "0",
+        "25",
+        "50",
+        "75"
+      ],
+      "correctIndex": 2,
+      "explanation": "Crossing Tt × tt produces 50% Tt (tall) and 50% tt (dwarf) offspring, so 50 out of 100 are expected to be dwarf."
+    },
+    {
+      "id": "bio-08-q-04",
+      "topic": "Mendel's Dihybrid Cross & Independent Assortment",
+      "questionType": "mcq",
+      "question": "In Mendel's dihybrid cross (RRYY × rryy), new combinations like Round-Green and Wrinkled-Yellow appeared in the F₂ generation. This shows that:",
+      "options": [
+        "Tallness is dominant over dwarfness",
+        "Traits are inherited independently of one another",
+        "Recessive traits are always lost in F₁",
+        "Only yellow colour can combine with round shape"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 9:3:3:1 F₂ ratio with recombinant phenotypes proves Mendel's Law of Independent Assortment: genes for different traits assort independently."
+    },
+    {
+      "id": "bio-08-q-05",
+      "topic": "Mendel's Dihybrid Cross & Independent Assortment",
+      "questionType": "case-based",
+      "question": "In an F₂ generation of 800 pea plants from a cross between pure Round-Yellow (RRYY) and pure Wrinkled-Green (rryy), how many plants are expected to have Wrinkled-Yellow seeds?",
+      "options": [
+        "50",
+        "150",
+        "200",
+        "450"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a 9:3:3:1 dihybrid ratio, Wrinkled-Yellow is 3/16 of the F₂ offspring. (3/16) × 800 = 150 plants."
+    },
+    {
+      "id": "bio-08-q-06",
+      "topic": "How Traits Get Expressed",
+      "questionType": "mcq",
+      "question": "How does a gene on DNA control a trait such as plant height?",
+      "options": [
+        "DNA directly turns into plant stem tissue",
+        "The gene codes for an enzyme that controls the production of a growth hormone",
+        "DNA destroys recessive alleles during mitosis",
+        "Height depends only on sunlight and has no link to proteins"
+      ],
+      "correctIndex": 1,
+      "explanation": "A gene provides instructions for making a specific protein/enzyme. Efficient enzyme produces more plant growth hormone, making the plant tall."
+    },
+    {
+      "id": "bio-08-q-07",
+      "topic": "How Traits Get Expressed",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Germ cells (gametes) contain only one chromosome from each pair, i.e., half the chromosome number of body cells.\nReason (R): This ensures that upon fertilisation, the original chromosome number of the species is restored in the zygote.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Gametes carry a single set of chromosomes (23 in humans) so that fusion of sperm and egg restores the diploid 23 pairs (46 chromosomes) without doubling DNA each generation."
+    },
+    {
+      "id": "bio-08-q-08",
+      "topic": "Sex Determination in Humans",
+      "questionType": "mcq",
+      "question": "In human beings, a child inherits a Y chromosome from the father and an X chromosome from the mother. The child will be:",
+      "options": [
+        "A boy (XY)",
+        "A girl (XX)",
+        "Unable to develop sex chromosomes",
+        "Determined by incubation temperature"
+      ],
+      "correctIndex": 0,
+      "explanation": "Human females are XX and males are XY. Inheriting X from mother and Y from father results in XY (a boy)."
+    },
+    {
+      "id": "bio-08-q-09",
+      "topic": "Sex Determination in Humans",
+      "questionType": "differentiate",
+      "question": "How does sex determination in crocodiles/turtles differ from that in humans?",
+      "options": [
+        "Reptiles have 23 pairs of X and Y chromosomes",
+        "In some reptiles, egg incubation temperature determines sex; in humans, sex is genetically determined by X/Y chromosomes",
+        "Humans can change sex during life; reptiles cannot",
+        "Both depend strictly on the mother's X chromosome"
+      ],
+      "correctIndex": 1,
+      "explanation": "In some reptiles (like turtles and crocodiles), environmental incubation temperature decides the sex of fertilised eggs, whereas in humans it is genetically controlled by XX/XY chromosomes."
+    },
+    {
+      "id": "bio-08-q-10",
+      "topic": "Sex Determination in Humans",
+      "questionType": "mcq",
+      "question": "If a couple already has three daughters, what is the probability that their fourth child will be a son?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Every pregnancy is independent: the father produces 50% X-bearing and 50% Y-bearing sperms, so the probability of a boy or a girl is always 50%."
+    }
+  ]
+}

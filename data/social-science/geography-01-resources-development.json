@@ -1,0 +1,425 @@
+{
+  "id": "geo-01",
+  "subject": "social-science",
+  "unit": "Geography (Contemporary India II)",
+  "chapterNumber": 1,
+  "title": "Resources and Development",
+  "flashcards": [
+    {
+      "id": "geo-01-fc-01",
+      "type": "term-definition",
+      "topic": "Resource Planning & Sustainable Development",
+      "front": "What three conditions must something satisfy to be called a 'Resource'?",
+      "back": "It must be:\n1. Technologically accessible\n2. Economically feasible\n3. Culturally acceptable\nResources are a function of human activities transforming materials available in nature.",
+      "hint": "Technology + Economy + Culture"
+    },
+    {
+      "id": "geo-01-fc-02",
+      "type": "term-definition",
+      "topic": "Resource Planning & Sustainable Development",
+      "front": "Define Sustainable Development, and name the 1987 report that introduced this concept.",
+      "back": "Sustainable economic development means development should take place without damaging the environment, and development in the present should not compromise with the needs of the future generations.\nIntroduced by the Brundtland Commission Report (1987), published as the book 'Our Common Future'.",
+      "hint": "Present needs vs future generations"
+    },
+    {
+      "id": "geo-01-fc-03",
+      "type": "date-event",
+      "topic": "Resource Planning & Sustainable Development",
+      "front": "What happened at the Rio de Janeiro Earth Summit in June 1992, and what is Agenda 21?",
+      "back": "• June 1992: Over 100 heads of state met in Rio de Janeiro (Brazil) for the first International Earth Summit, signing the Declaration on Global Climatic Change and Biological Diversity and adopting Agenda 21.\n• Agenda 21: A declaration aiming at achieving global sustainable development by combating environmental damage, poverty, and disease through global cooperation—where every local government draws its own local Agenda 21.",
+      "hint": "First International Earth Summit, 1992"
+    },
+    {
+      "id": "geo-01-fc-04",
+      "type": "term-definition",
+      "topic": "Resource Planning & Sustainable Development",
+      "front": "List the three stages of Resource Planning in India.",
+      "back": "1. Identification and inventory of resources across regions (surveying, mapping, qualitative & quantitative estimation).\n2. Evolving a planning structure endowed with appropriate technology, skill, and institutional set-up.\n3. Matching the resource development plans with overall national development plans.",
+      "hint": "Survey → Institutional setup → National alignment"
+    },
+    {
+      "id": "geo-01-fc-05",
+      "type": "cause-effect",
+      "topic": "Resource Planning & Sustainable Development",
+      "front": "Why did Mahatma Gandhi say, 'There is enough for everybody's need and not for any body's greed'?",
+      "back": "He blamed greedy and selfish individuals and the exploitative nature of modern technology as the root cause of resource depletion at the global level, advocating production by the masses instead of mass production.",
+      "hint": "Resource conservation philosophy"
+    },
+    {
+      "id": "geo-01-fc-06",
+      "type": "term-definition",
+      "topic": "Land Utilisation & Land Degradation",
+      "front": "What is India's relief distribution across plains, mountains, and plateaus?",
+      "back": "• Plains: ~43% (agriculture and industry)\n• Mountains: ~30% (perennial flow of rivers, tourism, ecological aspects)\n• Plateaus: ~27% (rich reserves of minerals, fossil fuels, and forests)",
+      "hint": "43% + 30% + 27% = 100%"
+    },
+    {
+      "id": "geo-01-fc-07",
+      "type": "term-definition",
+      "topic": "Land Utilisation & Land Degradation",
+      "front": "Differentiate between:\n(a) Current fallow vs Other than current fallow\n(b) Net Sown Area (NSA) vs Gross Cropped Area",
+      "back": "• Current fallow: Left without cultivation for 1 or less than 1 agricultural year.\n• Other than current fallow: Left uncultivated for the past 1 to 5 agricultural years.\n• Net Sown Area (NSA): Physical extent of land on which crops are sown and harvested (counted once).\n• Gross Cropped Area: Area sown more than once in an agricultural year plus Net Sown Area.",
+      "hint": "1 year vs 1–5 years; counted once vs counted multiple times"
+    },
+    {
+      "id": "geo-01-fc-08",
+      "type": "term-definition",
+      "topic": "Land Utilisation & Land Degradation",
+      "front": "What percentage of geographical area should be under forests according to the National Forest Policy (1952)?",
+      "back": "33% of geographical area (considered essential for maintenance of ecological balance; India's forest area is still far lower than this target).",
+      "hint": "One-third of total area"
+    },
+    {
+      "id": "geo-01-fc-09",
+      "type": "cause-effect",
+      "topic": "Land Utilisation & Land Degradation",
+      "front": "Match the primary human cause of land degradation to the Indian states:\n(a) Mining & deforestation\n(b) Overgrazing\n(c) Over-irrigation (waterlogging → salinity/alkalinity)",
+      "back": "(a) Mining: Jharkhand, Chhattisgarh, Madhya Pradesh, and Odisha.\n(b) Overgrazing: Gujarat, Rajasthan, Madhya Pradesh, and Maharashtra.\n(c) Over-irrigation: Punjab, Haryana, and western Uttar Pradesh.",
+      "hint": "Mineral belt vs dry/western states vs Green Revolution belt"
+    },
+    {
+      "id": "geo-01-fc-10",
+      "type": "term-definition",
+      "topic": "Land Utilisation & Land Degradation",
+      "front": "List 4 ways to solve the problem of land degradation in India.",
+      "back": "1. Afforestation and proper management of grazing.\n2. Planting shelter belts of plants and stabilising sand dunes with thorny bushes in arid areas.\n3. Proper management of waste lands and control of mining activities.\n4. Proper discharge and disposal of industrial effluents and wastes after treatment.",
+      "hint": "Trees + grazing control + sand dunes + mining/industrial control"
+    },
+    {
+      "id": "geo-01-fc-11",
+      "type": "term-definition",
+      "topic": "Major Soil Types of India",
+      "front": "Where is Alluvial soil found in India, and which nutrients is it rich in?",
+      "back": "Covers the entire northern plains (deposited by Indus, Ganga, Brahmaputra), a narrow corridor into Rajasthan/Gujarat, and eastern coastal plains (deltas of Mahanadi, Godavari, Krishna, Kaveri).\nRich in potash, phosphoric acid, and lime (ideal for sugarcane, paddy, wheat, pulses).",
+      "hint": "Most widely spread and most fertile Indian soil"
+    },
+    {
+      "id": "geo-01-fc-12",
+      "type": "term-definition",
+      "topic": "Major Soil Types of India",
+      "front": "Differentiate between Bangar and Khadar alluvial soils.",
+      "back": "• Bangar (Old alluvial): Found away from floodplains, higher concentration of kanker nodules, coarser and less fertile.\n• Khadar (New alluvial): Renewed almost every year by floods, has more fine particles and is more fertile than bangar.",
+      "hint": "Khadar = New & fine; Bangar = Old & kanker nodules"
+    },
+    {
+      "id": "geo-01-fc-13",
+      "type": "term-definition",
+      "topic": "Major Soil Types of India",
+      "front": "State the other name, key regions, and special moisture property of Black Soil.",
+      "back": "• Other names: Regur soil / Black cotton soil.\n• Regions: Deccan trap (Basalt) region — plateaus of Maharashtra, Saurashtra, Malwa, Madhya Pradesh, Chhattisgarh, and Godavari/Krishna valleys.\n• Properties: Extremely fine clayey material; well-known for capacity to hold moisture; rich in calcium carbonate, magnesium, potash, and lime (poor in phosphoric contents); develops deep cracks in hot weather (aeration) and gets sticky when wet.",
+      "hint": "Best for cotton"
+    },
+    {
+      "id": "geo-01-fc-14",
+      "type": "cause-effect",
+      "topic": "Major Soil Types of India",
+      "front": "Why is Red and Yellow soil reddish when dry and yellow when hydrated, and where is it found?",
+      "back": "Develops on crystalline igneous rocks in areas of low rainfall in eastern and southern Deccan plateau (also parts of Odisha, Chhattisgarh, southern middle Ganga plain, Western Ghats piedmont).\nReddish colour is due to diffusion of iron in crystalline and metamorphic rocks; it looks yellow when in a hydrated form.",
+      "hint": "Iron diffusion + hydration"
+    },
+    {
+      "id": "geo-01-fc-15",
+      "type": "term-definition",
+      "topic": "Major Soil Types of India",
+      "front": "How is Laterite soil formed, where is it found, and what crops grow well on it after soil conservation?",
+      "back": "• Formation (Latin 'later' = brick): Develops under tropical/subtropical climate with alternate wet and dry seasons due to intense leaching by heavy rain; acidic (pH < 6.0) and generally deficient in plant nutrients.\n• Regions: Mostly southern states, Western Ghats of Maharashtra, Odisha, parts of West Bengal, and North-east.\n• Crops: Very useful for growing tea and coffee (Karnataka, Kerala, Tamil Nadu) and cashew nut (red laterite in Tamil Nadu, Andhra Pradesh, Kerala).",
+      "hint": "Intense leaching → tea, coffee, cashew"
+    },
+    {
+      "id": "geo-01-fc-16",
+      "type": "term-definition",
+      "topic": "Major Soil Types of India",
+      "front": "State the key characteristics of Arid soil (western Rajasthan).",
+      "back": "Ranges from red to brown in colour; generally sandy in texture and saline in nature (common salt is even obtained by evaporating water in some areas). Lacks humus and moisture due to dry climate and high evaporation. Lower horizons contain Kankar layers due to increasing calcium content downward, restricting water infiltration.",
+      "hint": "Sandy, saline, Kankar layer restricts infiltration"
+    },
+    {
+      "id": "geo-01-fc-17",
+      "type": "term-definition",
+      "topic": "Major Soil Types of India",
+      "front": "How does Forest soil vary with mountain terrain in India?",
+      "back": "Found in hilly and mountainous areas with sufficient rainforests. Texture is loamy and silty in valley sides and coarse-grained in the upper slopes. In snow-covered Himalayan areas, it undergoes denudation and is acidic with low humus content; in lower parts of valleys (river terraces and alluvial fans), it is fertile.",
+      "hint": "Loamy in valleys, coarse on upper slopes"
+    },
+    {
+      "id": "geo-01-fc-18",
+      "type": "term-definition",
+      "topic": "Soil Erosion & Conservation",
+      "front": "What is soil erosion, and what are the two main types of water erosion (gully vs sheet)?",
+      "back": "Soil erosion is the denudation of the soil cover and subsequent washing down.\n• Gully erosion: Running water cuts through clayey soils making deep channels called gullies; land becomes unfit for cultivation ('bad land' — called 'ravines' in the Chambal basin).\n• Sheet erosion: Water flows as a sheet over large areas down a slope, washing away the topsoil.",
+      "hint": "Chambal ravines = bad land"
+    },
+    {
+      "id": "geo-01-fc-19",
+      "type": "term-definition",
+      "topic": "Soil Erosion & Conservation",
+      "front": "Define Contour Ploughing and Terrace Cultivation.",
+      "back": "• Contour ploughing: Ploughing along the contour lines of a slope to decelerate the flow of water down the slopes.\n• Terrace cultivation: Cutting steps out on slopes to make flat terraces that restrict erosion (well developed in Western and Central Himalayas).",
+      "hint": "Both slow down water flow on hill slopes"
+    },
+    {
+      "id": "geo-01-fc-20",
+      "type": "term-definition",
+      "topic": "Soil Erosion & Conservation",
+      "front": "Define Strip Cropping and Shelter Belts.",
+      "back": "• Strip cropping: Dividing large fields into strips and leaving strips of grass to grow between the crops, breaking up the force of the wind.\n• Shelter belts: Planting lines of trees to create shelter against wind, helping stabilise sand dunes and the desert in western India.",
+      "hint": "Both reduce wind erosion"
+    },
+    {
+      "id": "geo-01-fc-21",
+      "type": "term-definition",
+      "topic": "Resource Planning & Sustainable Development",
+      "front": "Which international report/book advocated resource conservation in 1968 and 1974 before the 1987 Brundtland Report?",
+      "back": "• 1968: The Club of Rome advocated resource conservation for the first time in a more systematic way.\n• 1974: Gandhian philosophy was presented once again by Schumacher in his book 'Small is Beautiful'.",
+      "hint": "Club of Rome (1968) → Schumacher (1974)"
+    },
+    {
+      "id": "geo-01-fc-22",
+      "type": "cause-effect",
+      "topic": "Resource Planning & Sustainable Development",
+      "front": "Why do states like Jharkhand and Arunachal Pradesh still need balanced resource planning despite being rich in certain resources?",
+      "back": "Resource availability alone is not enough without technology and institutions. Jharkhand/Chhattisgarh are rich in minerals & coal; Arunachal Pradesh has abundant water but lacks infrastructural development; Rajasthan has solar/wind energy but lacks water; Ladakh has rich cultural heritage but lacks water and infrastructure.",
+      "hint": "Acute regional imbalance in resource distribution"
+    },
+    {
+      "id": "geo-01-fc-23",
+      "type": "cause-effect",
+      "topic": "Land Utilisation & Land Degradation",
+      "front": "Why does the pattern of Net Sown Area vary wildly from over 80% in Punjab and Haryana to less than 10% in Arunachal Pradesh, Mizoram, Manipur, and Andaman & Nicobar Islands?",
+      "back": "Punjab and Haryana have flat fertile alluvial plains with assured irrigation suited for intensive farming, whereas the north-eastern states and islands have hilly terrain, dense forest cover, and less level cultivable land.",
+      "hint": "Relief, climate, and soil control Net Sown Area"
+    },
+    {
+      "id": "geo-01-fc-24",
+      "type": "cause-effect",
+      "topic": "Land Utilisation & Land Degradation",
+      "front": "How does mineral processing (like grinding limestone for cement or calcite/soapstone for ceramic industry) degrade land?",
+      "back": "It generates huge quantities of dust in the atmosphere, which settles down on the surrounding soil and retards the process of infiltration of water into the soil.",
+      "hint": "Dust layer blocks water infiltration"
+    },
+    {
+      "id": "geo-01-fc-25",
+      "type": "term-definition",
+      "topic": "Major Soil Types of India",
+      "front": "Which states represent the main map belts for:\n(a) Alluvial soil\n(b) Black soil\n(c) Arid soil",
+      "back": "• Alluvial: Punjab, Haryana, UP, Bihar, West Bengal, Assam, and eastern coastal deltas.\n• Black: Maharashtra, Madhya Pradesh, Gujarat (Saurashtra/Malwa), Chhattisgarh.\n• Arid: Western Rajasthan.",
+      "hint": "For Geography Map Work"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "geo-01-q-01",
+      "topic": "Resource Planning & Sustainable Development",
+      "questionType": "mcq",
+      "question": "Which report introduced the concept of 'Sustainable Development' in 1987 and was later published as the book 'Our Common Future'?",
+      "options": [
+        "Club of Rome Report",
+        "Brundtland Commission Report",
+        "Agenda 21 Declaration",
+        "National Forest Policy"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Brundtland Commission Report (1987) introduced the seminal concept of Sustainable Development and published it in the book 'Our Common Future'."
+    },
+    {
+      "id": "geo-01-q-02",
+      "topic": "Resource Planning & Sustainable Development",
+      "questionType": "mcq",
+      "question": "What was the main aim of 'Agenda 21' signed at the Rio de Janeiro Earth Summit in 1992?",
+      "options": [
+        "To restrict mining in Jharkhand and Odisha only",
+        "To achieve global sustainable development by combating environmental damage, poverty, and disease through global cooperation",
+        "To increase India's Net Sown Area to 80%",
+        "To ban all industrial effluents worldwide by 1995"
+      ],
+      "correctIndex": 1,
+      "explanation": "Agenda 21 adopted at UNCED (Rio, 1992) seeks global sustainable development by tackling environmental damage, poverty, and disease with local Agenda 21 plans."
+    },
+    {
+      "id": "geo-01-q-03",
+      "topic": "Land Utilisation & Land Degradation",
+      "questionType": "mcq",
+      "question": "Over-irrigation is the main cause of land degradation (through waterlogging leading to increased salinity and alkalinity) in which group of states?",
+      "options": [
+        "Jharkhand, Chhattisgarh, and Odisha",
+        "Gujarat and Rajasthan",
+        "Punjab, Haryana, and western Uttar Pradesh",
+        "Kerala and Tamil Nadu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Over-irrigation causes waterlogging and soil salinity/alkalinity in Punjab, Haryana, and western UP. (Mining degrades Jharkhand/Chhattisgarh/MP/Odisha; overgrazing affects Gujarat/Rajasthan/MP/Maharashtra.)"
+    },
+    {
+      "id": "geo-01-q-04",
+      "topic": "Land Utilisation & Land Degradation",
+      "questionType": "mcq",
+      "question": "According to the National Forest Policy (1952), what percentage of a country's geographical area is considered desired under forest cover for ecological balance?",
+      "options": [
+        "23%",
+        "27%",
+        "33%",
+        "43%"
+      ],
+      "correctIndex": 2,
+      "explanation": "The National Forest Policy (1952) outlines 33% of geographical area as the desired forest cover."
+    },
+    {
+      "id": "geo-01-q-05",
+      "topic": "Major Soil Types of India",
+      "questionType": "differentiate",
+      "question": "Which statement correctly distinguishes Khadar from Bangar alluvial soil?",
+      "options": [
+        "Khadar is older alluvial with more kanker nodules; Bangar is newer and more fertile",
+        "Khadar is new alluvial with finer particles and higher fertility; Bangar is old alluvial with higher kanker nodules",
+        "Both Khadar and Bangar are types of black cotton soil",
+        "Bangar is formed by intense leaching in heavy rainfall hills"
+      ],
+      "correctIndex": 1,
+      "explanation": "Khadar (new alluvial) is renewed by floods and has fine, fertile particles; Bangar (old alluvial) has higher concentration of kanker nodules and is less fertile."
+    },
+    {
+      "id": "geo-01-q-06",
+      "topic": "Major Soil Types of India",
+      "questionType": "mcq",
+      "question": "A soil type found in the Deccan trap region develops deep cracks during hot weather (helping proper aeration) and is ideal for growing cotton. Identify it:",
+      "options": [
+        "Laterite soil",
+        "Red and Yellow soil",
+        "Black (Regur) soil",
+        "Arid soil"
+      ],
+      "correctIndex": 2,
+      "explanation": "Black (Regur) soil is clayey, holds moisture well, cracks in hot weather for aeration, and is ideal for cotton across Maharashtra, Malwa, MP, and Saurashtra."
+    },
+    {
+      "id": "geo-01-q-07",
+      "topic": "Major Soil Types of India",
+      "questionType": "mcq",
+      "question": "Which soil develops in tropical/subtropical climates with alternate wet and dry seasons as a result of intense leaching due to heavy rain, and supports tea, coffee, and cashew nuts?",
+      "options": [
+        "Alluvial soil",
+        "Laterite soil",
+        "Arid soil",
+        "Forest soil"
+      ],
+      "correctIndex": 1,
+      "explanation": "Laterite soil (from Latin 'later' = brick) forms via intense leaching and, after soil conservation, is very useful for tea, coffee, and red laterite cashew cultivation."
+    },
+    {
+      "id": "geo-01-q-08",
+      "topic": "Major Soil Types of India",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): In arid soils of western Rajasthan, downward infiltration of water is restricted.\nReason (R): Lower horizons of arid soil are occupied by Kankar layers because calcium content increases downwards.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Increasing calcium content downwards forms Kankar layers in the lower horizons of arid soils, restricting water infiltration."
+    },
+    {
+      "id": "geo-01-q-09",
+      "topic": "Soil Erosion & Conservation",
+      "questionType": "case-based",
+      "question": "In the Chambal basin, running water has cut deep channels through clayey soil, making the land unfit for cultivation ('bad land'). Such lands are locally called:",
+      "options": [
+        "Shelter belts",
+        "Terraces",
+        "Ravines",
+        "Alluvial fans"
+      ],
+      "correctIndex": 2,
+      "explanation": "Deep gullies cut by running water turn land into 'bad land', which in the Chambal basin are known as ravines."
+    },
+    {
+      "id": "geo-01-q-10",
+      "topic": "Soil Erosion & Conservation",
+      "questionType": "mcq",
+      "question": "Which farming practice involves growing strips of grass between crops in large fields to break up the force of the wind?",
+      "options": [
+        "Terrace cultivation",
+        "Contour ploughing",
+        "Strip cropping",
+        "Gully plugging"
+      ],
+      "correctIndex": 2,
+      "explanation": "Strip cropping leaves strips of grass between crops to break wind force, whereas terrace farming and contour ploughing control water erosion on slopes."
+    }
+  ],
+  "mapPoints": [
+    {
+      "id": "geo-01-map-alluvial",
+      "name": "Alluvial Soil Belt",
+      "category": "soil",
+      "categoryLabel": "Major Soil Type",
+      "x": 352.4,
+      "y": 439.0,
+      "radius": 48,
+      "state": "Northern Plains (UP / Bihar)",
+      "prompt": "Tap the fertile Northern Ganga Plains covered extensively by Alluvial soil.",
+      "explanation": "Alluvial soil covers the Northern Plains (Punjab, Haryana, UP, Bihar, WB) and eastern deltas."
+    },
+    {
+      "id": "geo-01-map-black",
+      "name": "Black (Regur) Soil Region",
+      "category": "soil",
+      "categoryLabel": "Major Soil Type",
+      "x": 238.1,
+      "y": 594.0,
+      "radius": 48,
+      "state": "Deccan Trap (Maharashtra / MP)",
+      "prompt": "Tap the Deccan Trap plateau region famous for Black (cotton / regur) soil.",
+      "explanation": "Black soil covers Maharashtra, Saurashtra, Malwa, MP, and Chhattisgarh plateaus."
+    },
+    {
+      "id": "geo-01-map-red",
+      "name": "Red & Yellow Soil Region",
+      "category": "soil",
+      "categoryLabel": "Major Soil Type",
+      "x": 392.5,
+      "y": 576.9,
+      "radius": 48,
+      "state": "Eastern & Southern Deccan (Odisha / Chhattisgarh)",
+      "prompt": "Tap the eastern Deccan plateau region (Odisha/Chhattisgarh) rich in Red & Yellow soil.",
+      "explanation": "Red and Yellow soil develops on crystalline igneous rocks in eastern & southern Deccan."
+    },
+    {
+      "id": "geo-01-map-laterite",
+      "name": "Laterite Soil Region",
+      "category": "soil",
+      "categoryLabel": "Major Soil Type",
+      "x": 230.0,
+      "y": 803.4,
+      "radius": 42,
+      "state": "Western Ghats / Karnataka–Kerala",
+      "prompt": "Tap the high-rainfall Western Ghats belt where intense leaching creates Laterite soil (tea, coffee, cashew).",
+      "explanation": "Laterite soil occurs in Western Ghats (Maharashtra, Karnataka, Kerala), Tamil Nadu, Odisha, and NE hills."
+    },
+    {
+      "id": "geo-01-map-arid",
+      "name": "Arid Soil Region",
+      "category": "soil",
+      "categoryLabel": "Major Soil Type",
+      "x": 119.3,
+      "y": 421.3,
+      "radius": 45,
+      "state": "Western Rajasthan",
+      "prompt": "Tap the sandy, saline Arid soil region of western India.",
+      "explanation": "Arid soil is characteristic of western Rajasthan (sandy texture, saline, kankar layers)."
+    },
+    {
+      "id": "geo-01-map-forest",
+      "name": "Forest & Mountainous Soil",
+      "category": "soil",
+      "categoryLabel": "Major Soil Type",
+      "x": 240.4,
+      "y": 300.2,
+      "radius": 45,
+      "state": "Himalayan Region (HP / Uttarakhand)",
+      "prompt": "Tap the Himalayan mountain belt where Forest & Mountainous soils occur.",
+      "explanation": "Found in hilly and mountainous Himalayan areas with sufficient rainforests."
+    }
+  ]
+}

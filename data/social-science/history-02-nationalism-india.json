@@ -1,0 +1,461 @@
+{
+  "id": "hist-02",
+  "subject": "social-science",
+  "unit": "History (India and the Contemporary World II)",
+  "chapterNumber": 2,
+  "title": "Nationalism in India",
+  "flashcards": [
+    {
+      "id": "hist-02-fc-01",
+      "type": "cause-effect",
+      "topic": "First World War, Khilafat & Satyagraha",
+      "front": "How did the First World War (1914–1918) create a new economic and political situation in India?",
+      "back": "1. Huge increase in defence expenditure financed by war loans and higher taxes (customs duties raised, income tax introduced).\n2. Prices doubled (1913–1918), causing extreme hardship.\n3. Forced recruitment of soldiers in rural areas caused widespread anger.\n4. Crop failures (1918–19 & 1920–21) + influenza epidemic killed 12–13 million people (1921 census).",
+      "hint": "Taxes + price rise + forced recruitment + famine/flu"
+    },
+    {
+      "id": "hist-02-fc-02",
+      "type": "term-definition",
+      "topic": "First World War, Khilafat & Satyagraha",
+      "front": "What did Mahatma Gandhi mean by 'Satyagraha'?",
+      "back": "The power of truth and the need to search for truth. If the cause is true and the struggle is against injustice, physical force is not needed—a satyagrahi appeals to the oppressor's conscience through non-violence (ahimsa).",
+      "hint": "Truth + non-violence, not passive weakness"
+    },
+    {
+      "id": "hist-02-fc-03",
+      "type": "date-event",
+      "topic": "First World War, Khilafat & Satyagraha",
+      "front": "List Gandhi's three early Satyagraha movements in India (1917–1918).",
+      "back": "1. Champaran, Bihar (1917): Against the oppressive indigo plantation system.\n2. Kheda, Gujarat (1917): Supporting peasants demanding revenue relaxation after crop failure and plague.\n3. Ahmedabad, Gujarat (1918): Amongst cotton mill workers.",
+      "hint": "C-K-A: Champaran, Kheda, Ahmedabad"
+    },
+    {
+      "id": "hist-02-fc-04",
+      "type": "date-event",
+      "topic": "First World War, Khilafat & Satyagraha",
+      "front": "What was the Rowlatt Act (1919), and why did Indians oppose it?",
+      "back": "Hurriedly passed through the Imperial Legislative Council despite united Indian opposition, it gave the government enormous powers to repress political activities and detain political prisoners without trial for two years. Gandhi called a hartal on 6 April 1919.",
+      "hint": "Detention without trial for 2 years"
+    },
+    {
+      "id": "hist-02-fc-05",
+      "type": "date-event",
+      "topic": "First World War, Khilafat & Satyagraha",
+      "front": "What happened at Jallianwala Bagh on 13 April 1919?",
+      "back": "A large peaceful crowd gathered in enclosed Jallianwala Bagh (Amritsar) to protest the Rowlatt Act arrests and celebrate Baisakhi. General Dyer blocked the exits and opened fire without warning, killing hundreds to 'produce a moral effect' of terror.",
+      "hint": "Baisakhi day, Amritsar"
+    },
+    {
+      "id": "hist-02-fc-06",
+      "type": "term-definition",
+      "topic": "First World War, Khilafat & Satyagraha",
+      "front": "Why did Mahatma Gandhi take up the Khilafat issue (1919–1920)?",
+      "back": "Rumours spread of a harsh peace treaty on the defeated Ottoman Emperor (the Khalifa, spiritual head of the Islamic world). The Khilafat Committee (led by Muhammad Ali and Shaukat Ali in Bombay, March 1919) gave Gandhi an opportunity to unite Hindus and Muslims in a broad national movement.",
+      "hint": "Ali brothers + Hindu-Muslim unity"
+    },
+    {
+      "id": "hist-02-fc-07",
+      "type": "term-definition",
+      "topic": "Non-Cooperation Movement",
+      "front": "What idea did Gandhi propose in his book 'Hind Swaraj' (1909) about British rule in India?",
+      "back": "British rule was established in India with the cooperation of Indians and survived only because of this cooperation. If Indians refused to cooperate, British rule would collapse within a year and Swaraj would come.",
+      "hint": "Refusal to cooperate = end of British rule"
+    },
+    {
+      "id": "hist-02-fc-08",
+      "topic": "Non-Cooperation Movement",
+      "type": "date-event",
+      "front": "What happened at the Calcutta (Sept 1920) and Nagpur (Dec 1920) INC sessions?",
+      "back": "• Calcutta (Sept 1920): Gandhi convinced leaders of the need to start a Non-Cooperation Movement in support of Khilafat and Swaraj.\n• Nagpur (Dec 1920): Compromise worked out and the Non-Cooperation programme was formally adopted.",
+      "hint": "Both sessions took place in 1920"
+    },
+    {
+      "id": "hist-02-fc-09",
+      "type": "cause-effect",
+      "topic": "Non-Cooperation Movement",
+      "front": "Why did the Non-Cooperation Movement slow down in Indian towns and cities?",
+      "back": "1. Khadi cloth was much more expensive than mass-produced mill cloth, so poor people could not afford to boycott British cloth for long.\n2. Boycotting British schools, colleges, and courts required alternative Indian institutions, which were slow to come up—so students and lawyers trickled back.",
+      "hint": "Expensive khadi + lack of Indian institutions"
+    },
+    {
+      "id": "hist-02-fc-10",
+      "type": "term-definition",
+      "topic": "Non-Cooperation Movement",
+      "front": "Who led the Awadh peasant movement during Non-Cooperation, and what were their demands?",
+      "back": "Led by Baba Ramchandra (a sanyasi who had been an indentured labourer in Fiji) against talukdars and landlords. Demands: reduction of revenue, abolition of begar (unpaid forced labour), and social boycott of oppressive landlords ('nai-dhobi bandhs'). Oudh Kisan Sabha was set up in Oct 1920 (headed by Jawaharlal Nehru & Baba Ramchandra).",
+      "hint": "Targeted talukdars and begar"
+    },
+    {
+      "id": "hist-02-fc-11",
+      "type": "term-definition",
+      "topic": "Non-Cooperation Movement",
+      "front": "Who led the militant guerrilla movement in the Gudem Hills of Andhra Pradesh, and what did 'Swaraj' mean to plantation workers in Assam?",
+      "back": "• Gudem Hills (early 1920s): Alluri Sitaram Raju inspired tribals against forest laws and begar, though he believed India could be liberated only by force (captured & executed in 1924).\n• Assam tea plantation workers: Under the Inland Emigration Act of 1859, they were not permitted to leave tea gardens without permission; for them, Swaraj meant the right to move freely and return home.",
+      "hint": "Two different local meanings of Swaraj"
+    },
+    {
+      "id": "hist-02-fc-12",
+      "type": "date-event",
+      "topic": "Non-Cooperation Movement",
+      "front": "Why and when did Mahatma Gandhi withdraw the Non-Cooperation Movement?",
+      "back": "In February 1922, after a peaceful demonstration in a bazaar at Chauri Chaura (Gorakhpur, UP) turned into a violent clash with the police (22 policemen killed), Gandhi halted the movement because satyagrahis needed proper training before mass struggles.",
+      "hint": "Chauri Chaura, Feb 1922"
+    },
+    {
+      "id": "hist-02-fc-13",
+      "type": "date-event",
+      "topic": "Civil Disobedience Movement & Salt March",
+      "front": "Why was the Simon Commission (arrived in India in 1928) greeted with the slogan 'Go back Simon'?",
+      "back": "Set up in response to the nationalist movement to look into India's constitutional system, the Commission did NOT have a single Indian member—all members were British.",
+      "hint": "All-white commission"
+    },
+    {
+      "id": "hist-02-fc-14",
+      "type": "date-event",
+      "topic": "Civil Disobedience Movement & Salt March",
+      "front": "What was decided at the Lahore Congress session of December 1929?",
+      "back": "Under the presidency of Jawaharlal Nehru, the Lahore Congress formalised the demand for 'Purna Swaraj' (full independence) for India and declared that 26 January 1930 would be celebrated as Independence Day.",
+      "hint": "Purna Swaraj + 26 Jan 1930"
+    },
+    {
+      "id": "hist-02-fc-15",
+      "type": "date-event",
+      "topic": "Civil Disobedience Movement & Salt March",
+      "front": "Why did Gandhi choose Salt as the central symbol for Civil Disobedience (1930)? Give key dates of the Salt March.",
+      "back": "Salt was consumed by rich and poor alike as an essential food item, making the government salt tax and monopoly the most oppressive face of British rule.\n• 12 March 1930: Started from Sabarmati Ashram with 78 volunteers (240 miles).\n• 6 April 1930: Reached coastal Dandi and ceremonially boiled seawater to make salt.",
+      "hint": "240 miles in 24 days"
+    },
+    {
+      "id": "hist-02-fc-16",
+      "type": "term-definition",
+      "topic": "Civil Disobedience Movement & Salt March",
+      "front": "How was the Civil Disobedience Movement (1930) different from the Non-Cooperation Movement (1921)?",
+      "back": "In Non-Cooperation, people were asked to refuse cooperation with the British. In Civil Disobedience, people were asked not only to refuse cooperation but ALSO to break colonial laws (making salt, refusing revenue/chaukidari taxes, violating forest laws).",
+      "hint": "Breaking colonial laws vs just boycotting"
+    },
+    {
+      "id": "hist-02-fc-17",
+      "type": "date-event",
+      "topic": "Civil Disobedience Movement & Salt March",
+      "front": "What was the Gandhi–Irwin Pact (5 March 1931)?",
+      "back": "Gandhi called off the Civil Disobedience Movement and agreed to participate in the Second Round Table Conference in London; in return, the British government agreed to release political prisoners. (The talks in London failed, and CDM was relaunched in 1932.)",
+      "hint": "March 1931"
+    },
+    {
+      "id": "hist-02-fc-18",
+      "type": "cause-effect",
+      "topic": "Civil Disobedience Movement & Salt March",
+      "front": "Compare why rich peasants (Patidars of Gujarat, Jats of UP) and poor peasants joined Civil Disobedience—and why industrialists supported it.",
+      "back": "• Rich peasants: Hit by trade depression & falling prices; couldn't pay high government revenue demands.\n• Poor peasants: Wanted unpaid rent to landlords remitted (Congress was reluctant to back 'no rent' campaigns so it wouldn't upset rich landlords).\n• Business/Industrialists (FICCI, Purshottamdas Thakurdas, G.D. Birla): Wanted protection against foreign imports and favourable rupee-sterling exchange ratios.",
+      "hint": "Different groups had different economic expectations"
+    },
+    {
+      "id": "hist-02-fc-19",
+      "type": "date-event",
+      "topic": "Limits of Civil Disobedience & Collective Belonging",
+      "front": "What was the Poona Pact (September 1932), and who signed it?",
+      "back": "Signed between Mahatma Gandhi and Dr B.R. Ambedkar (leader of the Depressed Classes Association). Gandhi opposed separate electorates for Dalits (fearing disunity); the Pact gave Depressed Classes reserved seats in provincial and central legislative councils, to be voted in by the general electorate.",
+      "hint": "Reserved seats + general electorate"
+    },
+    {
+      "id": "hist-02-fc-20",
+      "type": "cause-effect",
+      "topic": "Limits of Civil Disobedience & Collective Belonging",
+      "front": "Why was the response of many Muslim political organisations lukewarm during the Civil Disobedience Movement?",
+      "back": "After the decline of the Non-Cooperation–Khilafat movement, many Muslims felt alienated from Congress (which became more visibly associated with Hindu nationalist groups like Hindu Mahasabha), and negotiations over reserved seats in the Central Assembly broke down in 1928 (opposed by M.R. Jayakar at the All Parties Conference).",
+      "hint": "Alienation + failed 1928 All Parties Conference"
+    },
+    {
+      "id": "hist-02-fc-21",
+      "type": "term-definition",
+      "topic": "Limits of Civil Disobedience & Collective Belonging",
+      "front": "How did Bankim Chandra Chattopadhyay and Abanindranath Tagore shape the image of Bharat Mata?",
+      "back": "• Bankim Chandra Chattopadhyay: Created the image first and wrote 'Vande Mataram' in the 1870s (included in his novel Anandamath).\n• Abanindranath Tagore (1905): Painted the famous Bharat Mata image as an ascetic figure—calm, composed, divine, and spiritual.",
+      "hint": "Anandamath + 1905 painting"
+    },
+    {
+      "id": "hist-02-fc-22",
+      "type": "term-definition",
+      "topic": "Limits of Civil Disobedience & Collective Belonging",
+      "front": "Name the Swadeshi flag vs the Swaraj flag (1921) and what their symbols represented.",
+      "back": "• Swadeshi Flag (Bengal): Tricolour (red, green, yellow) with 8 lotuses (8 provinces) and a crescent moon (Hindus & Muslims).\n• Swaraj Flag (1921, designed by Gandhi): Tricolour (red, green, white) with a spinning wheel (charkha) in the centre representing Gandhi's ideal of self-help.",
+      "hint": "8 lotuses vs Spinning wheel"
+    },
+    {
+      "id": "hist-02-fc-23",
+      "type": "term-definition",
+      "topic": "Limits of Civil Disobedience & Collective Belonging",
+      "front": "How did folklore revival and reinterpretation of history build nationalism? Name the South Indian folklorist from NCERT.",
+      "back": "Nationalists recorded folk tales and songs as the true picture of traditional culture corrupted by outside forces. In Madras, Natesa Sastri published a massive four-volume collection of Tamil folk tales, 'The Folklore of Southern India'. Reinterpreting history highlighted India's ancient achievements before British rule.",
+      "hint": "Natesa Sastri in Madras"
+    },
+    {
+      "id": "hist-02-fc-24",
+      "type": "date-event",
+      "topic": "Map Work: INC Sessions & Satyagraha Centres",
+      "front": "Name the three key INC Sessions in the CBSE Class 10 History Map List with their dates and states.",
+      "back": "1. Calcutta — September 1920 (West Bengal)\n2. Nagpur — December 1920 (Maharashtra)\n3. Madras — 1927 (Tamil Nadu)",
+      "hint": "Calcutta, Nagpur, Madras"
+    },
+    {
+      "id": "hist-02-fc-25",
+      "type": "date-event",
+      "topic": "Map Work: INC Sessions & Satyagraha Centres",
+      "front": "Match the 6 CBSE Map Centres of the Indian National Movement to their states and significance:\nChamparan, Kheda, Ahmedabad, Amritsar, Chauri Chaura, Dandi.",
+      "back": "• Champaran (Bihar, 1917): Indigo planters' movement\n• Kheda (Gujarat, 1917): Peasant Satyagraha\n• Ahmedabad (Gujarat, 1918): Cotton mill workers' Satyagraha\n• Amritsar (Punjab, 1919): Jallianwala Bagh incident\n• Chauri Chaura (UP, 1922): Calling off Non-Cooperation\n• Dandi (Gujarat, 1930): Civil Disobedience / Salt law broken",
+      "hint": "Three of these six are in Gujarat!"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "hist-02-q-01",
+      "topic": "First World War, Khilafat & Satyagraha",
+      "questionType": "mcq",
+      "question": "Arrange Gandhi's early Satyagraha movements in India in the correct chronological sequence:",
+      "options": [
+        "Ahmedabad Mill Workers → Kheda Peasants → Champaran Indigo Planters",
+        "Champaran Indigo Planters → Kheda Peasants → Ahmedabad Mill Workers",
+        "Kheda Peasants → Ahmedabad Mill Workers → Champaran Indigo Planters",
+        "Dandi Salt March → Champaran → Kheda"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gandhi led the Champaran Satyagraha (Bihar, 1917) and Kheda Peasant Satyagraha (Gujarat, 1917), followed by the Ahmedabad Cotton Mill Workers' Satyagraha (1918)."
+    },
+    {
+      "id": "hist-02-q-02",
+      "topic": "Non-Cooperation Movement",
+      "questionType": "mcq",
+      "question": "Which INC session formally adopted the Non-Cooperation programme in December 1920?",
+      "options": [
+        "Calcutta Session",
+        "Lahore Session",
+        "Nagpur Session",
+        "Madras Session"
+      ],
+      "correctIndex": 2,
+      "explanation": "At the Calcutta session (Sept 1920) Gandhi convinced leaders; at the Nagpur session (Dec 1920) a compromise was worked out and the Non-Cooperation programme was adopted."
+    },
+    {
+      "id": "hist-02-q-03",
+      "topic": "Non-Cooperation Movement",
+      "questionType": "cause-effect",
+      "question": "Why did the Non-Cooperation Movement gradually slow down in cities?",
+      "options": [
+        "Because British immediately granted Dominion Status",
+        "Because khadi was too expensive for the poor and Indian alternative schools/courts were slow to come up",
+        "Because peasants in Awadh refused to participate",
+        "Because the Simon Commission arrived in 1921"
+      ],
+      "correctIndex": 1,
+      "explanation": "Khadi was costlier than mill-made British cloth, and students/lawyers drifted back to government schools and courts due to lack of Indian alternatives."
+    },
+    {
+      "id": "hist-02-q-04",
+      "topic": "Non-Cooperation Movement",
+      "questionType": "mcq",
+      "question": "For plantation workers in Assam, 'Swaraj' meant:",
+      "options": [
+        "Abolition of salt tax",
+        "Separate electorates in legislative councils",
+        "The right to move freely in and out of the confined tea gardens and return to their villages",
+        "Reduction of factory working hours in Ahmedabad"
+      ],
+      "correctIndex": 2,
+      "explanation": "Under the Inland Emigration Act of 1859, Assam plantation workers could not leave tea gardens without permission; they defied authorities thinking Gandhi Raj would give them land in their villages."
+    },
+    {
+      "id": "hist-02-q-05",
+      "topic": "Civil Disobedience Movement & Salt March",
+      "questionType": "mcq",
+      "question": "At which INC session was the demand for 'Purna Swaraj' (full independence) formalised, with 26 January 1930 declared as Independence Day?",
+      "options": [
+        "Madras (1927)",
+        "Calcutta (1928)",
+        "Lahore (December 1929)",
+        "Karachi (1931)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Under Jawaharlal Nehru's presidency in December 1929, the Lahore Congress formalised the demand for Purna Swaraj."
+    },
+    {
+      "id": "hist-02-q-06",
+      "topic": "Civil Disobedience Movement & Salt March",
+      "questionType": "differentiate",
+      "question": "How did the Civil Disobedience Movement (1930) differ fundamentally from the Non-Cooperation Movement (1921)?",
+      "options": [
+        "Civil Disobedience excluded women completely",
+        "In Civil Disobedience, people were asked not only to refuse cooperation but also to actively break colonial laws",
+        "Non-Cooperation used violent guerrilla warfare as official Congress policy",
+        "Civil Disobedience was restricted only to Bengal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unlike Non-Cooperation, Civil Disobedience called upon citizens to break colonial laws such as the salt law, forest laws, and revenue taxes."
+    },
+    {
+      "id": "hist-02-q-07",
+      "topic": "Limits of Civil Disobedience & Collective Belonging",
+      "questionType": "mcq",
+      "question": "The Poona Pact of September 1932 between Mahatma Gandhi and Dr B.R. Ambedkar resulted in:",
+      "options": [
+        "Separate electorates for Dalits across India",
+        "Reserved seats for Depressed Classes in provincial and central legislative councils, voted in by the general electorate",
+        "Immediate withdrawal of the Simon Commission",
+        "Formation of the Swaraj Party by C.R. Das and Motilal Nehru"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ambedkar accepted Gandhi's position: Depressed Classes (later Scheduled Castes) received reserved seats, but voted by the general electorate."
+    },
+    {
+      "id": "hist-02-q-08",
+      "topic": "Limits of Civil Disobedience & Collective Belonging",
+      "questionType": "mcq",
+      "question": "Who painted the famous 1905 image of Bharat Mata as a calm, composed, divine, and spiritual ascetic figure?",
+      "options": [
+        "Raja Ravi Varma",
+        "Bankim Chandra Chattopadhyay",
+        "Abanindranath Tagore",
+        "Natesa Sastri"
+      ],
+      "correctIndex": 2,
+      "explanation": "Abanindranath Tagore painted Bharat Mata in 1905 during the Swadeshi movement, while Bankim Chandra wrote Vande Mataram."
+    },
+    {
+      "id": "hist-02-q-09",
+      "topic": "Map Work: INC Sessions & Satyagraha Centres",
+      "questionType": "map-based",
+      "question": "Which place in Uttar Pradesh is marked on the CBSE History map as the site where a violent clash in February 1922 led Gandhi to call off the Non-Cooperation Movement?",
+      "options": [
+        "Champaran",
+        "Chauri Chaura",
+        "Amritsar",
+        "Kheda"
+      ],
+      "correctIndex": 1,
+      "explanation": "At Chauri Chaura in Gorakhpur (UP) in Feb 1922, a peaceful protest turned violent, leading Gandhi to withdraw the Non-Cooperation Movement."
+    },
+    {
+      "id": "hist-02-q-10",
+      "topic": "Map Work: INC Sessions & Satyagraha Centres",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): In 1918, Mahatma Gandhi went to Ahmedabad to organise a satyagraha movement.\nReason (R): Cotton mill workers in Ahmedabad were demanding better wages and working conditions.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "After Champaran and Kheda (1917), Gandhi organised a satyagraha among cotton mill workers in Ahmedabad (Gujarat) in 1918."
+    }
+  ],
+  "mapPoints": [
+    {
+      "id": "hist-02-map-calcutta",
+      "name": "Calcutta (Sept 1920)",
+      "category": "inc-session",
+      "categoryLabel": "INC Session",
+      "x": 486.3,
+      "y": 531.8,
+      "radius": 32,
+      "state": "West Bengal",
+      "prompt": "Tap the city where the September 1920 special INC session was held (convincing leaders on Non-Cooperation).",
+      "explanation": "Calcutta (Kolkata), West Bengal — September 1920 special INC session."
+    },
+    {
+      "id": "hist-02-map-nagpur",
+      "name": "Nagpur (Dec 1920)",
+      "category": "inc-session",
+      "categoryLabel": "INC Session",
+      "x": 290.8,
+      "y": 576.7,
+      "radius": 32,
+      "state": "Maharashtra",
+      "prompt": "Tap the city where the December 1920 INC session formally adopted the Non-Cooperation programme.",
+      "explanation": "Nagpur, Maharashtra — December 1920 INC session."
+    },
+    {
+      "id": "hist-02-map-madras",
+      "name": "Madras (1927)",
+      "category": "inc-session",
+      "categoryLabel": "INC Session",
+      "x": 317.0,
+      "y": 783.1,
+      "radius": 32,
+      "state": "Tamil Nadu",
+      "prompt": "Tap the city where the 1927 INC session resolved to boycott the Simon Commission.",
+      "explanation": "Madras (Chennai), Tamil Nadu — 1927 INC session."
+    },
+    {
+      "id": "hist-02-map-champaran",
+      "name": "Champaran (1917)",
+      "category": "movement",
+      "categoryLabel": "National Movement Centre",
+      "x": 417.1,
+      "y": 434.1,
+      "radius": 32,
+      "state": "Bihar",
+      "prompt": "Tap the district in Bihar where Gandhi led the 1917 Satyagraha of indigo planters.",
+      "explanation": "Champaran, northern Bihar (1917) — Movement of Indigo Planters."
+    },
+    {
+      "id": "hist-02-map-kheda",
+      "name": "Kheda (1917)",
+      "category": "movement",
+      "categoryLabel": "National Movement Centre",
+      "x": 155.2,
+      "y": 533.1,
+      "radius": 32,
+      "state": "Gujarat",
+      "prompt": "Tap the district in Gujarat where Gandhi supported peasants demanding revenue relaxation in 1917.",
+      "explanation": "Kheda, Gujarat (1917) — Peasant Satyagraha."
+    },
+    {
+      "id": "hist-02-map-ahmedabad",
+      "name": "Ahmedabad (1918)",
+      "category": "movement",
+      "categoryLabel": "National Movement Centre",
+      "x": 152.0,
+      "y": 525.9,
+      "radius": 32,
+      "state": "Gujarat",
+      "prompt": "Tap the city in Gujarat where Gandhi organised a 1918 Satyagraha among cotton mill workers.",
+      "explanation": "Ahmedabad, Gujarat (1918) — Cotton Mill Workers' Satyagraha."
+    },
+    {
+      "id": "hist-02-map-amritsar",
+      "name": "Amritsar (1919)",
+      "category": "movement",
+      "categoryLabel": "National Movement Centre",
+      "x": 185.8,
+      "y": 301.4,
+      "radius": 32,
+      "state": "Punjab",
+      "prompt": "Tap the city in Punjab where the Jallianwala Bagh massacre occurred on 13 April 1919.",
+      "explanation": "Amritsar, Punjab — Jallianwala Bagh (13 April 1919)."
+    },
+    {
+      "id": "hist-02-map-chauri",
+      "name": "Chauri Chaura (1922)",
+      "category": "movement",
+      "categoryLabel": "National Movement Centre",
+      "x": 387.9,
+      "y": 434.8,
+      "radius": 32,
+      "state": "Uttar Pradesh",
+      "prompt": "Tap the place in UP where a violent clash in Feb 1922 led Gandhi to call off Non-Cooperation.",
+      "explanation": "Chauri Chaura (Gorakhpur), Uttar Pradesh — Calling off of Non-Cooperation Movement (Feb 1922)."
+    },
+    {
+      "id": "hist-02-map-dandi",
+      "name": "Dandi (1930)",
+      "category": "movement",
+      "categoryLabel": "National Movement Centre",
+      "x": 161.7,
+      "y": 582.5,
+      "radius": 32,
+      "state": "Gujarat",
+      "prompt": "Tap the coastal site in Gujarat where Gandhi broke the Salt Law on 6 April 1930.",
+      "explanation": "Dandi, coastal Gujarat — Launch of Civil Disobedience Movement (Salt March)."
+    }
+  ]
+}

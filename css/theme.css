@@ -1,0 +1,138 @@
+/* Design tokens — dark-first obsidian slate + muted low-glare alternate slate theme */
+:root {
+  /* Softer dim cool-slate mode (never harsh glaring white) */
+  --bg: #cfd8e4;
+  --bg-ambient: radial-gradient(circle at 12% 0%, rgba(37, 99, 235, 0.1), transparent 45%),
+    radial-gradient(circle at 88% 8%, rgba(13, 148, 136, 0.09), transparent 44%);
+  --bg-elevated: #dfe6f0;
+  --bg-header: rgba(207, 216, 228, 0.88);
+  --bg-subtle: #c3cede;
+  --bg-hover: #b6c4d6;
+  --text: #0f172a;
+  --text-muted: #334155;
+  --text-soft: #475569;
+  --border: #b2bfd2;
+  --border-strong: #93a4bd;
+
+  --primary: #2563eb;
+  --primary-gradient: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+  --primary-soft: rgba(37, 99, 235, 0.14);
+  --primary-text: #1e40af;
+
+  /* Subject Accents */
+  --chem-accent: #0f766e;
+  --chem-soft: rgba(13, 148, 136, 0.14);
+  --chem-text: #115e59;
+  --chem-border: rgba(13, 148, 136, 0.28);
+
+  --bio-accent: #15803d;
+  --bio-soft: rgba(22, 163, 74, 0.14);
+  --bio-text: #166534;
+
+  --sst-accent: #b45309;
+  --sst-soft: rgba(217, 119, 6, 0.16);
+  --sst-text: #92400e;
+
+  /* Quick Tool Accents */
+  --drills-accent: #6d28d9;
+  --drills-soft: rgba(109, 40, 217, 0.14);
+  --drills-text: #5b21b6;
+  --drills-border: rgba(109, 40, 217, 0.28);
+
+  --mnem-accent: #b45309;
+  --mnem-soft: rgba(217, 119, 6, 0.15);
+  --mnem-text: #92400e;
+  --mnem-border: rgba(217, 119, 6, 0.28);
+
+  /* Diagram canvas remains legible without stark white glare */
+  --diagram-surface: #e8eef6;
+
+  /* Feedback */
+  --success: #16a34a;
+  --success-soft: rgba(22, 163, 74, 0.16);
+  --success-text: #14532d;
+
+  --warning: #d97706;
+  --warning-soft: rgba(217, 119, 6, 0.16);
+  --warning-text: #78350f;
+
+  --danger: #dc2626;
+  --danger-soft: rgba(220, 38, 38, 0.15);
+  --danger-text: #7f1d1d;
+
+  /* Layout & Touch */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 22px;
+  --tap-min: 48px;
+  --max-width: 820px;
+
+  --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 10px 26px rgba(15, 23, 42, 0.12);
+  --shadow-lg: 0 18px 36px rgba(15, 23, 42, 0.16);
+
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Default Dark Mode (sleek deep obsidian-slate) */
+[data-theme="dark"] {
+  --bg: #080d1a;
+  --bg-ambient: radial-gradient(circle at 12% 0%, rgba(59, 130, 246, 0.15), transparent 46%),
+    radial-gradient(circle at 88% 8%, rgba(20, 184, 166, 0.11), transparent 44%);
+  --bg-elevated: #111a2c;
+  --bg-header: rgba(12, 19, 34, 0.88);
+  --bg-subtle: #18233a;
+  --bg-hover: #21304d;
+  --text: #f1f5f9;
+  --text-muted: #cbd5e1;
+  --text-soft: #94a3b8;
+  --border: #22304b;
+  --border-strong: #344970;
+
+  --primary: #60a5fa;
+  --primary-gradient: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
+  --primary-soft: rgba(59, 130, 246, 0.16);
+  --primary-text: #93c5fd;
+
+  --chem-accent: #2dd4bf;
+  --chem-soft: rgba(20, 184, 166, 0.15);
+  --chem-text: #5eead4;
+  --chem-border: rgba(45, 212, 191, 0.25);
+
+  --bio-accent: #4ade80;
+  --bio-soft: rgba(34, 197, 94, 0.15);
+  --bio-text: #86efac;
+
+  --sst-accent: #fbbf24;
+  --sst-soft: rgba(245, 158, 11, 0.15);
+  --sst-text: #fde68a;
+
+  --drills-accent: #a78bfa;
+  --drills-soft: rgba(139, 92, 246, 0.17);
+  --drills-text: #c4b5fd;
+  --drills-border: rgba(167, 139, 250, 0.26);
+
+  --mnem-accent: #fbbf24;
+  --mnem-soft: rgba(245, 158, 11, 0.15);
+  --mnem-text: #fde68a;
+  --mnem-border: rgba(251, 191, 36, 0.25);
+
+  --diagram-surface: #dce4ef;
+
+  --success: #4ade80;
+  --success-soft: rgba(34, 197, 94, 0.16);
+  --success-text: #86efac;
+
+  --warning: #fbbf24;
+  --warning-soft: rgba(245, 158, 11, 0.16);
+  --warning-text: #fde68a;
+
+  --danger: #f87171;
+  --danger-soft: rgba(239, 68, 68, 0.17);
+  --danger-text: #fca5a5;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.36);
+  --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 20px 42px rgba(0, 0, 0, 0.58);
+}

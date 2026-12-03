@@ -1,0 +1,351 @@
+{
+  "id": "pol-02",
+  "subject": "social-science",
+  "unit": "Political Science (Democratic Politics II)",
+  "chapterNumber": 2,
+  "title": "Federalism",
+  "flashcards": [
+    {
+      "id": "pol-02-fc-01",
+      "type": "term-definition",
+      "topic": "Features of Federalism & Routes (Coming vs Holding Together)",
+      "front": "Define Federalism and distinguish it from a Unitary system.",
+      "back": "• Federalism: A system of government in which power is divided between a central authority and various constituent units of the country (each level directly governs the same citizens with its own jurisdiction).\n• Unitary system: Either there is only one level of government, or sub-units are subordinate to the central government (the Centre can pass orders to provincial/local governments).",
+      "hint": "Two+ independent tiers vs subordinate sub-units"
+    },
+    {
+      "id": "pol-02-fc-02",
+      "type": "term-definition",
+      "topic": "Features of Federalism & Routes (Coming vs Holding Together)",
+      "front": "List any 5 of the 7 key features of Federalism in NCERT.",
+      "back": "1. Two or more levels (tiers) of government.\n2. Different tiers govern the same citizens, but each tier has its own jurisdiction in legislation, taxation, and administration.\n3. Jurisdictions of each tier are constitutionally guaranteed.\n4. Fundamental provisions of the constitution cannot be unilaterally changed by one level (requires consent of both levels).\n5. Courts interpret the constitution and act as umpire in Centre–State disputes.\n6. Sources of revenue for each level are clearly specified for financial autonomy.\n7. Dual objective: safeguard unity of the country while accommodating regional diversity.",
+      "hint": "Dual objective: Unity + Regional diversity"
+    },
+    {
+      "id": "pol-02-fc-03",
+      "type": "term-definition",
+      "topic": "Features of Federalism & Routes (Coming vs Holding Together)",
+      "front": "Differentiate between 'Coming together' and 'Holding together' federations with 3 country examples each.",
+      "back": "• Coming together: Independent states come together on their own to form a bigger unit to increase security (USA, Switzerland, Australia). All constituent states usually have equal power and are strong vis-à-vis the federal govt.\n• Holding together: A large country decides to divide power between constituent states and the national govt (India, Spain, Belgium). Central govt tends to be more powerful, and different units may have unequal/special powers.",
+      "hint": "USA/Switzerland/Australia vs India/Spain/Belgium"
+    },
+    {
+      "id": "pol-02-fc-04",
+      "type": "term-definition",
+      "topic": "Three-Fold Distribution of Legislative Powers",
+      "front": "Name the three lists in the Indian Constitution and give 4 subjects in the Union List.",
+      "back": "Three lists: Union List, State List, and Concurrent List.\n• Union List (national importance; Union Govt alone makes laws): Defence of the country, Foreign affairs, Banking, Communications, and Currency.",
+      "hint": "Uniform policy needed across the whole country"
+    },
+    {
+      "id": "pol-02-fc-05",
+      "type": "term-definition",
+      "topic": "Three-Fold Distribution of Legislative Powers",
+      "front": "Give 4 subjects in the State List and 4 in the Concurrent List. Which law prevails if both Centre and State make conflicting laws on a Concurrent List subject?",
+      "back": "• State List (State Govts alone): Police, Trade, Commerce, Agriculture, and Irrigation.\n• Concurrent List (both Union & State Govts): Education, Forest, Trade unions, Marriage, Adoption, and Succession.\n• Conflict rule: The law made by the Union Government prevails.",
+      "hint": "Education and Forests are Concurrent!"
+    },
+    {
+      "id": "pol-02-fc-06",
+      "type": "term-definition",
+      "topic": "Three-Fold Distribution of Legislative Powers",
+      "front": "What are 'Residuary Subjects' in India, and who legislates on them?",
+      "back": "Subjects that do NOT fall in any of the three lists (or subjects like computer software that came up after the Constitution was made). According to our Constitution, the Union Government has the power to legislate on these 'residuary' subjects.",
+      "hint": "Example: Computer software"
+    },
+    {
+      "id": "pol-02-fc-07",
+      "type": "term-definition",
+      "topic": "Three-Fold Distribution of Legislative Powers",
+      "front": "What are Union Territories, and which states enjoy special powers under Article 371?",
+      "back": "• Union Territories: Areas too small to become independent states yet cannot be merged with existing states (e.g., Chandigarh, Lakshadweep, capital city of Delhi); the Central Government has special powers in running them.\n• Article 371: Gives special powers to states like Assam, Nagaland, Arunachal Pradesh, and Mizoram to protect land rights of indigenous peoples, their culture, and preferential government employment.",
+      "hint": "India is a 'holding together' federation with unequal constituent powers"
+    },
+    {
+      "id": "pol-02-fc-08",
+      "type": "term-definition",
+      "topic": "Three-Fold Distribution of Legislative Powers",
+      "front": "How difficult is it to change the basic power-sharing arrangement in the Indian Constitution?",
+      "back": "Parliament CANNOT change it on its own. Any change must first be passed by BOTH Houses of Parliament with at least a two-thirds (2/3rd) majority, and then ratified by the legislatures of at least half (50%) of the total States.",
+      "hint": "2/3rd Parliament + half of the States"
+    },
+    {
+      "id": "pol-02-fc-09",
+      "type": "cause-effect",
+      "topic": "How Federalism is Practised in India",
+      "front": "What was the first and major test for democratic politics in India after 1947, and what was its outcome?",
+      "back": "The creation of Linguistic States (reorganising state boundaries so people speaking the same language lived in the same state, plus some states formed on culture, ethnicity, or geography like Nagaland, Uttarakhand, Jharkhand).\nAlthough national leaders initially feared disintegration, linguistic states actually made the country more united and administration easier.",
+      "hint": "Linguistic States united India instead of dividing it"
+    },
+    {
+      "id": "pol-02-fc-10",
+      "type": "term-definition",
+      "topic": "How Federalism is Practised in India",
+      "front": "What is India's Language Policy? Did the Constitution declare Hindi our 'national language'?",
+      "back": "No! The Constitution did NOT give the status of national language to any one language. Hindi was identified as the official language (mother tongue of only ~40% of Indians). Besides Hindi, there are 21 other languages recognised as Scheduled Languages by the Constitution (22 total in the Eighth Schedule).",
+      "hint": "Official language ≠ National language; 22 Scheduled Languages"
+    },
+    {
+      "id": "pol-02-fc-11",
+      "type": "date-event",
+      "topic": "How Federalism is Practised in India",
+      "front": "Why did the use of English for official purposes continue after 1965 instead of stopping?",
+      "back": "According to the Constitution, English for official purposes was to stop in 1965. Many non-Hindi speaking states (especially Tamil Nadu, where the movement turned violent) demanded that English continue. The Central Government agreed to continue using English along with Hindi for official purposes.",
+      "hint": "Flexibility prevented Sri Lanka-like conflict"
+    },
+    {
+      "id": "pol-02-fc-12",
+      "type": "date-event",
+      "topic": "How Federalism is Practised in India",
+      "front": "How did Centre–State relations in India change after 1990?",
+      "back": "• Before 1990: One party ruled both at the Centre and in most States; when rival parties ruled a State, the Central Government often misused the Constitution to dismiss State governments.\n• After 1990: Rise of regional political parties and the era of Coalition Governments at the Centre (alongside a major Supreme Court judgement making arbitrary dismissal of State governments difficult) led to a new culture of power sharing and respect for State autonomy.",
+      "hint": "Coalition era at the Centre strengthened federalism"
+    },
+    {
+      "id": "pol-02-fc-13",
+      "type": "term-definition",
+      "topic": "Decentralisation & 1992 Constitutional Amendment",
+      "front": "Define Decentralisation and state three reasons why a third tier of government is needed in India.",
+      "back": "When power is taken away from Central and State governments and given to local government, it is called decentralisation.\nReasons:\n1. Indian states are huge and internally diverse (e.g., UP is bigger than Russia, Maharashtra as big as Germany).\n2. Local people have better knowledge of local problems and where to spend money efficiently.\n3. Enables direct citizen participation in decision-making, instilling democratic habits.",
+      "hint": "Power to local level"
+    },
+    {
+      "id": "pol-02-fc-14",
+      "type": "date-event",
+      "topic": "Decentralisation & 1992 Constitutional Amendment",
+      "front": "List the 5 major provisions of the 1992 Constitutional Amendment toward decentralisation.",
+      "back": "1. Constitutionally mandatory to hold regular elections to local government bodies.\n2. Seats reserved in elected bodies and executive heads for Scheduled Castes (SCs), Scheduled Tribes (STs), and Other Backward Classes (OBCs).\n3. At least one-third (1/3rd) of all positions reserved for women.\n4. An independent State Election Commission created in each state to conduct panchayat and municipal elections.\n5. State governments required to share some powers and revenue with local government bodies.",
+      "hint": "Regular elections + SC/ST/OBC + 1/3 women + State Election Commission + Revenue sharing"
+    },
+    {
+      "id": "pol-02-fc-15",
+      "type": "term-definition",
+      "topic": "Decentralisation & 1992 Constitutional Amendment",
+      "front": "Describe the three-tier structure of Rural Local Government (Panchayati Raj) in India.",
+      "back": "1. Village level — Gram Panchayat: A council of ward members (panch) and a president (sarpanch), directly elected by all adult villagers, working under the Gram Sabha.\n2. Block level — Panchayat Samiti (or Block / Mandal): Few gram panchayats grouped together; members elected by all panchayat members in that area.\n3. District level — Zilla Parishad: All panchayat samitis/mandals in a district, plus local Lok Sabha members, MLAs, and some officials; chaired by Zilla Parishad chairperson.",
+      "hint": "Gram Panchayat → Panchayat Samiti → Zilla Parishad"
+    },
+    {
+      "id": "pol-02-fc-16",
+      "type": "term-definition",
+      "topic": "Decentralisation & 1992 Constitutional Amendment",
+      "front": "What is the 'Gram Sabha', and what are its two main duties?",
+      "back": "All the voters in the village are members of the Gram Sabha. It must meet at least twice or thrice in a year to approve the annual budget of the Gram Panchayat and to review the performance of the Gram Panchayat.",
+      "hint": "All adult voters in the village supervise the Gram Panchayat"
+    },
+    {
+      "id": "pol-02-fc-17",
+      "type": "term-definition",
+      "topic": "Decentralisation & 1992 Constitutional Amendment",
+      "front": "Differentiate between Municipalities and Municipal Corporations in urban local government.",
+      "back": "• Municipalities: Set up in towns; political head is the Municipal Chairperson.\n• Municipal Corporations: Set up in big cities; political head is called the Mayor.",
+      "hint": "Chairperson (towns) vs Mayor (big cities)"
+    },
+    {
+      "id": "pol-02-fc-18",
+      "type": "term-definition",
+      "topic": "Decentralisation & 1992 Constitutional Amendment",
+      "front": "Why is India's local government system called the largest experiment in democracy, yet what two challenges remain?",
+      "back": "• Achievement: ~36 lakh elected representatives in panchayats and municipalities across India; constitutional status deepened democracy and increased women's representation.\n• Challenges: (1) Gram Sabhas are not held regularly in many places; (2) Most state governments have not transferred significant powers nor given adequate resources to local governments.",
+      "hint": "~36 lakh elected representatives"
+    },
+    {
+      "id": "pol-02-fc-19",
+      "type": "term-definition",
+      "topic": "Decentralisation & 1992 Constitutional Amendment",
+      "front": "What was the famous decentralisation experiment in Porto Alegre, Brazil?",
+      "back": "The city of Porto Alegre combined decentralisation with participative democracy: ~20 lakh citizens were divided into sectors where ordinary people participated directly in deciding the city's annual budget priorities alongside the elected municipal council.",
+      "hint": "Participatory budgeting in Brazil"
+    },
+    {
+      "id": "pol-02-fc-20",
+      "type": "term-definition",
+      "topic": "Features of Federalism & Routes (Coming vs Holding Together)",
+      "front": "Define 'Jurisdiction' as used in NCERT Political Science Ch. 2.",
+      "back": "The area over which someone has legal authority. The area may be defined in terms of geographical boundaries or in terms of certain kinds of subjects.",
+      "hint": "Geographical area or subject-matter authority"
+    },
+    {
+      "id": "pol-02-fc-21",
+      "type": "term-definition",
+      "topic": "Features of Federalism & Routes (Coming vs Holding Together)",
+      "front": "Define 'Coalition Government' in the context of Indian Federalism.",
+      "back": "A government formed by the coming together of at least two political parties (usually partners form a political alliance and adopt a common programme).",
+      "hint": "Key post-1990 shift in India"
+    },
+    {
+      "id": "pol-02-fc-22",
+      "type": "cause-effect",
+      "topic": "How Federalism is Practised in India",
+      "front": "Why did the creation of a State like Jharkhand or Uttarakhand differ from earlier linguistic states?",
+      "back": "Some states were created NOT on the basis of language, but to recognise differences based on culture, ethnicity, or geography—such as Nagaland, Uttarakhand, and Jharkhand.",
+      "hint": "Culture, ethnicity, or geography"
+    },
+    {
+      "id": "pol-02-fc-23",
+      "type": "term-definition",
+      "topic": "Three-Fold Distribution of Legislative Powers",
+      "front": "What role do the High Courts and Supreme Court play in Indian federalism?",
+      "back": "The judiciary oversees the implementation of constitutional provisions and procedures. In case of any dispute about the division of powers between Centre and States, the High Courts and the Supreme Court make a decision.",
+      "hint": "Constitutional umpire"
+    },
+    {
+      "id": "pol-02-fc-24",
+      "type": "term-definition",
+      "topic": "How Federalism is Practised in India",
+      "front": "How many languages are listed as 'Scheduled Languages' in the Eighth Schedule of the Indian Constitution, and can a candidate take Central Govt exams in any of them?",
+      "back": "22 languages (Hindi plus 21 others) are recognised as Scheduled Languages. Yes, a candidate in an examination conducted for Central Government positions may opt to take the exam in any of these languages.",
+      "hint": "22 Scheduled Languages"
+    },
+    {
+      "id": "pol-02-fc-25",
+      "type": "cause-effect",
+      "topic": "Decentralisation & 1992 Constitutional Amendment",
+      "front": "Why were local government bodies ineffective before 1992 even though Panchayats and Municipalities already existed in states?",
+      "back": "They were directly under the control of state governments, elections to these local bodies were not held regularly, and local governments did not have any powers or resources of their own.",
+      "hint": "No regular elections, no own powers/resources before 1992"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "pol-02-q-01",
+      "topic": "Features of Federalism & Routes (Coming vs Holding Together)",
+      "questionType": "differentiate",
+      "question": "Which group consists ONLY of 'Holding Together' federations?",
+      "options": [
+        "USA, Switzerland, Australia",
+        "India, Spain, Belgium",
+        "India, USA, Belgium",
+        "Australia, Spain, Switzerland"
+      ],
+      "correctIndex": 1,
+      "explanation": "India, Spain, and Belgium are 'holding together' federations where a large country divides power between Centre and States. (USA, Switzerland, and Australia are 'coming together' federations.)"
+    },
+    {
+      "id": "pol-02-q-02",
+      "topic": "Three-Fold Distribution of Legislative Powers",
+      "questionType": "mcq",
+      "question": "Which group of subjects belongs strictly to the Concurrent List of the Indian Constitution?",
+      "options": [
+        "Defence, Banking, Currency, Foreign Affairs",
+        "Police, Agriculture, Irrigation, Trade",
+        "Education, Forest, Trade Unions, Marriage, Adoption",
+        "Computer Software, E-commerce, Space Research"
+      ],
+      "correctIndex": 2,
+      "explanation": "Education, forests, trade unions, marriage, adoption, and succession are in the Concurrent List. (Defence/Banking/Currency = Union; Police/Agriculture = State; Computer software = Residuary.)"
+    },
+    {
+      "id": "pol-02-q-03",
+      "topic": "Three-Fold Distribution of Legislative Powers",
+      "questionType": "mcq",
+      "question": "If both the Union Parliament and a State Legislature pass conflicting laws on a subject in the Concurrent List (like Education), what happens?",
+      "options": [
+        "The State law always prevails",
+        "The law made by the Union Government prevails",
+        "Both laws become invalid immediately",
+        "The State Election Commission decides"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both Union and State governments can legislate on Concurrent List subjects, but in case of conflict, the Union law prevails."
+    },
+    {
+      "id": "pol-02-q-04",
+      "topic": "Three-Fold Distribution of Legislative Powers",
+      "questionType": "mcq",
+      "question": "To change the basic power-sharing arrangement between the Centre and the States in the Indian Constitution, an amendment must be passed by:",
+      "options": [
+        "A simple majority in the Lok Sabha alone",
+        "Two-thirds majority in both Houses of Parliament and ratification by legislatures of at least half of total States",
+        "The Prime Minister and Chief Ministers together",
+        "A 50% majority in the Rajya Sabha only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Parliament cannot unilaterally change power sharing; it requires a 2/3rd majority in both Houses of Parliament plus ratification by at least half the State legislatures."
+    },
+    {
+      "id": "pol-02-q-05",
+      "topic": "How Federalism is Practised in India",
+      "questionType": "mcq",
+      "question": "Which statement about India's Language Policy is CORRECT?",
+      "options": [
+        "The Indian Constitution declared Hindi as the sole national language",
+        "Hindi is the official language, and 21 other languages are recognised as Scheduled Languages (22 total)",
+        "Use of English for official purposes was completely stopped in 1965",
+        "Central Government exams can only be written in Hindi or English"
+      ],
+      "correctIndex": 1,
+      "explanation": "Our Constitution did not give national language status to any one language; Hindi is an official language alongside English, and 22 languages are Scheduled Languages."
+    },
+    {
+      "id": "pol-02-q-06",
+      "topic": "How Federalism is Practised in India",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): After 1990, Centre–State relations in India shifted toward greater respect for State autonomy.\nReason (R): Rise of regional political parties led to coalition governments at the Centre, supported by a Supreme Court judgement restricting arbitrary dismissal of State governments.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "The post-1990 coalition era gave regional parties a vital role at the Centre, ending the old pattern of frequent arbitrary dismissal of rival State governments."
+    },
+    {
+      "id": "pol-02-q-07",
+      "topic": "Decentralisation & 1992 Constitutional Amendment",
+      "questionType": "mcq",
+      "question": "Under the 1992 Constitutional Amendment for local governments, what minimum fraction of all positions is reserved for women?",
+      "options": [
+        "One-fourth (25%)",
+        "One-third (33%)",
+        "One-half (50%)",
+        "One-fifth (20%)"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 1992 amendment mandated at least one-third of all positions in local bodies to be reserved for women."
+    },
+    {
+      "id": "pol-02-q-08",
+      "topic": "Decentralisation & 1992 Constitutional Amendment",
+      "questionType": "mcq",
+      "question": "Who conducts panchayat and municipal elections in each Indian state?",
+      "options": [
+        "Election Commission of India directly",
+        "An independent State Election Commission created in each state",
+        "The District Collector",
+        "The Gram Sabha"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 1992 Amendment created an independent State Election Commission in every state to conduct panchayat and municipal elections."
+    },
+    {
+      "id": "pol-02-q-09",
+      "topic": "Decentralisation & 1992 Constitutional Amendment",
+      "questionType": "mcq",
+      "question": "Which body consists of ALL adult voters in a village and meets at least twice or thrice a year to approve the Gram Panchayat's annual budget and review its performance?",
+      "options": [
+        "Zilla Parishad",
+        "Panchayat Samiti",
+        "Gram Sabha",
+        "Municipal Corporation"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Gram Sabha includes all voters in the village and supervises the Gram Panchayat's budget and performance."
+    },
+    {
+      "id": "pol-02-q-10",
+      "topic": "Decentralisation & 1992 Constitutional Amendment",
+      "questionType": "case-based",
+      "question": "In the Brazilian city of Porto Alegre, ~20 lakh citizens participate directly in deciding the city's annual budget priorities alongside their elected municipal council. What principle does this illustrate?",
+      "options": [
+        "Unitary centralisation of municipal budgets",
+        "Combining decentralisation with participative democracy",
+        "Abolition of local elections",
+        "Coming together federation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Porto Alegre is cited in NCERT as an extraordinary experiment combining decentralisation with participative democracy."
+    }
+  ]
+}

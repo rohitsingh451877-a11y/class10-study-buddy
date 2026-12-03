@@ -1,0 +1,420 @@
+{
+  "id": "hist-04",
+  "subject": "social-science",
+  "unit": "History (India and the Contemporary World II)",
+  "chapterNumber": 4,
+  "title": "Print Culture and the Modern World",
+  "flashcards": [
+    {
+      "id": "hist-04-fc-01",
+      "type": "date-event",
+      "topic": "First Printed Books (China & Japan)",
+      "front": "Where and how did the earliest kind of print technology develop from AD 594 onwards?",
+      "back": "In China, Japan, and Korea using hand printing. From AD 594 onwards, books in China were printed by rubbing paper against the inked surface of woodblocks (folded and stitched at the side as traditional Chinese 'accordion books').",
+      "hint": "Woodblock printing; paper had to be printed on one side only"
+    },
+    {
+      "id": "hist-04-fc-02",
+      "type": "cause-effect",
+      "topic": "First Printed Books (China & Japan)",
+      "front": "Why was the imperial state in China the major producer of printed material for a very long time?",
+      "back": "China possessed a huge bureaucratic system that recruited personnel through civil service examinations. Textbooks for this exam were printed in vast numbers under imperial sponsorship, and numbers swelled further from the 16th century.",
+      "hint": "Civil service examinations"
+    },
+    {
+      "id": "hist-04-fc-03",
+      "type": "date-event",
+      "topic": "First Printed Books (China & Japan)",
+      "front": "How did print technology reach Japan (AD 768–770), and what is the oldest Japanese printed book?",
+      "back": "Buddhist missionaries from China introduced hand-printing technology into Japan around AD 768–770.\nThe oldest Japanese book, printed in AD 868, is the Buddhist 'Diamond Sutra' (6 sheets of text and woodcut illustrations).",
+      "hint": "AD 868 Buddhist text"
+    },
+    {
+      "id": "hist-04-fc-04",
+      "type": "term-definition",
+      "topic": "First Printed Books (China & Japan)",
+      "front": "What was 'Ukiyo' in late 18th-century Edo (Tokyo), and who was Kitagawa Utamaro?",
+      "back": "Ukiyo ('pictures of the floating world') was an art form depicting ordinary human experiences, especially urban ones, in flourishing Edo.\nKitagawa Utamaro (born 1753) was famous for his ukiyo woodblock prints, which influenced European artists like Manet, Monet, and Van Gogh.",
+      "hint": "Edo = modern Tokyo"
+    },
+    {
+      "id": "hist-04-fc-05",
+      "type": "date-event",
+      "topic": "Print Comes to Europe & Gutenberg",
+      "front": "Who brought woodblock printing knowledge back to Italy in 1295, and why could handwritten manuscripts not satisfy rising European demand?",
+      "back": "Marco Polo returned to Italy in 1295 after exploring China.\nManuscripts were expensive, laborious, time-consuming to copy, fragile, awkward to handle, and could not be carried around easily.",
+      "hint": "Famous Venetian explorer"
+    },
+    {
+      "id": "hist-04-fc-06",
+      "type": "term-definition",
+      "topic": "Print Comes to Europe & Gutenberg",
+      "front": "Define 'Vellum' and 'Platen'.",
+      "back": "• Vellum: A parchment made from the skin of animals (used for luxury manuscripts for aristocrats).\n• Platen: In letterpress printing, a board pressed onto the back of the paper to get the impression from the type.",
+      "hint": "NCERT New Words box"
+    },
+    {
+      "id": "hist-04-fc-07",
+      "type": "date-event",
+      "topic": "Print Comes to Europe & Gutenberg",
+      "front": "Who developed the first known printing press (1430s/1448), how did it work, and what was the first book printed?",
+      "back": "Johann Gutenberg (Strasbourg, Germany) adapted the olive press for pressure and used his goldsmith skill to create metal moulds for movable letters of the Roman alphabet.\nBy 1448, he perfected the system. The first book he printed was the Bible (~180 copies took 3 years).",
+      "hint": "Olive press + metal movable type"
+    },
+    {
+      "id": "hist-04-fc-08",
+      "type": "term-definition",
+      "topic": "Print Revolution & Religious Debates",
+      "front": "What did the 'Print Revolution' change, and how did print create a new 'reading public' alongside the older 'hearing public'?",
+      "back": "Print transformed people's relationship to information and opened new ways of looking at things. Since literacy was low, printers published illustrated ballads and folk tales so books could be read aloud in taverns and gatherings—blurring oral culture and print culture.",
+      "hint": "Hearing public met reading public"
+    },
+    {
+      "id": "hist-04-fc-09",
+      "type": "date-event",
+      "topic": "Print Revolution & Religious Debates",
+      "front": "How did print fuel the Protestant Reformation (1517)? Name the reformer and his quote.",
+      "back": "In 1517, Martin Luther wrote 'Ninety Five Theses' criticising Roman Catholic Church practices. Printed copies spread rapidly, leading to a division in the Church and the Protestant Reformation.\nLuther said: 'Printing is the ultimate gift of God and the greatest one.'",
+      "hint": "5,000 copies of his New Testament sold in a few weeks"
+    },
+    {
+      "id": "hist-04-fc-10",
+      "type": "date-event",
+      "topic": "Print Revolution & Religious Debates",
+      "front": "Who was Menocchio, and why did the Roman Catholic Church start an 'Index of Prohibited Books' in 1558?",
+      "back": "Menocchio was a 16th-century Italian miller who read available books and reinterpreted the Bible in a way that enraged the Roman Catholic Church; he was hauled up twice and ultimately executed.\nTroubled by heretical questioning of faith via popular readings, the Church began maintaining an Index of Prohibited Books from 1558.",
+      "hint": "Inquisition + censorship in 1558"
+    },
+    {
+      "id": "hist-04-fc-11",
+      "type": "term-definition",
+      "topic": "Print Revolution & Religious Debates",
+      "front": "What were 'Chapbooks' (England) and 'Bibliothèque Bleue' (France)?",
+      "back": "• Chapbooks: Pocket-sized cheap books sold by travelling pedlars called chapmen for a penny, affordable even to the poor.\n• Bibliothèque Bleue: Low-priced small books printed on poor-quality paper in France and bound in cheap blue covers.",
+      "hint": "Cheap popular print in 18th-century Europe"
+    },
+    {
+      "id": "hist-04-fc-12",
+      "type": "term-definition",
+      "topic": "Print Revolution & Religious Debates",
+      "front": "What did Louis-Sebastien Mercier declare about the printing press in 18th-century France?",
+      "back": "He declared: 'The printing press is the most powerful engine of progress and public opinion is the force that will sweep despotism away' and warned: 'Tremble, therefore, tyrants of the world! Tremble before the virtual writer!'",
+      "hint": "Print + Enlightenment + French Revolution"
+    },
+    {
+      "id": "hist-04-fc-13",
+      "type": "date-event",
+      "topic": "Print Revolution & Religious Debates",
+      "front": "Name three 19th-century innovations in printing press technology and children's/women's print.",
+      "back": "• Technology: Richard M. Hoe (New York) perfected the power-driven cylindrical press (8,000 sheets/hour); late 19th-century offset press (up to 6 colours at once); electrically operated presses.\n• Children: Children's press set up in France (1857); Grimm Brothers published German folk tales (1812).\n• Women: Penny magazines and manuals; novelists like Jane Austen, the Brontë sisters, and George Eliot.",
+      "hint": "Hoe's cylindrical press + 1857 France Children's Press"
+    },
+    {
+      "id": "hist-04-fc-14",
+      "type": "date-event",
+      "topic": "Print Comes to India & Social Reform",
+      "front": "Trace the earliest printing presses in India (Goa, Cochin, and Tamil/Malayalam books).",
+      "back": "• Mid-16th century: Portuguese missionaries brought the first printing press to Goa (printed Konkani/Kanara tracts).\n• 1579: Catholic priests printed the first Tamil book at Cochin.\n• 1713: Catholic priests printed the first Malayalam book (and by 1710 Dutch Protestant missionaries had printed 32 Tamil texts).",
+      "hint": "Goa first, then Cochin"
+    },
+    {
+      "id": "hist-04-fc-15",
+      "type": "date-event",
+      "topic": "Print Comes to India & Social Reform",
+      "front": "Who started the 'Bengal Gazette' in 1780, and why did Governor-General Warren Hastings persecute him?",
+      "back": "James Augustus Hickey began editing the Bengal Gazette (1780), a weekly magazine described as 'a commercial paper open to all, but influenced by none'. He published gossip about Company senior officials, so Warren Hastings persecuted him and encouraged officially sanctioned newspapers.",
+      "hint": "First English weekly in India (Calcutta, 1780)"
+    },
+    {
+      "id": "hist-04-fc-16",
+      "type": "date-event",
+      "topic": "Print Comes to India & Social Reform",
+      "front": "Name the competing Bengali newspapers of 1821–1822 and the early Persian/Gujarati papers of 1822.",
+      "back": "• 1821: Rammohun Roy published 'Sambad Kaumudi' (for reform).\n• 1822: Hindu orthodoxy commissioned 'Samachar Chandrika' to oppose Roy's views.\n• 1822: Two Persian newspapers ('Jam-i-Jahan Nama' and 'Shamsul Akhbar') and Gujarati 'Bombay Samachar' appeared.",
+      "hint": "Print fuelled religious and social debates"
+    },
+    {
+      "id": "hist-04-fc-17",
+      "type": "term-definition",
+      "topic": "Print Comes to India & Social Reform",
+      "front": "What role did the Deoband Seminary (1867) and Naval Kishore Press / Shri Venkateshwar Press play in 19th-century India?",
+      "back": "• Deoband Seminary (founded 1867): Published thousands of fatwas telling Muslim readers how to conduct themselves in everyday life.\n• Naval Kishore Press (Lucknow) & Shri Venkateshwar Press (Bombay): From the 1880s, published numerous religious texts in vernaculars (like Tulsidas's Ramcharitmanas, first printed in Calcutta in 1810) cheaply and portably.",
+      "hint": "Lucknow & Bombay vernacular presses"
+    },
+    {
+      "id": "hist-04-fc-18",
+      "type": "date-event",
+      "topic": "Print Comes to India & Social Reform",
+      "front": "Who was Rashsundari Debi, and why is her book 'Amar Jiban' (1876) a landmark?",
+      "back": "Rashsundari Debi was a young married girl in a very orthodox household in East Bengal who learnt to read in the secrecy of her kitchen. She wrote her autobiography 'Amar Jiban' (published 1876)—the first full-length autobiography published in the Bengali language.",
+      "hint": "Secretly learned to read in her kitchen"
+    },
+    {
+      "id": "hist-04-fc-19",
+      "type": "term-definition",
+      "topic": "Print Comes to India & Social Reform",
+      "front": "Name three other notable 19th/early-20th-century Indian women writers/reformers in print and their key themes.",
+      "back": "• Kailashbashini Debi (Bengal, 1860s): Wrote about women imprisoned at home, kept in ignorance, forced into hard domestic labour.\n• Tarabai Shinde & Pandita Ramabai (Maharashtra, 1880s): Wrote passionately about the miserable lives of upper-caste Hindu women, especially widows.\n• Begum Rokeya Sakhawat Hossein (1926): Strongly condemned men for withholding education from women in the name of religion.",
+      "hint": "Bengal, Maharashtra, and Muslim women's education"
+    },
+    {
+      "id": "hist-04-fc-20",
+      "type": "date-event",
+      "topic": "Print Comes to India & Social Reform",
+      "front": "Match these anti-caste / worker print works to their authors:\n(a) Gulamgiri (1871)\n(b) Chhote Aur Bade Ka Sawal (1938)\n(c) Sacchi Kavitayan",
+      "back": "(a) Gulamgiri (1871) → Jyotiba Phule (pioneer of low-caste protest movements, about injustices of the caste system).\n(b) Chhote Aur Bade Ka Sawal (1938) → Kashibaba (a Kanpur millworker, linking caste and class exploitation).\n(c) Sacchi Kavitayan → Sudarshan Chakra (poems of another Kanpur millworker, 1935–1955).",
+      "hint": "Phule + two Kanpur millworkers"
+    },
+    {
+      "id": "hist-04-fc-21",
+      "type": "term-definition",
+      "topic": "Print, Censorship & Map Work",
+      "front": "Why did Calcutta Supreme Court pass regulations in the 1820s, and why did Thomas Macaulay revise press rules in 1835?",
+      "back": "Before 1798, East India Company censorship targeted Englishmen in India who criticised Company misrule. By the 1820s, the Calcutta Supreme Court passed regulations to control press freedom.\nIn 1835, Governor-General Bentinck agreed to revise press laws after petitions from editors, and Thomas Macaulay formulated new rules restoring earlier freedoms.",
+      "hint": "1835 restored press freedoms until 1857 changed attitudes"
+    },
+    {
+      "id": "hist-04-fc-22",
+      "type": "date-event",
+      "topic": "Print, Censorship & Map Work",
+      "front": "What was the Vernacular Press Act (1878), and what model was it based on?",
+      "back": "Passed in 1878 after the revolt of 1857 made the British hostile to native papers, it was modelled on the Irish Press Laws.\nIt gave the government extensive rights to censor reports and editorials in the vernacular press; if a report was judged seditious and the warning ignored, the press could be seized and printing machinery confiscated.",
+      "hint": "Modelled on Irish Press Laws"
+    },
+    {
+      "id": "hist-04-fc-23",
+      "type": "date-event",
+      "topic": "Print, Censorship & Map Work",
+      "front": "What happened to Bal Gangadhar Tilak in 1907–1908 because of his newspaper 'Kesari'?",
+      "back": "When Punjab revolutionaries were deported in 1907, Bal Gangadhar Tilak wrote with great sympathy about them in his Marathi newspaper 'Kesari'. This led to his imprisonment in 1908, provoking widespread protests all over India.",
+      "hint": "Kesari (1907) → Imprisoned (1908)"
+    },
+    {
+      "id": "hist-04-fc-24",
+      "type": "term-definition",
+      "topic": "Print, Censorship & Map Work",
+      "front": "Name the 5 key Indian centres of early print culture mentioned in NCERT Ch. 4 and their locations.",
+      "back": "• Goa (western coast): First printing press in India (mid-16th century, Portuguese missionaries).\n• Cochin (Kerala): First Tamil book printed (1579).\n• Calcutta (West Bengal): Hickey's Bengal Gazette (1780), Rammohun Roy's Sambad Kaumudi (1821).\n• Bombay (Maharashtra): Bombay Samachar (1822), Shri Venkateshwar Press.\n• Lucknow (Uttar Pradesh): Naval Kishore Press (cheap vernacular religious texts, 1880s).",
+      "hint": "Goa, Cochin, Calcutta, Bombay, Lucknow",
+      "verify": true
+    },
+    {
+      "id": "hist-04-fc-25",
+      "type": "cause-effect",
+      "topic": "Print Revolution & Religious Debates",
+      "front": "How did 'Print Culture' help create conditions for the French Revolution (according to historians)?",
+      "back": "1. Popularised Enlightenment thinkers (Voltaire, Rousseau) who attacked Church/despotism and championed reason.\n2. Created a new culture of dialogue and debate re-evaluating all values and institutions.\n3. 1780s literature mocked royalty and its morality through cartoons and caricatures, feeding hostile sentiments against the monarchy.",
+      "hint": "Enlightenment ideas + public debate + anti-monarchy cartoons"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "hist-04-q-01",
+      "topic": "First Printed Books (China & Japan)",
+      "questionType": "mcq",
+      "question": "Which is the oldest Japanese book printed in AD 868 containing six sheets of text and woodcut illustrations?",
+      "options": [
+        "Ukiyo",
+        "Diamond Sutra",
+        "Tripitaka Koreana",
+        "Ninety Five Theses"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hand-printing reached Japan via Buddhist missionaries from China around AD 768–770, and the oldest Japanese printed book is the Buddhist Diamond Sutra (AD 868)."
+    },
+    {
+      "id": "hist-04-q-02",
+      "topic": "Print Comes to Europe & Gutenberg",
+      "questionType": "mcq",
+      "question": "Johann Gutenberg adapted which existing mechanism to design the first European printing press in the 1430s–1440s?",
+      "options": [
+        "Steam engine",
+        "Olive press",
+        "Spinning jenny",
+        "Water wheel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Having grown up on an agricultural estate, Gutenberg adapted the olive press as the model for his printing press and used moulds to cast metal types for letters."
+    },
+    {
+      "id": "hist-04-q-03",
+      "topic": "Print Revolution & Religious Debates",
+      "questionType": "mcq",
+      "question": "Why did the Roman Catholic Church begin maintaining an Index of Prohibited Books from 1558?",
+      "options": [
+        "To lower the price of printed Bibles",
+        "To stop printers from using metal type",
+        "Because popular print led individuals like Menocchio to reinterpret religious faith and question Church authority",
+        "To promote Martin Luther's Ninety Five Theses"
+      ],
+      "correctIndex": 2,
+      "explanation": "Troubled by heretical ideas and individual interpretations of scripture sparked by wide reading (such as the Italian miller Menocchio), the Church imposed controls and created the Index of Prohibited Books in 1558."
+    },
+    {
+      "id": "hist-04-q-04",
+      "topic": "Print Revolution & Religious Debates",
+      "questionType": "differentiate",
+      "question": "What were 'Chapbooks' in 18th-century England and 'Bibliothèque Bleue' in France?",
+      "options": [
+        "Expensive vellum manuscripts for aristocrats",
+        "Low-priced, small popular books aimed at ordinary and poor readers",
+        "Official newspapers run by the British East India Company",
+        "Lists of books banned by the Inquisition"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both were cheap popular formats: penny chapbooks carried by pedlars in England, and cheap small blue-covered books (Bibliothèque Bleue) in France."
+    },
+    {
+      "id": "hist-04-q-05",
+      "topic": "Print Comes to India & Social Reform",
+      "questionType": "mcq",
+      "question": "Which was the first full-length autobiography published in the Bengali language, written secretly in a kitchen by Rashsundari Debi in 1876?",
+      "options": [
+        "Gulamgiri",
+        "Amar Jiban",
+        "Sambad Kaumudi",
+        "Stripurushtulna"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rashsundari Debi wrote her autobiography 'Amar Jiban' (1876), the first full-length autobiography published in Bengali."
+    },
+    {
+      "id": "hist-04-q-06",
+      "topic": "Print Comes to India & Social Reform",
+      "questionType": "mcq",
+      "question": "Who wrote 'Gulamgiri' (1871) highlighting the injustices of the caste system?",
+      "options": [
+        "B.R. Ambedkar",
+        "Jyotiba Phule",
+        "Kashibaba",
+        "Rammohun Roy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jyotiba Phule, the Maratha pioneer of 'low caste' protest movements, wrote Gulamgiri in 1871."
+    },
+    {
+      "id": "hist-04-q-07",
+      "topic": "Print Comes to India & Social Reform",
+      "questionType": "mcq",
+      "question": "In 1780, James Augustus Hickey started which weekly English publication in Calcutta?",
+      "options": [
+        "Bombay Samachar",
+        "Samachar Chandrika",
+        "Bengal Gazette",
+        "Kesari"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hickey launched the Bengal Gazette in 1780 as an independent commercial weekly, though Governor-General Warren Hastings later persecuted him."
+    },
+    {
+      "id": "hist-04-q-08",
+      "topic": "Print, Censorship & Map Work",
+      "questionType": "mcq",
+      "question": "The Vernacular Press Act of 1878 was modelled on which law, and what power did it give the colonial government?",
+      "options": [
+        "French Press Code; allowed free circulation of nationalist papers",
+        "Irish Press Laws; allowed censoring reports and confiscating presses if warnings against seditious pieces were ignored",
+        "American First Amendment; protected vernacular editors",
+        "German Zollverein; removed taxes on paper"
+      ],
+      "correctIndex": 1,
+      "explanation": "Modelled on the Irish Press Laws, the 1878 Vernacular Press Act gave the British government extensive rights to censor vernacular newspapers and confiscate printing machinery."
+    },
+    {
+      "id": "hist-04-q-09",
+      "topic": "Print, Censorship & Map Work",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): In 1908, Bal Gangadhar Tilak was imprisoned by the British colonial government.\nReason (R): He had written with great sympathy in his newspaper 'Kesari' about Punjab revolutionaries deported in 1907.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Tilak's sympathetic articles in Kesari (1907) led directly to his imprisonment in 1908, sparking widespread protests."
+    },
+    {
+      "id": "hist-04-q-10",
+      "topic": "Print, Censorship & Map Work",
+      "questionType": "map-based",
+      "question": "In which western coastal region of India did Portuguese missionaries set up the very first printing press in the mid-sixteenth century?",
+      "options": [
+        "Bombay",
+        "Goa",
+        "Calcutta",
+        "Lucknow"
+      ],
+      "correctIndex": 1,
+      "explanation": "The printing press first came to Goa with Portuguese missionaries in the mid-sixteenth century, printing tracts in Konkani and Kanara.",
+      "verify": true
+    }
+  ],
+  "mapPoints": [
+    {
+      "id": "hist-04-map-goa",
+      "name": "Goa",
+      "category": "print-centre",
+      "categoryLabel": "Early Print Centre",
+      "x": 193.4,
+      "y": 725.6,
+      "radius": 32,
+      "state": "Goa",
+      "prompt": "Tap the western coastal region where Portuguese missionaries brought the first printing press to India.",
+      "explanation": "Goa (mid-16th century) — First printing press in India by Portuguese missionaries.",
+      "verify": true
+    },
+    {
+      "id": "hist-04-map-cochin",
+      "name": "Cochin (Kochi)",
+      "category": "print-centre",
+      "categoryLabel": "Early Print Centre",
+      "x": 247.4,
+      "y": 869.9,
+      "radius": 32,
+      "state": "Kerala",
+      "prompt": "Tap the Kerala coastal city where Catholic priests printed the first Tamil book in 1579.",
+      "explanation": "Cochin (Kochi), Kerala — First Tamil book printed in 1579.",
+      "verify": true
+    },
+    {
+      "id": "hist-04-map-calcutta",
+      "name": "Calcutta (Kolkata)",
+      "category": "print-centre",
+      "categoryLabel": "Early Print Centre",
+      "x": 486.3,
+      "y": 531.8,
+      "radius": 32,
+      "state": "West Bengal",
+      "prompt": "Tap the eastern hub where Hickey's Bengal Gazette (1780) and Rammohun Roy's Sambad Kaumudi (1821) began.",
+      "explanation": "Calcutta (Kolkata), West Bengal — Major colonial print & reform debate hub.",
+      "verify": true
+    },
+    {
+      "id": "hist-04-map-bombay",
+      "name": "Bombay (Mumbai)",
+      "category": "print-centre",
+      "categoryLabel": "Early Print Centre",
+      "x": 167.5,
+      "y": 630.5,
+      "radius": 32,
+      "state": "Maharashtra",
+      "prompt": "Tap the western port city where Bombay Samachar (1822) and Shri Venkateshwar Press operated.",
+      "explanation": "Bombay (Mumbai), Maharashtra — Early Gujarati/Persian/Marathi print centre.",
+      "verify": true
+    },
+    {
+      "id": "hist-04-map-lucknow",
+      "name": "Lucknow",
+      "category": "print-centre",
+      "categoryLabel": "Early Print Centre",
+      "x": 329.1,
+      "y": 430.2,
+      "radius": 32,
+      "state": "Uttar Pradesh",
+      "prompt": "Tap the northern city famous for the Naval Kishore Press publishing cheap vernacular religious texts.",
+      "explanation": "Lucknow, Uttar Pradesh — Naval Kishore Press (1880s).",
+      "verify": true
+    }
+  ]
+}

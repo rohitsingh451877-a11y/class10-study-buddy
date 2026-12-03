@@ -1,0 +1,215 @@
+{
+  "id": "hist-03",
+  "subject": "social-science",
+  "unit": "History (India and the Contemporary World II)",
+  "chapterNumber": 3,
+  "title": "The Making of a Global World (Subtopics 1 to 1.3)",
+  "flashcards": [
+    {
+      "id": "hist-03-fc-01",
+      "type": "term-definition",
+      "topic": "The Pre-modern World & Silk Routes",
+      "front": "How were human societies linked across long distances even in the pre-modern world?",
+      "back": "Through travellers, traders, priests, and pilgrims who travelled vast distances for knowledge, opportunity, spiritual fulfilment, or to escape persecution—carrying goods, money, values, skills, ideas, inventions, and even germs and diseases.",
+      "hint": "Long before modern globalisation"
+    },
+    {
+      "id": "hist-03-fc-02",
+      "type": "date-event",
+      "topic": "The Pre-modern World & Silk Routes",
+      "front": "What early evidence shows coastal trade links around 3000 BCE, and how were cowries used?",
+      "back": "• Around 3000 BCE, an active coastal trade linked the Indus Valley civilisations with present-day West Asia.\n• Cowries (seashells / Hindi 'cowdi') from the Maldives were used as a form of currency and found their way to China and East Africa for over a millennium.",
+      "hint": "Maldives seashells used as currency"
+    },
+    {
+      "id": "hist-03-fc-03",
+      "type": "term-definition",
+      "topic": "The Pre-modern World & Silk Routes",
+      "front": "Why were the Silk Routes given that name, and what regions did they link?",
+      "back": "They were named after the importance of West-bound Chinese silk cargoes travelling along them. Historians have identified several silk routes, both overland and by sea, knitting together vast regions of Asia and linking Asia with Europe and northern Africa.",
+      "hint": "Existed from before the Christian Era until the 15th century"
+    },
+    {
+      "id": "hist-03-fc-04",
+      "type": "term-definition",
+      "topic": "The Pre-modern World & Silk Routes",
+      "front": "What goods travelled west vs east along the Silk Routes?",
+      "back": "• Westward from Asia: Chinese silk, Chinese pottery, textiles and spices from India and Southeast Asia.\n• Eastward from Europe to Asia: Precious metals — gold and silver.",
+      "hint": "Pottery, spices, textiles vs gold & silver"
+    },
+    {
+      "id": "hist-03-fc-05",
+      "type": "term-definition",
+      "topic": "The Pre-modern World & Silk Routes",
+      "front": "How did trade and cultural exchange go hand in hand along the Silk Routes?",
+      "back": "Early Christian missionaries travelled via these routes to Asia, as did early Muslim preachers a few centuries later. Earlier still, Buddhism emerged from eastern India and spread in several directions through intersecting points on the silk routes.",
+      "hint": "Three major religions travelled along these routes"
+    },
+    {
+      "id": "hist-03-fc-06",
+      "type": "term-definition",
+      "topic": "Food Travels: Spaghetti and Potato",
+      "front": "What do the histories of noodles, spaghetti, and pasta show about pre-modern cultural exchange?",
+      "back": "Traders and travellers introduced new crops to the lands they travelled. Noodles are believed to have travelled west from China to become spaghetti, or Arab traders took pasta to fifth-century Sicily (now part of Italy), with similar foods also known in India and Japan.",
+      "hint": "No single country invented every 'traditional' dish alone"
+    },
+    {
+      "id": "hist-03-fc-07",
+      "type": "date-event",
+      "topic": "Food Travels: Spaghetti and Potato",
+      "front": "Name 5 common foods that were unknown to Asia and Europe until Christopher Columbus accidentally discovered the Americas.",
+      "back": "Potatoes, soya, groundnuts, maize, tomatoes, chillies, and sweet potatoes. These crops were introduced to Europe and Asia from the Americas (originally grown by American Indians).",
+      "hint": "Many everyday Indian kitchen staples came from the Americas!"
+    },
+    {
+      "id": "hist-03-fc-08",
+      "type": "cause-effect",
+      "topic": "Food Travels: Spaghetti and Potato",
+      "front": "How did the introduction of the potato affect Europe's poor—and what tragedy struck Ireland in the mid-1840s?",
+      "back": "The humble potato made such a difference that Europe's poor began to eat better and live longer.\nHowever, Ireland's poorest peasants became so dependent on potatoes that when disease destroyed the potato crop in the mid-1840s (Irish Potato Famine, 1845–1849), hundreds of thousands died of starvation.",
+      "hint": "Better survival → over-dependence → famine"
+    },
+    {
+      "id": "hist-03-fc-09",
+      "type": "date-event",
+      "topic": "Conquest, Disease and Trade",
+      "front": "How did the pre-modern world 'shrink' in the sixteenth century?",
+      "back": "European sailors found a sea route to Asia and also successfully crossed the western ocean to America, connecting the previously cut-off American continents with the Indian Ocean and European trade networks.",
+      "hint": "16th-century oceanic routes"
+    },
+    {
+      "id": "hist-03-fc-10",
+      "type": "term-definition",
+      "topic": "Conquest, Disease and Trade",
+      "front": "How did precious metals from Peru and Mexico transform Europe's trade with Asia in the 16th century?",
+      "back": "Vast lands, abundant crops, and minerals—especially silver from mines in present-day Peru and Mexico—enhanced Europe's wealth and financed its trade with Asia.",
+      "hint": "Silver from Peru and Mexico"
+    },
+    {
+      "id": "hist-03-fc-11",
+      "type": "term-definition",
+      "topic": "Conquest, Disease and Trade",
+      "front": "What was 'El Dorado' in seventeenth-century European legends?",
+      "back": "The fabled city of gold in South America, which drew numerous European expeditions in search of immense wealth.",
+      "hint": "Fabled South American city of gold"
+    },
+    {
+      "id": "hist-03-fc-12",
+      "type": "cause-effect",
+      "topic": "Conquest, Disease and Trade",
+      "front": "Why were the germs of Smallpox deadlier than conventional weapons in the Spanish conquest of the Americas?",
+      "back": "Because of their long isolation, America's original inhabitants had NO immunity against European diseases. Smallpox, carried by Spanish conquerors, spread deep into the continent ahead of Europeans, killing and decimating whole communities and paving the way for conquest.",
+      "hint": "Lack of natural immunity acted like a biological weapon"
+    },
+    {
+      "id": "hist-03-fc-13",
+      "type": "cause-effect",
+      "topic": "Conquest, Disease and Trade",
+      "front": "Why did thousands of Europeans flee to America until the nineteenth century?",
+      "back": "Poverty and hunger were common in Europe, cities were crowded, deadly diseases were widespread, and religious conflicts were common with religious dissenters being persecuted. Many migrated to work on plantations in America (worked by slaves captured in Africa) growing cotton and sugar for European markets.",
+      "hint": "Poverty + crowded cities + religious persecution"
+    },
+    {
+      "id": "hist-03-fc-14",
+      "type": "date-event",
+      "topic": "Conquest, Disease and Trade",
+      "front": "Which two countries were among the world's richest until well into the eighteenth century, and how did the centre of world trade shift?",
+      "back": "China and India were among the world's richest countries and were pre-eminent in Asian trade.\nFrom the fifteenth century, China restricted overseas contacts and retreated into isolation; this, combined with the rising importance of the Americas, gradually moved the centre of world trade westwards, making Europe the new centre.",
+      "hint": "China's retreat + rise of the Americas"
+    },
+    {
+      "id": "hist-03-fc-15",
+      "type": "cause-effect",
+      "topic": "Conquest, Disease and Trade",
+      "front": "How did the Indian Ocean network change after European entry in the sixteenth century?",
+      "back": "For centuries before, the Indian Ocean had bustling trade with the Indian subcontinent as a central point on goods/knowledge/customs flows. Entry of Europeans helped expand or redirect some of these flows towards Europe.",
+      "hint": "Redirected trade flows toward Europe"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "hist-03-q-01",
+      "topic": "The Pre-modern World & Silk Routes",
+      "questionType": "mcq",
+      "question": "Which statement best describes the goods and cultural flows along the Silk Routes?",
+      "options": [
+        "Only Chinese silk moved along land routes, with no sea routes or religious contact",
+        "Chinese silk/pottery and Indian textiles/spices moved west, while gold/silver flowed from Europe to Asia alongside Buddhist, Christian, and Muslim preachers",
+        "Silver from Peru moved directly overland from South America to China",
+        "Only military armies used the Silk Routes during the 19th century"
+      ],
+      "correctIndex": 1,
+      "explanation": "Silk routes linked Asia with Europe and northern Africa by land and sea: silk, pottery, spices, and textiles travelled west, gold and silver moved east, and religions spread along intersecting points."
+    },
+    {
+      "id": "hist-03-q-02",
+      "topic": "The Pre-modern World & Silk Routes",
+      "questionType": "mcq",
+      "question": "Cowries (seashells) used as an early form of currency travelled from which region to China and East Africa?",
+      "options": [
+        "Sicily",
+        "Maldives",
+        "Peru",
+        "Ireland"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cowries (cowdi) from the Maldives found their way as currency to China and East Africa for over a millennium."
+    },
+    {
+      "id": "hist-03-q-03",
+      "topic": "Food Travels: Spaghetti and Potato",
+      "questionType": "mcq",
+      "question": "Which group of crops was NOT known in Europe and Asia until after Christopher Columbus reached the Americas?",
+      "options": [
+        "Wheat, barley, and rice",
+        "Potatoes, soya, groundnuts, maize, tomatoes, and chillies",
+        "Silk, tea, and black pepper",
+        "Oats, rye, and sugarcane"
+      ],
+      "correctIndex": 1,
+      "explanation": "Potatoes, soya, groundnuts, maize, tomatoes, chillies, and sweet potatoes originated in the Americas and reached Asia and Europe after Columbus's voyages."
+    },
+    {
+      "id": "hist-03-q-04",
+      "topic": "Food Travels: Spaghetti and Potato",
+      "questionType": "case-based",
+      "question": "In the mid-1840s, hundreds of thousands of people died of starvation in Ireland when a blight destroyed a single staple crop they had become completely dependent on. Which crop was it?",
+      "options": [
+        "Maize",
+        "Wheat",
+        "Potato",
+        "Rice"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ireland's poorest peasants became so dependent on the potato that crop failure in the mid-1840s caused the devastating Irish Potato Famine."
+    },
+    {
+      "id": "hist-03-q-05",
+      "topic": "Conquest, Disease and Trade",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Smallpox proved to be the Spanish conquerors' most powerful weapon against the native populations of America.\nReason (R): Having been isolated for long centuries, America's original inhabitants had no immunity against European diseases.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Native Americans lacked immunity to smallpox brought by Europeans, so the disease spread rapidly and wiped out whole communities ahead of Spanish armies."
+    },
+    {
+      "id": "hist-03-q-06",
+      "topic": "Conquest, Disease and Trade",
+      "questionType": "cause-effect",
+      "question": "Which two factors helped shift the centre of world trade westwards toward Europe after the 15th–16th centuries?",
+      "options": [
+        "India stopping all spice exports and Africa banning trade",
+        "China retreating into isolation by restricting overseas contacts, combined with the rising importance of the Americas",
+        "Europe closing its ports to American silver",
+        "The collapse of the Silk Routes in 3000 BCE"
+      ],
+      "correctIndex": 1,
+      "explanation": "Until the 18th century India and China were among the richest nations, but China's 15th-century turn to isolation plus the wealth/trade of the Americas shifted world trade westward to Europe."
+    }
+  ]
+}

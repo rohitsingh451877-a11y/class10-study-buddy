@@ -1,0 +1,502 @@
+{
+  "exam": "CBSE Class 10 Board Exams (2026-27)",
+  "subjects": [
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "icon": "⚗️",
+      "tagline": "Reactions, equations, acids, metals & carbon",
+      "chapters": [
+        {
+          "id": "chem-01",
+          "unit": "Unit I: Chemical Substances - Nature and Behaviour",
+          "number": 1,
+          "title": "Chemical Reactions and Equations",
+          "ready": true,
+          "file": "data/chemistry/ch01-chemical-reactions.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Chemical Equations & Balancing",
+            "Combination & Decomposition Reactions",
+            "Displacement & Double Displacement",
+            "Oxidation, Reduction & Redox",
+            "Corrosion & Rancidity"
+          ]
+        },
+        {
+          "id": "chem-02",
+          "unit": "Unit I: Chemical Substances - Nature and Behaviour",
+          "number": 2,
+          "title": "Acids, Bases and Salts",
+          "ready": true,
+          "file": "data/chemistry/ch02-acids-bases-salts.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Indicators & Chemical Properties of Acids/Bases",
+            "What Acids and Bases Have in Common",
+            "Strength of Acids/Bases & pH in Everyday Life",
+            "Salts: Common Salt, NaOH, Bleaching Powder",
+            "Baking Soda, Washing Soda & Plaster of Paris"
+          ]
+        },
+        {
+          "id": "chem-03",
+          "unit": "Unit I: Chemical Substances - Nature and Behaviour",
+          "number": 3,
+          "title": "Metals and Non-metals",
+          "ready": true,
+          "file": "data/chemistry/ch03-metals-nonmetals.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Physical Properties of Metals & Non-metals",
+            "Chemical Properties & Reactivity Series",
+            "Ionic Bond Formation & Properties",
+            "Extraction of Metals (Metallurgy)",
+            "Corrosion & Prevention"
+          ]
+        },
+        {
+          "id": "chem-04",
+          "unit": "Unit I: Chemical Substances - Nature and Behaviour",
+          "number": 4,
+          "title": "Carbon and its Compounds",
+          "ready": true,
+          "file": "data/chemistry/ch04-carbon-compounds.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Covalent Bonding & Versatile Nature of Carbon",
+            "Saturated, Unsaturated & Homologous Series",
+            "Functional Groups & IUPAC Nomenclature",
+            "Chemical Properties of Carbon Compounds",
+            "Ethanol, Ethanoic Acid, Soaps & Detergents"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biology",
+      "name": "Biology",
+      "icon": "🧬",
+      "tagline": "Life processes, coordination, reproduction & heredity",
+      "chapters": [
+        {
+          "id": "bio-05",
+          "unit": "Unit II: World of Living",
+          "number": 5,
+          "title": "Life Processes",
+          "ready": true,
+          "file": "data/biology/ch05-life-processes.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Autotrophic & Heterotrophic Nutrition",
+            "Human Digestive System",
+            "Respiration (Aerobic & Anaerobic)",
+            "Transportation in Humans & Plants",
+            "Excretion in Humans & Plants"
+          ]
+        },
+        {
+          "id": "bio-06",
+          "unit": "Unit II: World of Living",
+          "number": 6,
+          "title": "Control and Coordination",
+          "ready": true,
+          "file": "data/biology/ch06-control-coordination.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Neuron & Reflex Action",
+            "Human Brain & Nervous System",
+            "Coordination & Tropic Movements in Plants",
+            "Plant Hormones",
+            "Endocrine Glands & Animal Hormones"
+          ]
+        },
+        {
+          "id": "bio-07",
+          "unit": "Unit II: World of Living",
+          "number": 7,
+          "title": "How do Organisms Reproduce?",
+          "ready": true,
+          "file": "data/biology/ch07-reproduction.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "DNA Copying & Modes of Asexual Reproduction",
+            "Sexual Reproduction in Flowering Plants",
+            "Human Male & Female Reproductive Systems",
+            "Fertilisation, Placenta & Menstruation",
+            "Reproductive Health & Contraception"
+          ]
+        },
+        {
+          "id": "bio-08",
+          "unit": "Unit II: World of Living",
+          "number": 8,
+          "title": "Heredity",
+          "ready": true,
+          "file": "data/biology/ch08-heredity.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Accumulation of Variations",
+            "Mendel's Monohybrid Cross",
+            "Mendel's Dihybrid Cross & Independent Assortment",
+            "How Traits Get Expressed",
+            "Sex Determination in Humans"
+          ]
+        },
+        {
+          "id": "bio-09",
+          "unit": "Unit V: Natural Resources",
+          "number": 9,
+          "title": "Our Environment",
+          "ready": true,
+          "file": "data/biology/ch09-our-environment.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Ecosystem Components (Biotic & Abiotic)",
+            "Food Chains, Food Webs & 10% Law",
+            "Biological Magnification",
+            "Ozone Layer Depletion",
+            "Managing Waste (Biodegradable vs Non-biodegradable)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-science",
+      "name": "Social Science",
+      "icon": "🌍",
+      "tagline": "History, Geography, Political Science & Economics",
+      "chapters": [
+        {
+          "id": "hist-01",
+          "unit": "History (India and the Contemporary World II)",
+          "number": 1,
+          "title": "The Rise of Nationalism in Europe",
+          "ready": true,
+          "file": "data/social-science/history-01-nationalism-europe.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "French Revolution & Idea of the Nation",
+            "Making of Nationalism & Age of Revolutions (1830-1848)",
+            "Unification of Germany & Italy",
+            "Visualising the Nation (Allegories)",
+            "Nationalism and Imperialism (Balkans)"
+          ]
+        },
+        {
+          "id": "hist-02",
+          "unit": "History (India and the Contemporary World II)",
+          "number": 2,
+          "title": "Nationalism in India",
+          "ready": true,
+          "file": "data/social-science/history-02-nationalism-india.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "First World War, Khilafat & Satyagraha",
+            "Non-Cooperation Movement",
+            "Civil Disobedience Movement & Salt March",
+            "Limits of Civil Disobedience & Collective Belonging",
+            "Map Work: INC Sessions & Satyagraha Centres"
+          ]
+        },
+        {
+          "id": "hist-03",
+          "unit": "History (India and the Contemporary World II)",
+          "number": 3,
+          "title": "The Making of a Global World (Subtopics 1 to 1.3)",
+          "ready": true,
+          "file": "data/social-science/history-03-global-world.json",
+          "flashcardCount": 15,
+          "quizCount": 6,
+          "topics": [
+            "The Pre-modern World & Silk Routes",
+            "Food Travels: Spaghetti and Potato",
+            "Conquest, Disease and Trade"
+          ]
+        },
+        {
+          "id": "hist-04",
+          "unit": "History (India and the Contemporary World II)",
+          "number": 4,
+          "title": "Print Culture and the Modern World",
+          "ready": true,
+          "file": "data/social-science/history-04-print-culture.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "First Printed Books (China & Japan)",
+            "Print Comes to Europe & Gutenberg",
+            "Print Revolution & Religious Debates",
+            "Print Comes to India & Social Reform",
+            "Print, Censorship & Map Work"
+          ]
+        },
+        {
+          "id": "geo-01",
+          "unit": "Geography (Contemporary India II)",
+          "number": 1,
+          "title": "Resources and Development",
+          "ready": true,
+          "file": "data/social-science/geography-01-resources-development.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Resource Planning & Sustainable Development",
+            "Land Utilisation & Land Degradation",
+            "Major Soil Types of India",
+            "Soil Erosion & Conservation"
+          ]
+        },
+        {
+          "id": "geo-02",
+          "unit": "Geography (Contemporary India II)",
+          "number": 2,
+          "title": "Forest and Wildlife Resources",
+          "ready": true,
+          "file": "data/social-science/geography-02-forest-wildlife.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Conservation of Forest and Wildlife in India",
+            "Project Tiger & Wildlife Protection Act 1972",
+            "Types & Distribution of Forests",
+            "Community and Conservation"
+          ]
+        },
+        {
+          "id": "geo-03",
+          "unit": "Geography (Contemporary India II)",
+          "number": 3,
+          "title": "Water Resources",
+          "ready": true,
+          "file": "data/social-science/geography-03-water-resources.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Water Scarcity & Need for Conservation",
+            "Multi-Purpose River Projects (Pros & Cons)",
+            "Rainwater Harvesting Methods",
+            "Major Dams on Indian Rivers (Map Work)"
+          ]
+        },
+        {
+          "id": "geo-04",
+          "unit": "Geography (Contemporary India II)",
+          "number": 4,
+          "title": "Agriculture",
+          "ready": true,
+          "file": "data/social-science/geography-04-agriculture.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Types of Farming",
+            "Cropping Pattern (Rabi, Kharif, Zaid)",
+            "Major Food & Non-Food Crops",
+            "Technological & Institutional Reforms"
+          ]
+        },
+        {
+          "id": "geo-05",
+          "unit": "Geography (Contemporary India II)",
+          "number": 5,
+          "title": "Minerals and Energy Resources",
+          "ready": true,
+          "file": "data/social-science/geography-05-minerals-energy.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Mode of Occurrence of Minerals",
+            "Ferrous & Non-Ferrous Minerals",
+            "Non-Metallic Minerals & Conservation",
+            "Conventional Energy (Coal, Petroleum, Power Plants)",
+            "Non-Conventional Energy Resources"
+          ]
+        },
+        {
+          "id": "geo-06",
+          "unit": "Geography (Contemporary India II)",
+          "number": 6,
+          "title": "Manufacturing Industries",
+          "ready": true,
+          "file": "data/social-science/geography-06-manufacturing-industries.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Importance & Classification of Industries",
+            "Agro-Based Industries (Textiles, Sugar)",
+            "Mineral-Based Industries (Iron & Steel, Aluminium, IT)",
+            "Industrial Pollution & Environmental Control"
+          ]
+        },
+        {
+          "id": "geo-07",
+          "unit": "Geography (Contemporary India II)",
+          "number": 7,
+          "title": "Lifelines of National Economy (Map Pointing Only)",
+          "ready": true,
+          "mode": "map-only",
+          "file": "data/social-science/geography-07-lifelines-map.json",
+          "flashcardCount": 0,
+          "quizCount": 0,
+          "topics": [
+            "Major Sea Ports",
+            "International Airports",
+            "Major Highways & Railway Junctions"
+          ]
+        },
+        {
+          "id": "pol-01",
+          "unit": "Political Science (Democratic Politics II)",
+          "number": 1,
+          "title": "Power Sharing",
+          "ready": true,
+          "file": "data/social-science/polsci-01-power-sharing.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Belgium Accommodation Model",
+            "Sri Lanka Majoritarianism",
+            "Why Power Sharing is Desirable (Prudential & Moral)",
+            "Forms of Power Sharing"
+          ]
+        },
+        {
+          "id": "pol-02",
+          "unit": "Political Science (Democratic Politics II)",
+          "number": 2,
+          "title": "Federalism",
+          "ready": true,
+          "file": "data/social-science/polsci-02-federalism.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Features of Federalism & Routes (Coming vs Holding Together)",
+            "Three-Fold Distribution of Legislative Powers",
+            "How Federalism is Practised in India",
+            "Decentralisation & 1992 Constitutional Amendment"
+          ]
+        },
+        {
+          "id": "pol-03",
+          "unit": "Political Science (Democratic Politics II)",
+          "number": 3,
+          "title": "Gender, Religion and Caste",
+          "ready": true,
+          "file": "data/social-science/polsci-03-gender-religion-caste.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Gender Division & Women's Political Representation",
+            "Religion, Communalism & Secular State",
+            "Caste in Politics & Politics in Caste"
+          ]
+        },
+        {
+          "id": "pol-04",
+          "unit": "Political Science (Democratic Politics II)",
+          "number": 4,
+          "title": "Political Parties",
+          "ready": true,
+          "file": "data/social-science/polsci-04-political-parties.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Functions & Necessity of Political Parties",
+            "Party Systems (One, Two, Multi-Party)",
+            "National & State Parties in India",
+            "Challenges & Reforms to Political Parties"
+          ]
+        },
+        {
+          "id": "pol-05",
+          "unit": "Political Science (Democratic Politics II)",
+          "number": 5,
+          "title": "Outcomes of Democracy",
+          "ready": true,
+          "file": "data/social-science/polsci-05-outcomes-democracy.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Accountable, Responsive & Legitimate Government",
+            "Economic Growth & Reduction of Inequality",
+            "Accommodation of Social Diversity",
+            "Dignity and Freedom of Citizens"
+          ]
+        },
+        {
+          "id": "eco-01",
+          "unit": "Economics (Understanding Economic Development)",
+          "number": 1,
+          "title": "Development",
+          "ready": true,
+          "file": "data/social-science/economics-01-development.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Different People, Different Goals & Income vs Other Criteria",
+            "Comparing Countries (Per Capita Income & World Bank)",
+            "Public Facilities, BMI & Human Development Report",
+            "Sustainability of Development"
+          ]
+        },
+        {
+          "id": "eco-02",
+          "unit": "Economics (Understanding Economic Development)",
+          "number": 2,
+          "title": "Sectors of the Indian Economy",
+          "ready": true,
+          "file": "data/social-science/economics-02-sectors.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Primary, Secondary & Tertiary Sectors",
+            "GDP Calculation & Rising Importance of Tertiary Sector",
+            "Disguised Unemployment & MGNREGA 2005",
+            "Organised vs Unorganised & Public vs Private Sectors"
+          ]
+        },
+        {
+          "id": "eco-03",
+          "unit": "Economics (Understanding Economic Development)",
+          "number": 3,
+          "title": "Money and Credit",
+          "ready": true,
+          "file": "data/social-science/economics-03-money-credit.json",
+          "flashcardCount": 25,
+          "quizCount": 10,
+          "topics": [
+            "Barter, Double Coincidence of Wants & Modern Money",
+            "Loan Activities of Banks & Two Credit Situations",
+            "Terms of Credit & Collateral",
+            "Formal vs Informal Credit & Self-Help Groups (SHGs)"
+          ]
+        },
+        {
+          "id": "eco-04",
+          "unit": "Economics (Understanding Economic Development)",
+          "number": 4,
+          "title": "Globalisation and the Indian Economy (Globalisation & Enabling Factors)",
+          "ready": true,
+          "file": "data/social-science/economics-04-globalisation.json",
+          "flashcardCount": 15,
+          "quizCount": 6,
+          "topics": [
+            "Meaning of Globalisation & Role of MNCs",
+            "Factors Enabling Globalisation (Technology & Liberalisation)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "id": "pol-04",
+  "subject": "social-science",
+  "unit": "Political Science (Democratic Politics II)",
+  "chapterNumber": 4,
+  "title": "Political Parties",
+  "flashcards": [
+    {
+      "id": "pol-04-fc-01",
+      "type": "term-definition",
+      "topic": "Functions & Necessity of Political Parties",
+      "front": "What is a political party, and what are its three essential components?",
+      "back": "A group of people who come together to contest elections and hold power in the government (agreeing on some policies and programmes for society with a view to promoting the collective good).\nThree components: (1) The leaders, (2) The active members, and (3) The followers.",
+      "hint": "Leaders + Active members + Followers"
+    },
+    {
+      "id": "pol-04-fc-02",
+      "type": "term-definition",
+      "topic": "Functions & Necessity of Political Parties",
+      "front": "What is 'Partisan' and 'Partisanship'?",
+      "back": "• Partisan: A person who is strongly committed to a party, group, or faction.\n• Partisanship: Marked by a tendency to take a side and inability to take a balanced view on an issue.",
+      "hint": "Political parties reflect fundamental political divisions"
+    },
+    {
+      "id": "pol-04-fc-03",
+      "type": "term-definition",
+      "topic": "Functions & Necessity of Political Parties",
+      "front": "List the 7 main functions performed by political parties in a democracy.",
+      "back": "1. Contest elections.\n2. Put forward different policies and programmes for voters to choose from.\n3. Play a decisive role in making laws for a country.\n4. Form and run governments (recruiting & training leaders as ministers).\n5. Play the role of Opposition (criticising government failures & mobilising opposition).\n6. Shape public opinion (raising issues via lakhs of members & pressure groups).\n7. Provide people access to government machinery and welfare schemes.",
+      "hint": "Contest → Policies → Laws → Govt → Opposition → Public Opinion → Access"
+    },
+    {
+      "id": "pol-04-fc-04",
+      "type": "cause-effect",
+      "topic": "Functions & Necessity of Political Parties",
+      "front": "Why can modern large democracies NOT function well without political parties?",
+      "back": "If every candidate in elections were independent, no one could make promises about major national policy changes. The government would be formed but its utility would remain uncertain; elected representatives would be accountable only to their constituency—no one would be responsible for how the country as a whole is run.",
+      "hint": "Representative democracy needs aggregated national accountability"
+    },
+    {
+      "id": "pol-04-fc-05",
+      "type": "term-definition",
+      "topic": "Party Systems (One, Two, Multi-Party)",
+      "front": "Differentiate between One-Party, Two-Party, and Multi-Party systems with country examples.",
+      "back": "• One-party system: Only one party is allowed to control and run the government (e.g., Communist Party in China — not a democratic option).\n• Two-party system: Power usually changes between two main parties, though minor parties may exist (e.g., USA, UK).\n• Multi-party system: Several parties compete and more than two parties have a reasonable chance of coming to power on their own or in alliance (e.g., India).",
+      "hint": "China vs USA/UK vs India"
+    },
+    {
+      "id": "pol-04-fc-06",
+      "type": "term-definition",
+      "topic": "Party Systems (One, Two, Multi-Party)",
+      "front": "What is an 'Alliance' or 'Front' in a multi-party system? Give Indian examples.",
+      "back": "When several parties in a multi-party system join hands for the purpose of contesting elections and winning power, it is called an alliance or a front.\nExamples: NDA (National Democratic Alliance), UPA (United Progressive Alliance / INDIA bloc), Left Front.",
+      "hint": "Common in India's multi-party system"
+    },
+    {
+      "id": "pol-04-fc-07",
+      "type": "cause-effect",
+      "topic": "Party Systems (One, Two, Multi-Party)",
+      "front": "Why has India evolved a multi-party system, and can a country simply 'choose' its party system?",
+      "back": "No country can choose its party system; it evolves over a long time depending on the nature of society, social/regional divisions, history of politics, and system of elections.\nIndia evolved a multi-party system because its social and geographical diversity is too vast to be absorbed by just two or three parties.",
+      "hint": "Vast social & geographical diversity"
+    },
+    {
+      "id": "pol-04-fc-08",
+      "type": "term-definition",
+      "topic": "National & State Parties in India",
+      "front": "What does 'Recognised Political Party' mean, and who grants recognition in India?",
+      "back": "Every party must register with the Election Commission of India (ECI). While ECI treats all parties equally, it offers special facilities to large and established parties—giving them a unique election symbol that only official candidates of that party can use. Such parties are called 'recognised political parties'.",
+      "hint": "Election Commission grants a unique symbol"
+    },
+    {
+      "id": "pol-04-fc-09",
+      "type": "term-definition",
+      "topic": "National & State Parties in India",
+      "front": "State the Election Commission criteria for a party to be recognised as a State Party vs a National Party.",
+      "back": "• State Party: Secures at least 6% of total votes in an election to the Legislative Assembly of a State AND wins at least 2 seats.\n• National Party: Secures at least 6% of total votes in Lok Sabha elections OR Assembly elections in four States AND wins at least 4 seats in the Lok Sabha.",
+      "hint": "State: 6% + 2 seats; National: 6% (4 states) + 4 LS seats"
+    },
+    {
+      "id": "pol-04-fc-10",
+      "type": "term-definition",
+      "topic": "National & State Parties in India",
+      "front": "List the 6 recognised National Parties in India (as per NCERT updated syllabus).",
+      "back": "1. Aam Aadmi Party (AAP)\n2. Bahujan Samaj Party (BSP)\n3. Bharatiya Janata Party (BJP)\n4. Communist Party of India – Marxist [CPI(M)]\n5. Indian National Congress (INC)\n6. National People's Party (NPP)",
+      "hint": "AAP, BSP, BJP, CPI(M), INC, NPP"
+    },
+    {
+      "id": "pol-04-fc-11",
+      "type": "date-event",
+      "topic": "National & State Parties in India",
+      "front": "State the founding year and core ideology of INC and BJP.",
+      "back": "• Indian National Congress (INC): Founded in 1885; centrist party espousing secularism and welfare of weaker sections and minorities.\n• Bharatiya Janata Party (BJP): Founded in 1980 (reviving Bharatiya Jana Sangh, 1951); draws inspiration from India's ancient culture/values and Integral Humanism (cultural nationalism / Hindutva, full integration of J&K, uniform civil code).",
+      "hint": "INC (1885), BJP (1980)"
+    },
+    {
+      "id": "pol-04-fc-12",
+      "type": "date-event",
+      "topic": "National & State Parties in India",
+      "front": "State the founder, founding year, and core focus of BSP and NPP.",
+      "back": "• Bahujan Samaj Party (BSP): Formed in 1984 under Kanshi Ram; seeks to represent and secure power for bahujan samaj (Dalits, Adivasis, OBCs, religious minorities), inspired by Sahu Maharaj, Phule, Periyar, and Ambedkar.\n• National People's Party (NPP): Formed in July 2013 under P.A. Sangma; first political party from North East India to attain national party status; focuses on education, employment, empowerment, especially in NE.",
+      "hint": "BSP (Kanshi Ram, 1984), NPP (P.A. Sangma, 2013)"
+    },
+    {
+      "id": "pol-04-fc-13",
+      "type": "date-event",
+      "topic": "National & State Parties in India",
+      "front": "State the founding year and core ideology of CPI(M) and AAP.",
+      "back": "• CPI(M): Founded in 1964; believes in Marxism–Leninism, supports socialism, secularism, and democracy; opposes imperialism and communalism; strong support in West Bengal, Kerala, and Tripura.\n• AAP (Aam Aadmi Party): Formed in 2012 following the 2011 anti-corruption movement; founded on accountability, clean administration, transparency, and good governance (formed govts in Delhi and Punjab).",
+      "hint": "CPI(M) 1964; AAP 2012"
+    },
+    {
+      "id": "pol-04-fc-14",
+      "type": "cause-effect",
+      "topic": "National & State Parties in India",
+      "front": "How have State (regional) parties strengthened Indian federalism and democracy since 1996?",
+      "back": "As no single national party could secure a majority on its own in Lok Sabha until 2014, national parties were compelled to form alliances with State parties (SP, Samata Party, RJD, DMK, TMC, BJD, Shiv Sena, etc.), giving regional aspirations a voice at the Centre.",
+      "hint": "Coalitions with State parties deepened federalism"
+    },
+    {
+      "id": "pol-04-fc-15",
+      "type": "term-definition",
+      "topic": "Challenges & Reforms to Political Parties",
+      "front": "List the 4 major challenges faced by political parties in India and across the world.",
+      "back": "1. Lack of internal democracy within parties.\n2. Dynastic succession.\n3. Growing role of money and muscle power (especially during elections).\n4. Parties do not seem to offer a meaningful choice to voters.",
+      "hint": "Internal democracy + Dynasty + Money/Muscle + Meaningful choice"
+    },
+    {
+      "id": "pol-04-fc-16",
+      "type": "cause-effect",
+      "topic": "Challenges & Reforms to Political Parties",
+      "front": "What does 'Lack of internal democracy' within a political party look like?",
+      "back": "Concentration of power in one or a few leaders at the top; parties do not keep membership registers, do not hold organisational meetings, and do not conduct internal elections regularly—making personal loyalty to the leader more important than loyalty to party principles.",
+      "hint": "No membership register, no regular internal elections"
+    },
+    {
+      "id": "pol-04-fc-17",
+      "type": "cause-effect",
+      "topic": "Challenges & Reforms to Political Parties",
+      "front": "Why is 'Dynastic succession' considered unfair and bad for democracy?",
+      "back": "Because there are few ways for an ordinary worker to rise to the top of a party, leaders unfairly favour people close to them or family members—allowing people without adequate experience or popular support to occupy positions of power.",
+      "hint": "Top positions controlled by one family"
+    },
+    {
+      "id": "pol-04-fc-18",
+      "type": "cause-effect",
+      "topic": "Challenges & Reforms to Political Parties",
+      "front": "Why do voters often feel parties fail to offer a 'meaningful choice'?",
+      "back": "To offer a meaningful choice, parties must be significantly different. In recent years, ideological differences among parties have declined globally and in India (e.g., economic policies of major parties look similar), and sometimes the same set of leaders keep shifting from one party to another.",
+      "hint": "Declining ideological differences + party-hopping leaders"
+    },
+    {
+      "id": "pol-04-fc-19",
+      "type": "term-definition",
+      "topic": "Challenges & Reforms to Political Parties",
+      "front": "Define 'Defection' and explain the Constitutional Anti-Defection amendment.",
+      "back": "• Defection: Changing party allegiance from the party on which a person got elected (to a legislative body) to a different party.\n• Reform: The Constitution was amended to prevent elected MLAs and MPs from changing parties (if any MLA/MP changes parties, they lose their seat in the legislature).",
+      "hint": "Curbed floor-crossing, though made dissent harder"
+    },
+    {
+      "id": "pol-04-fc-20",
+      "type": "term-definition",
+      "topic": "Challenges & Reforms to Political Parties",
+      "front": "What mandatory 'Affidavit' order did the Supreme Court pass to reduce money and muscle power?",
+      "back": "The Supreme Court passed an order making it mandatory for every candidate who contests elections to file an AFFIDAVIT giving details of their property and criminal cases pending against them.",
+      "hint": "Signed document disclosing property & criminal cases"
+    },
+    {
+      "id": "pol-04-fc-21",
+      "type": "term-definition",
+      "topic": "Challenges & Reforms to Political Parties",
+      "front": "What reform order did the Election Commission pass regarding internal party functioning?",
+      "back": "The Election Commission passed an order making it necessary for political parties to hold their organisational elections and file their income tax returns (though parties often do this formally without deep internal democracy).",
+      "hint": "Organisational elections + income tax returns"
+    },
+    {
+      "id": "pol-04-fc-22",
+      "type": "term-definition",
+      "topic": "Challenges & Reforms to Political Parties",
+      "front": "List 3 major suggested reforms for political parties in India (not yet laws).",
+      "back": "1. A law to regulate internal affairs of parties (compulsory register of members, follow own constitution, independent authority as judge in disputes, open elections to highest posts).\n2. Mandatory minimum number of tickets (~one-third) to women candidates + quota for women in party decision-making bodies.\n3. State funding of elections (government gives parties money/petrol/paper/telephone support based on votes secured in the last election).",
+      "hint": "Internal law + 1/3rd women tickets + State funding"
+    },
+    {
+      "id": "pol-04-fc-23",
+      "type": "cause-effect",
+      "topic": "Challenges & Reforms to Political Parties",
+      "front": "Apart from laws, what two non-legal ways can ordinary citizens reform political parties?",
+      "back": "1. Public pressure: Citizens, pressure groups, movements, and media can build pressure via petitions, publicity, and agitations.\n2. Direct participation: Parties can improve if those who want reform join political parties themselves ('bad politics can be solved by more and better politics').",
+      "hint": "Pressure from outside + participation from inside"
+    },
+    {
+      "id": "pol-04-fc-24",
+      "type": "term-definition",
+      "topic": "Functions & Necessity of Political Parties",
+      "front": "What role does the Opposition play in a democracy?",
+      "back": "Parties that lose in elections play the role of opposition to the parties in power by voicing different views, criticising government for its failures or wrong policies, and mobilising opposition to the government.",
+      "hint": "Checks the ruling party"
+    },
+    {
+      "id": "pol-04-fc-25",
+      "type": "cause-effect",
+      "topic": "Challenges & Reforms to Political Parties",
+      "front": "Why might over-regulation of political parties by strict laws be counter-productive?",
+      "back": "Political parties will try to find ways to cheat laws they don't wish to pass—and political parties themselves have to pass those laws in Parliament!",
+      "hint": "Parties are the lawmakers!"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "pol-04-q-01",
+      "topic": "Functions & Necessity of Political Parties",
+      "questionType": "mcq",
+      "question": "Which of the following are the three essential components of a political party?",
+      "options": [
+        "Voters, Media, and Judiciary",
+        "The leaders, the active members, and the followers",
+        "Legislature, Executive, and Police",
+        "Candidates, Pressure groups, and Election Commission"
+      ],
+      "correctIndex": 1,
+      "explanation": "A political party consists of three components: the leaders, the active members, and the followers."
+    },
+    {
+      "id": "pol-04-q-02",
+      "topic": "Party Systems (One, Two, Multi-Party)",
+      "questionType": "mcq",
+      "question": "Why does India have a multi-party system rather than a two-party system?",
+      "options": [
+        "The Election Commission bans parties from merging",
+        "India's vast social and geographical diversity cannot be easily absorbed by two or even three parties",
+        "Multi-party system is always faster and more stable than two-party system",
+        "The Constitution mandates at least 10 national parties"
+      ],
+      "correctIndex": 1,
+      "explanation": "Party systems evolve from a country's society and history; India's enormous social and geographical diversity naturally produced a multi-party system."
+    },
+    {
+      "id": "pol-04-q-03",
+      "topic": "National & State Parties in India",
+      "questionType": "mcq",
+      "question": "To be recognised as a NATIONAL party by the Election Commission of India, a party must secure at least:",
+      "options": [
+        "6% of total votes in Lok Sabha or Assembly elections in 4 States AND win at least 4 seats in the Lok Sabha",
+        "6% of total votes in one State Assembly AND win 2 seats",
+        "10% of total votes in 2 States AND win 10 seats in Rajya Sabha",
+        "2% of votes in municipal elections across 5 cities"
+      ],
+      "correctIndex": 0,
+      "explanation": "A party securing at least 6% of total votes in Lok Sabha elections or Assembly elections in four States and winning at least 4 seats in the Lok Sabha is recognised as a National party."
+    },
+    {
+      "id": "pol-04-q-04",
+      "topic": "National & State Parties in India",
+      "questionType": "mcq",
+      "question": "Which party became the FIRST political party from North-East India to attain the status of a National Party (founded by P.A. Sangma in 2013)?",
+      "options": [
+        "Bahujan Samaj Party (BSP)",
+        "Aam Aadmi Party (AAP)",
+        "National People's Party (NPP)",
+        "Communist Party of India (Marxist)"
+      ],
+      "correctIndex": 2,
+      "explanation": "National People's Party (NPP), formed in July 2013 under the leadership of P.A. Sangma, is the first party from North-East India to attain national party status."
+    },
+    {
+      "id": "pol-04-q-05",
+      "topic": "National & State Parties in India",
+      "questionType": "mcq",
+      "question": "Match the National Party to its founding year:\nI. INC\nII. CPI(M)\nIII. BJP\nIV. BSP",
+      "options": [
+        "I-1885, II-1964, III-1980, IV-1984",
+        "I-1980, II-1885, III-1964, IV-2012",
+        "I-1885, II-1984, III-1964, IV-1980",
+        "I-1964, II-1885, III-1984, IV-1980"
+      ],
+      "correctIndex": 0,
+      "explanation": "INC (1885), CPI(M) (1964), BJP (1980), and BSP (1984) are four of India's six recognised National Parties (alongside AAP 2012 and NPP 2013)."
+    },
+    {
+      "id": "pol-04-q-06",
+      "topic": "Challenges & Reforms to Political Parties",
+      "questionType": "mcq",
+      "question": "What does the Supreme Court's mandatory 'Affidavit' rule require from every candidate contesting elections?",
+      "options": [
+        "To resign from any political party before nomination",
+        "To disclose details of their property and any criminal cases pending against them",
+        "To deposit ₹1 crore as security with the Election Commission",
+        "To promise not to change parties for 10 years"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Supreme Court passed an order making it mandatory for every contesting candidate to file an affidavit disclosing property details and pending criminal cases."
+    },
+    {
+      "id": "pol-04-q-07",
+      "topic": "Challenges & Reforms to Political Parties",
+      "questionType": "mcq",
+      "question": "When an elected MLA or MP changes party allegiance from the party on whose ticket they were elected to a different party, it is called:",
+      "options": [
+        "Partisanship",
+        "Coalition",
+        "Defection",
+        "State funding"
+      ],
+      "correctIndex": 2,
+      "explanation": "Defection is changing party allegiance from the party on which a person got elected to a different party. A Constitutional amendment now causes defectors to lose their seat."
+    },
+    {
+      "id": "pol-04-q-08",
+      "topic": "Challenges & Reforms to Political Parties",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Dynastic succession is one of the major challenges faced by political parties.\nReason (R): When top positions are controlled by members of one family, ordinary party workers find it difficult to rise and people without adequate experience or popular support can gain power.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dynastic succession undermines internal democracy and fairness to ordinary workers while concentrating power in one family."
+    },
+    {
+      "id": "pol-04-q-09",
+      "topic": "Challenges & Reforms to Political Parties",
+      "questionType": "case-based",
+      "question": "A political party maintains no register of members, holds no internal organisational elections, and concentrates all ticket decisions in a single top leader. Which challenge does this exemplify?",
+      "options": [
+        "State funding of elections",
+        "Lack of internal democracy",
+        "Multi-party coalition politics",
+        "Anti-defection law"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lack of membership registers, organisational meetings, and internal elections reflects a lack of internal democracy within the party."
+    },
+    {
+      "id": "pol-04-q-10",
+      "topic": "Functions & Necessity of Political Parties",
+      "questionType": "differentiate",
+      "question": "Which reform among the following has ALREADY been implemented legally/officially in India, as opposed to merely being a suggested reform?",
+      "options": [
+        "Compulsory state funding of elections",
+        "Mandatory 1/3rd party tickets reserved for women candidates",
+        "Anti-defection constitutional amendment and mandatory candidate affidavits",
+        "A law requiring open internal elections to top party posts"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Anti-defection amendment, Supreme Court affidavit order, and ECI order on organisational elections/tax returns are already enacted; state funding, women's ticket quotas, and a strict internal-regulation law remain suggestions."
+    }
+  ]
+}

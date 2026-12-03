@@ -1,0 +1,351 @@
+{
+  "id": "eco-03",
+  "subject": "social-science",
+  "unit": "Economics (Understanding Economic Development)",
+  "chapterNumber": 3,
+  "title": "Money and Credit",
+  "flashcards": [
+    {
+      "id": "eco-03-fc-01",
+      "type": "term-definition",
+      "topic": "Barter, Double Coincidence of Wants & Modern Money",
+      "front": "What is 'Double Coincidence of Wants', and how does Money solve this problem?",
+      "back": "In a barter system (direct exchange of goods without money), both parties must agree to sell and buy each other's commodities—what a person desires to sell is exactly what the other wishes to buy.\nMoney eliminates this need by acting as an intermediate 'medium of exchange'.",
+      "hint": "Medium of exchange"
+    },
+    {
+      "id": "eco-03-fc-02",
+      "type": "term-definition",
+      "topic": "Barter, Double Coincidence of Wants & Modern Money",
+      "front": "Why is modern currency (paper notes and coins) accepted as a medium of exchange even though it is NOT made of precious gold/silver or useful on its own?",
+      "back": "Because it is authorised by the government of the country. In India, the Reserve Bank of India (RBI) issues currency notes on behalf of the central government, and Indian law legalises the use of the Rupee so no individual can legally refuse a payment made in rupees.",
+      "hint": "Legal tender issued by RBI"
+    },
+    {
+      "id": "eco-03-fc-03",
+      "type": "term-definition",
+      "topic": "Barter, Double Coincidence of Wants & Modern Money",
+      "front": "What are 'Demand Deposits', and why are they considered money in the modern economy?",
+      "back": "Deposits in bank accounts that can be withdrawn on demand by the depositor (who also earns interest). Because payments can be made directly via demand deposits (using cheques or digital transfers) without cash, they share the essential features of money.",
+      "hint": "Withdrawable on demand"
+    },
+    {
+      "id": "eco-03-fc-04",
+      "type": "term-definition",
+      "topic": "Barter, Double Coincidence of Wants & Modern Money",
+      "front": "What is a 'Cheque'?",
+      "back": "A paper instructing the bank to pay a specific amount from the person's account to the person in whose name the cheque has been issued, allowing payments to be settled directly without the use of cash.",
+      "hint": "Settles payments from one bank account to another"
+    },
+    {
+      "id": "eco-03-fc-05",
+      "type": "term-definition",
+      "topic": "Loan Activities of Banks & Two Credit Situations",
+      "front": "How do banks mediate between depositors and borrowers, and what is their main source of income?",
+      "back": "Banks keep only a small proportion of their deposits as cash with themselves (about 15% in India as a reserve for daily withdrawals) and use the major portion to extend loans.\nBanks charge a higher interest rate on loans than what they offer on deposits; the difference between the two is their main source of income.",
+      "hint": "Spread between lending rate and deposit rate"
+    },
+    {
+      "id": "eco-03-fc-06",
+      "type": "term-definition",
+      "topic": "Loan Activities of Banks & Two Credit Situations",
+      "front": "Define 'Credit (Loan)'.",
+      "back": "An agreement in which the lender supplies the borrower with money, goods, or services in return for the promise of future payment.",
+      "hint": "Supplied now, repaid in future"
+    },
+    {
+      "id": "eco-03-fc-07",
+      "type": "cause-effect",
+      "topic": "Loan Activities of Banks & Two Credit Situations",
+      "front": "Compare Salim's and Swapna's credit experiences in NCERT. When does credit push a borrower into a 'debt-trap'?",
+      "back": "• Salim (shoe manufacturer): Festival credit helped him buy raw materials, deliver 3,000 pairs, earn a good profit, and repay loans → credit played a vital, positive role.\n• Swapna (small farmer): Took a moneylender loan for groundnut cultivation, but pests destroyed her crop. Unable to repay, her debt grew and she had to sell part of her land → caught in a debt-trap (credit left her worse off).",
+      "hint": "Whether credit helps depends on risks and support"
+    },
+    {
+      "id": "eco-03-fc-08",
+      "type": "term-definition",
+      "topic": "Terms of Credit & Collateral",
+      "front": "List the four components that make up the 'Terms of Credit'.",
+      "back": "1. Interest rate\n2. Collateral\n3. Documentation requirement\n4. Mode of repayment\n(Terms vary substantially depending on the nature of the lender and the borrower.)",
+      "hint": "Interest + Collateral + Documents + Repayment mode"
+    },
+    {
+      "id": "eco-03-fc-09",
+      "type": "term-definition",
+      "topic": "Terms of Credit & Collateral",
+      "front": "Define 'Collateral' and give 4 examples.",
+      "back": "An asset that the borrower owns and uses as a guarantee to a lender until the loan is repaid. If the borrower fails to repay, the lender has the right to sell the asset/collateral to obtain payment.\nExamples: Land titles, building, vehicle, livestock, or deposits with banks.",
+      "hint": "Security against loan default"
+    },
+    {
+      "id": "eco-03-fc-10",
+      "type": "cause-effect",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "front": "How does the Reserve Bank of India (RBI) supervise the functioning of Formal Sector loans (banks and cooperatives)?",
+      "back": "1. Monitors that banks actually maintain the minimum cash balance out of deposits received.\n2. Ensures banks give loans NOT just to profit-making businesses and traders, but also to small cultivators, small-scale industries, and small borrowers.\n3. Banks must periodically submit information to RBI on how much they are lending, to whom, and at what interest rate.",
+      "hint": "Cash balance + inclusive lending + periodic reports"
+    },
+    {
+      "id": "eco-03-fc-11",
+      "type": "term-definition",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "front": "Compare Formal vs Informal sources of credit in India.",
+      "back": "• Formal (Banks & Cooperatives): Supervised by RBI; lower/reasonable interest rates; requires collateral and documentation; motive includes social welfare alongside profit.\n• Informal (Moneylenders, traders, employers, relatives, friends): NO organisation supervises them; charge whatever high interest they choose; no restriction on unfair recovery methods → high borrowing cost risks a debt-trap.",
+      "hint": "RBI-supervised vs unsupervised"
+    },
+    {
+      "id": "eco-03-fc-12",
+      "type": "cause-effect",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "front": "Why do poor households still depend heavily on informal sources of credit (~85% in poor urban households) rather than banks?",
+      "back": "1. Banks are not present everywhere in rural India.\n2. Even where banks exist, getting a bank loan is much harder than taking one from a moneylender because banks demand proper documents and collateral—and absence of collateral is one of the major reasons preventing the poor from getting bank loans.",
+      "hint": "Lack of collateral + documentation + branch availability"
+    },
+    {
+      "id": "eco-03-fc-13",
+      "type": "cause-effect",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "front": "Why is cheap and affordable credit crucial for a country's development?",
+      "back": "Higher cost of borrowing means a larger part of borrowers' earnings goes to repaying interest, leaving less income for themselves (and sometimes making debt grow faster than income). Cheap formal credit lets people grow crops, do business, set up small-scale industries, and invest—boosting incomes and national development.",
+      "hint": "Lower interest leaves more income for investment"
+    },
+    {
+      "id": "eco-03-fc-14",
+      "type": "term-definition",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "front": "What is a Self-Help Group (SHG)? Describe its typical size and how it works.",
+      "back": "A typical SHG has 15–20 members, usually belonging to one neighbourhood (mostly rural poor women), who meet and save regularly (₹25 to ₹100 or more per member). Members take small loans from the group itself at an interest rate much lower than moneylenders charge.",
+      "hint": "15–20 neighbourhood members pooling savings"
+    },
+    {
+      "id": "eco-03-fc-15",
+      "type": "cause-effect",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "front": "How do SHGs help poor women overcome the problem of 'lack of collateral' to get bank loans?",
+      "back": "If an SHG is regular in savings for a year or two, it becomes eligible for availing a loan from a bank—sanctioned in the NAME OF THE GROUP to create self-employment opportunities for members (for releasing mortgaged land, working capital, sewing machines, cattle, etc.). Any non-repayment by one member is followed up seriously by other members in the group, so banks willingly lend without individual collateral.",
+      "hint": "Group guarantee replaces individual collateral"
+    },
+    {
+      "id": "eco-03-fc-16",
+      "type": "term-definition",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "front": "Apart from financial loans, what social benefits do Self-Help Groups (SHGs) provide to women?",
+      "back": "SHGs help women become financially self-reliant, and regular group meetings provide a platform to discuss and act on a variety of social issues such as health, nutrition, and domestic violence.",
+      "hint": "Financial self-reliance + social empowerment"
+    },
+    {
+      "id": "eco-03-fc-17",
+      "type": "date-event",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "front": "Who founded the Grameen Bank of Bangladesh (started in the 1970s), and who are most of its borrowers?",
+      "back": "Founded by Professor Muhammad Yunus (recipient of the 2006 Nobel Peace Prize). Starting in the 1970s as a small project, by 2018 it had over 9 million members in ~81,600 villages across Bangladesh—almost all of whom are poor women who proved to be reliable borrowers running small income-generating activities.",
+      "hint": "Prof. Muhammad Yunus, 2006 Nobel Peace Prize"
+    },
+    {
+      "id": "eco-03-fc-18",
+      "type": "term-definition",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "front": "What are Cooperative Societies (Cooperatives) as a source of formal rural credit?",
+      "back": "Besides banks, cooperatives (e.g., Krishak Cooperatives, weaver cooperatives, industrial workers cooperatives) pool resources from members—around 2,300 farmer members in Krishak Cooperative—using pooled deposits as collateral to obtain large bank loans to lend to members for tools, cultivation, fishing, or house construction.",
+      "hint": "Another major formal credit source alongside banks"
+    },
+    {
+      "id": "eco-03-fc-19",
+      "type": "cause-effect",
+      "topic": "Terms of Credit & Collateral",
+      "front": "Why might a small farmer like Rama be forced to take a loan from her employer/landowner at 5% per month instead of a bank?",
+      "back": "Because agricultural labourers often have no collateral (no land/fixed assets) or formal income proof for bank loans, and need credit quickly for sudden expenses (illness, family functions) or seasonal work—repaying through labour.",
+      "hint": "Lack of collateral + urgent need"
+    },
+    {
+      "id": "eco-03-fc-20",
+      "type": "cause-effect",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "front": "Why does NCERT say formal sector loans need to expand especially in rural areas and among poorer households?",
+      "back": "Currently, rich households get ~90% of their credit from formal sources while poor households rely ~85% on expensive informal loans. Expanding formal credit ensures everyone—not just the rich—gets cheap, fair loans without falling into debt traps.",
+      "hint": "Reduce dependence on exploitative moneylenders"
+    },
+    {
+      "id": "eco-03-fc-21",
+      "type": "term-definition",
+      "topic": "Barter, Double Coincidence of Wants & Modern Money",
+      "front": "Why are demand deposits combined with currency called 'Money' in modern economies?",
+      "back": "Both currency and demand deposits are widely accepted as a means of payment in transactions (via cash, cheques, or digital cards/transfers), fulfilling the core function of money as a medium of exchange.",
+      "hint": "Accepted as means of payment"
+    },
+    {
+      "id": "eco-03-fc-22",
+      "type": "cause-effect",
+      "topic": "Loan Activities of Banks & Two Credit Situations",
+      "front": "What happens if ALL depositors suddenly show up at a bank on the same day demanding their cash?",
+      "back": "Banks keep only ~15% of deposits as cash at any given time because on any particular day only some depositors come to withdraw cash—the system relies on trust that not everyone withdraws at once.",
+      "hint": "Fractional cash reserve (~15%)"
+    },
+    {
+      "id": "eco-03-fc-23",
+      "type": "term-definition",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "front": "Who takes the key decisions (purpose, loan amount, interest, repayment) on savings and loans inside an SHG?",
+      "back": "Most of the important decisions regarding the savings and loan activities are taken by the GROUP MEMBERS themselves.",
+      "hint": "Democratic self-management by members"
+    },
+    {
+      "id": "eco-03-fc-24",
+      "type": "term-definition",
+      "topic": "Terms of Credit & Collateral",
+      "front": "What happens in Megha's housing loan example if she fails to repay her ₹5 lakh bank loan over 10 years?",
+      "back": "Megha had to submit her employment records, salary documents, and the papers of the new house as collateral to the bank; the bank retains these papers until full repayment with interest, and has the right to sell the collateral if she defaults.",
+      "hint": "House papers act as collateral"
+    },
+    {
+      "id": "eco-03-fc-25",
+      "type": "term-definition",
+      "topic": "Barter, Double Coincidence of Wants & Modern Money",
+      "front": "Before modern paper notes and coins, what items served as money in India?",
+      "back": "Early Indians used grains and cattle as money; thereafter came the use of metallic coins—gold, silver, copper coins—a phase which continued well into the last century.",
+      "hint": "Grains & cattle → Metallic coins → Paper & modern coins"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "eco-03-q-01",
+      "topic": "Barter, Double Coincidence of Wants & Modern Money",
+      "questionType": "mcq",
+      "question": "Which problem of the barter system is directly eliminated by using money as a medium of exchange?",
+      "options": [
+        "Lack of collateral",
+        "Double coincidence of wants",
+        "High interest rates",
+        "Debt-trap"
+      ],
+      "correctIndex": 1,
+      "explanation": "In barter, both parties must want exactly what the other has to sell (double coincidence of wants). Money acts as a medium of exchange, removing this requirement."
+    },
+    {
+      "id": "eco-03-q-02",
+      "topic": "Barter, Double Coincidence of Wants & Modern Money",
+      "questionType": "mcq",
+      "question": "In India, which institution issues currency notes on behalf of the Central Government?",
+      "options": [
+        "State Bank of India (SBI)",
+        "Ministry of Commerce",
+        "Reserve Bank of India (RBI)",
+        "NITI Aayog"
+      ],
+      "correctIndex": 2,
+      "explanation": "As per Indian law, the Reserve Bank of India (RBI) issues currency notes on behalf of the central government, and no other individual or organisation is allowed to issue currency."
+    },
+    {
+      "id": "eco-03-q-03",
+      "topic": "Loan Activities of Banks & Two Credit Situations",
+      "questionType": "mcq",
+      "question": "How do commercial banks earn their main source of income?",
+      "options": [
+        "By printing new currency notes",
+        "From the difference between the higher interest charged on borrowers and the lower interest paid to depositors",
+        "By keeping 100% of deposits locked in cash",
+        "By charging fees to the RBI"
+      ],
+      "correctIndex": 1,
+      "explanation": "Banks keep a small cash reserve (~15%), lend out the rest, and earn income from the spread between lending interest rates and deposit interest rates."
+    },
+    {
+      "id": "eco-03-q-04",
+      "topic": "Loan Activities of Banks & Two Credit Situations",
+      "questionType": "case-based",
+      "question": "Swapna, a small farmer, takes a loan from a moneylender to grow groundnut, but her crop fails due to pests. Next year she borrows again to repay old debt and farm, leaving her deeper in debt. This situation is called:",
+      "options": [
+        "Double coincidence of wants",
+        "Debt-trap",
+        "Demand deposit",
+        "Collateral gain"
+      ],
+      "correctIndex": 1,
+      "explanation": "When crop failure or risk prevents repayment and forces fresh borrowing just to survive/pay old debt, credit pushes the borrower into a debt-trap."
+    },
+    {
+      "id": "eco-03-q-05",
+      "topic": "Terms of Credit & Collateral",
+      "questionType": "mcq",
+      "question": "Which set accurately lists the four 'Terms of Credit'?",
+      "options": [
+        "Cheque, currency, barter, and RBI",
+        "Interest rate, collateral, documentation requirement, and mode of repayment",
+        "Demand deposit, profit, tax, and subsidy",
+        "SHG, cooperative, moneylender, and trader"
+      ],
+      "correctIndex": 1,
+      "explanation": "Interest rate, collateral, documentation requirement, and the mode of repayment together comprise what is called the terms of credit."
+    },
+    {
+      "id": "eco-03-q-06",
+      "topic": "Terms of Credit & Collateral",
+      "questionType": "mcq",
+      "question": "What is 'Collateral'?",
+      "options": [
+        "The monthly salary slip of a bank manager",
+        "An asset owned by the borrower (like land, building, vehicle, or bank deposits) pledged as a guarantee until the loan is repaid",
+        "The profit earned by a shopkeeper",
+        "A paper instructing a bank to transfer money"
+      ],
+      "correctIndex": 1,
+      "explanation": "Collateral is an asset owned by the borrower used as a guarantee to a lender until the loan is repaid; if the borrower defaults, the lender can sell it."
+    },
+    {
+      "id": "eco-03-q-07",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "questionType": "differentiate",
+      "question": "How does the Formal credit sector differ from the Informal credit sector in India?",
+      "options": [
+        "Informal lenders are supervised strictly by RBI; banks are unsupervised",
+        "Formal lenders (banks/cooperatives) are supervised by RBI and charge lower interest; informal lenders (moneylenders/traders) have no supervisor and charge high interest",
+        "Formal lenders never require documentation or collateral",
+        "Informal lenders provide 90% of loans to rich urban households"
+      ],
+      "correctIndex": 1,
+      "explanation": "RBI supervises formal banks and cooperatives to ensure cash reserves and fair inclusive lending, whereas informal lenders operate without supervision and charge much higher interest."
+    },
+    {
+      "id": "eco-03-q-08",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "questionType": "assertion-reason",
+      "question": "Assertion (A): Poor households in rural India are often unable to get loans from commercial banks.\nReason (R): Absence of collateral and lack of formal documents prevent the poor from meeting bank loan requirements.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Banks require collateral and proper documentation; poor borrowers often lack assets to pledge as collateral, pushing them toward informal moneylenders."
+    },
+    {
+      "id": "eco-03-q-09",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "questionType": "mcq",
+      "question": "How do Self-Help Groups (SHGs) solve the problem of lack of collateral for poor rural women?",
+      "options": [
+        "SHG members pledge gold jewellery owned by the RBI",
+        "After 1–2 years of regular savings, banks sanction a loan in the name of the group because members collectively monitor repayment",
+        "SHGs never repay loans to banks",
+        "Government pays off every SHG loan automatically"
+      ],
+      "correctIndex": 1,
+      "explanation": "Regular pooled savings by 15–20 SHG members and strong peer follow-up on repayments build trust, so banks sanction loans in the group's name without individual collateral."
+    },
+    {
+      "id": "eco-03-q-10",
+      "topic": "Formal vs Informal Credit & Self-Help Groups (SHGs)",
+      "questionType": "mcq",
+      "question": "Who started the Grameen Bank of Bangladesh in the 1970s to provide affordable credit to poor rural women?",
+      "options": [
+        "Amartya Sen",
+        "Muhammad Yunus",
+        "Mahatma Gandhi",
+        "Vinoba Bhave"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prof. Muhammad Yunus (2006 Nobel Peace Prize winner) founded the Grameen Bank of Bangladesh, reaching over 9 million members—almost all women."
+    }
+  ]
+}
